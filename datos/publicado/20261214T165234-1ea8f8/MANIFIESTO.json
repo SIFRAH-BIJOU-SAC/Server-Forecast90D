@@ -1,0 +1,74 @@
+{
+ "p.npy": {
+  "md5": "0092197DF65805235A0155ECBFE09153",
+  "forma": [
+   10438,
+   123
+  ]
+ },
+ "r.npy": {
+  "md5": "47009507EFFB391F5FD6629E5530F558",
+  "forma": [
+   10438,
+   314
+  ]
+ },
+ "rs.npy": {
+  "md5": "4A056F837BEE96643C7FB9C2C9ECB233",
+  "forma": [
+   10438,
+   314
+  ]
+ },
+ "rw.npy": {
+  "md5": "3A526891F583A7E58435A672975D0610",
+  "forma": [
+   10438,
+   100
+  ]
+ },
+ "rws.npy": {
+  "md5": "F6BFAF60284A818F359B9D2663F36067",
+  "forma": [
+   10438,
+   100
+  ]
+ },
+ "codes.npy": {
+  "md5": "FFEEAB372E4E7F9EBCC26909C5F1D7C2",
+  "forma": [
+   10438,
+   5
+  ]
+ },
+ "ppu.npy": {
+  "md5": "CDFE240E97BE38AA029DB086D75E1281",
+  "forma": [
+   10438
+  ]
+ },
+ "niv_lineas_v.npy": {
+  "md5": "A0DC43C7BB0629936402D3BD8AFD0ED5",
+  "forma": [
+   8,
+   123
+  ]
+ },
+ "niv_nodos_v.npy": {
+  "md5": "AF3B4902497D491E1FB458C8C42D6ED3",
+  "forma": [
+   67,
+   123
+  ]
+ },
+ "stk_v.npy": {
+  "md5": "19F569E0AC4757637D1EAD089EC2B569",
+  "forma": [
+   8066,
+   192
+  ]
+ },
+ "meta.json": {
+  "md5": "D4BD12F9A459AF548FFFE6599308117D"
+ }
+}

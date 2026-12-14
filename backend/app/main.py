@@ -79,14 +79,23 @@ def _archivo_frontend(dist: Path, ruta: str):
 
 
 def crear_app(config: Configuracion = None, fabrica_msal=None, reloj=None, routers=None, tarea_venta=None,
-              horario: bool = False) -> FastAPI:
+              horario: bool = False, tarea_subida_dwh=None) -> FastAPI:
     """Arma la app. En pruebas: config, msal falso, reloj simulado, routers de prueba [(router, deps)] y tarea_venta
-    (TareaVenta con un job falso). horario=True arranca el horario interno de la venta real (solo producción)."""
+    (TareaVenta con un job falso). horario=True arranca el horario interno de la venta real (solo producción).
+    tarea_subida_dwh: botón «Subir pronóstico al DWH» (sin horario); si no se da y sí tarea_venta (pruebas), usa la misma
+    base, carpeta, reloj y entorno que tarea_venta."""
     config = config or desde_dict(leer_env())
     almacen = Almacen(config.ruta_db, config.inactividad_seg, config.tope_seg, config.max_intentos,
                       config.ventana_seg, config.bloqueo_seg, reloj or time.time, tope_ip=config.tope_ip)
+    from .reparto import tarea_subida_dwh as tsd
     from .reparto import tarea_venta as tv
     tarea = tarea_venta or tv.TareaVenta.desde_env()
+    if tarea_subida_dwh is not None:
+        subida = tarea_subida_dwh
+    elif tarea_venta is not None:
+        subida = tsd.TareaSubidaDwh(ruta_db=tarea._ruta_db, raiz_publicado=tarea._raiz, reloj=tarea.reloj, env=tarea._env)
+    else:
+        subida = tsd.TareaSubidaDwh.desde_env()
 
     @asynccontextmanager
     async def ciclo(app_):
@@ -96,9 +105,11 @@ def crear_app(config: Configuracion = None, fabrica_msal=None, reloj=None, route
             yield
         finally:
             tarea.detener()
+            subida.detener()
 
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None, lifespan=ciclo)
     app.state.tarea_venta = tarea
+    app.state.tarea_subida_dwh = subida
     faltan_routers = []
     errores_ip = errores_proxies(config)
     app.state.seguridad = EstadoSeguridad(config, almacen, ClienteEntra(config, fabrica=fabrica_msal), faltan_routers,

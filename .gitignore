@@ -18,7 +18,7 @@ datos/app.sqlite-*
 datos/*.lock
 datos/publicado/*
 !datos/publicado/VERSION
-!datos/publicado/20261212T181819-74369d/
+!datos/publicado/20261214T165234-1ea8f8/
 datos/cache_tablero/
 datos/registros/
 

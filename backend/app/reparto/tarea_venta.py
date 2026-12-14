@@ -56,6 +56,11 @@ ESQUEMA = (
     "CREATE UNIQUE INDEX IF NOT EXISTS corridas_venta_turno ON corridas_venta (dia, turno) WHERE turno != ''",
 )
 
+
+def esquema(tabla: str) -> tuple:
+    """El mismo esquema de corridas con otro nombre de tabla (la subida al DWH usa corridas_subida_dwh)."""
+    return tuple(x.replace('corridas_venta', tabla) for x in ESQUEMA)
+
 MSG_INTERRUMPIDA = 'La actualización se interrumpió porque el servicio se reinició.'
 MSG_CONEXION = 'No se pudo conectar con la base de datos.'
 MSG_CREDENCIALES = 'Falta configurar el acceso a la base de datos en el servidor.'
@@ -299,6 +304,11 @@ _APAGADO = {'0', 'false', 'no', 'off', 'falso'}
 
 
 class TareaVenta:
+    TABLA = 'corridas_venta'                    # historial de corridas en SQLite
+    EXCLUYENTES = ('corridas_subida_dwh',)      # tablas de otras tareas: si una corre (lease vigente), esta no se lanza
+    NOMBRE = 'tarea venta'
+    MSG_GENERICO = MSG_GENERICO
+
     def __init__(self, ruta_db=None, comando=None, horas=HORAS_DEFECTO, timeout_seg=TIMEOUT_MIN_DEFECTO * 60, reloj=None,
                  env=None, activa=True, raiz_publicado=None, latido_seg=LATIDO_SEG, lease_seg=LEASE_SEG,
                  espera_boton_seg=ESPERA_BOTON_SEG, revisar_seg=REVISAR_SEG):
@@ -357,11 +367,12 @@ class TareaVenta:
                     con.close()
                     raise
                 time.sleep(ESPERA_WAL * (intento + 1))
-        for s in ESQUEMA:
-            con.execute(s)
-        if 'token' not in {c[1] for c in con.execute('PRAGMA table_info(corridas_venta)')}:   # tabla de antes del token
+        for tabla in (self.TABLA, *self.EXCLUYENTES):
+            for s in esquema(tabla):
+                con.execute(s)
+        if 'token' not in {c[1] for c in con.execute(f'PRAGMA table_info({self.TABLA})')}:   # tabla de antes del token
             try:
-                con.execute("ALTER TABLE corridas_venta ADD COLUMN token TEXT NOT NULL DEFAULT ''")
+                con.execute(f"ALTER TABLE {self.TABLA} ADD COLUMN token TEXT NOT NULL DEFAULT ''")
             except sqlite3.OperationalError as e:            # otro worker la agregó al mismo tiempo
                 if 'duplicate column' not in str(e).lower():
                     raise
@@ -372,7 +383,7 @@ class TareaVenta:
         return a, a.timestamp()
 
     def _vencer(self, con, ts):
-        con.execute("UPDATE corridas_venta SET resultado = 'falla', fin = ?, mensaje = ? WHERE resultado = 'en_curso' AND vence < ?",
+        con.execute(f"UPDATE {self.TABLA} SET resultado = 'falla', fin = ?, mensaje = ? WHERE resultado = 'en_curso' AND vence < ?",
                     (datetime.fromtimestamp(ts).astimezone().isoformat(timespec='seconds'), MSG_INTERRUMPIDA, ts))
 
     # ── tomar una corrida (una sola en todo el servidor) ──
@@ -385,19 +396,24 @@ class TareaVenta:
             con.execute('BEGIN IMMEDIATE')
             try:
                 self._vencer(con, ts)
-                f = con.execute("SELECT * FROM corridas_venta WHERE resultado = 'en_curso' ORDER BY id DESC LIMIT 1").fetchone()
+                f = con.execute(f"SELECT * FROM {self.TABLA} WHERE resultado = 'en_curso' ORDER BY id DESC LIMIT 1").fetchone()
                 if f is not None:
                     raise EnCurso(dict(f))
+                for otra in self.EXCLUYENTES:            # otra tarea con corrida viva (no vencida) en el servidor
+                    f = con.execute(f"SELECT * FROM {otra} WHERE resultado = 'en_curso' AND vence >= ? ORDER BY id DESC LIMIT 1",
+                                    (ts,)).fetchone()
+                    if f is not None:
+                        raise EnCurso(dict(f, tabla=otra))
                 dia = ahora.date().isoformat()
-                if turno and con.execute('SELECT 1 FROM corridas_venta WHERE dia = ? AND turno = ?', (dia, turno)).fetchone():
+                if turno and con.execute(f'SELECT 1 FROM {self.TABLA} WHERE dia = ? AND turno = ?', (dia, turno)).fetchone():
                     con.execute('ROLLBACK')
                     return None
                 if origen == 'boton':
-                    u = con.execute("SELECT MAX(inicio_ts) FROM corridas_venta WHERE origen = 'boton'").fetchone()[0]
+                    u = con.execute(f"SELECT MAX(inicio_ts) FROM {self.TABLA} WHERE origen = 'boton'").fetchone()[0]
                     if u is not None and ts - u < self.espera_boton_seg:
                         raise Espera(int(self.espera_boton_seg - (ts - u)) + 1)
                 token = secrets.token_hex(16)
-                cur = con.execute("INSERT INTO corridas_venta (dia, turno, origen, quien, inicio, inicio_ts, resultado, vence, "
+                cur = con.execute(f"INSERT INTO {self.TABLA} (dia, turno, origen, quien, inicio, inicio_ts, resultado, vence, "
                                   "token) VALUES (?, ?, ?, ?, ?, ?, 'en_curso', ?, ?)",
                                   (dia, turno, origen, quien, ahora.isoformat(timespec='seconds'), ts, ts + self.lease_seg,
                                    token))
@@ -415,7 +431,7 @@ class TareaVenta:
         _, ts = self._ahora()
         con = self.conectar()
         try:
-            con.execute("UPDATE corridas_venta SET vence = ? WHERE id = ? AND resultado = 'en_curso' AND token = ?",
+            con.execute(f"UPDATE {self.TABLA} SET vence = ? WHERE id = ? AND resultado = 'en_curso' AND token = ?",
                         (ts + self.lease_seg, id_, self._tokens.get(id_)))
         finally:
             con.close()
@@ -427,7 +443,7 @@ class TareaVenta:
         venta_hasta, version = venta_publicada(self.raiz())
         con = self.conectar()
         try:
-            cur = con.execute("UPDATE corridas_venta SET resultado = ?, fin = ?, mensaje = ?, detalle = ?, salida = ?, "
+            cur = con.execute(f"UPDATE {self.TABLA} SET resultado = ?, fin = ?, mensaje = ?, detalle = ?, salida = ?, "
                               "venta_hasta = ?, version = ? WHERE id = ? AND resultado = 'en_curso' AND token = ?",
                               ('ok' if ok else 'falla', ahora.isoformat(timespec='seconds'), mensaje, detalle, salida,
                                venta_hasta, version, id_, self._tokens.get(id_)))
@@ -437,7 +453,7 @@ class TareaVenta:
         if cerrada:
             self._tokens.pop(id_, None)
         else:
-            registro.warning('tarea venta: la corrida %s ya no estaba en curso a nombre de este worker; no se cambió', id_)
+            registro.warning('%s: la corrida %s ya no estaba en curso a nombre de este worker; no se cambió', self.NOMBRE, id_)
         return cerrada
 
     # ── correr ──
@@ -455,7 +471,7 @@ class TareaVenta:
                                         stderr=err, **grupo.kwargs())
                 grupo.entrar(proc)
             except OSError as e:
-                self._cerrar(id_, False, MSG_GENERICO, sanear(f'No se pudo iniciar: {type(e).__name__}: {e}', env_todo))
+                self._cerrar(id_, False, self.MSG_GENERICO, sanear(f'No se pudo iniciar: {type(e).__name__}: {e}', env_todo))
                 return False
             try:
                 limite = time.monotonic() + self.timeout_seg
@@ -472,7 +488,7 @@ class TareaVenta:
                         try:
                             self._renovar(id_)
                         except sqlite3.Error as e:
-                            registro.warning('tarea venta: no se pudo renovar la corrida en curso (%s)', type(e).__name__)
+                            registro.warning('%s: no se pudo renovar la corrida en curso (%s)', self.NOMBRE, type(e).__name__)
             finally:
                 if proc.poll() is None:                    # error propio a mitad: no dejar el job vivo
                     grupo.matar(proc)
@@ -486,16 +502,19 @@ class TareaVenta:
         salida = _cola(sanear(t_out + ('\n' + t_err if t_err.strip() else ''), env_todo), MAX_SALIDA)
         if rc == 0 and not (agotado or interrumpido):
             self._cerrar(id_, True, salida=salida)
-            registro.info('tarea venta: corrida %s terminó bien', id_)
+            registro.info('%s: corrida %s terminó bien', self.NOMBRE, id_)
             return True
         if interrumpido:
             mensaje = MSG_INTERRUMPIDA
         else:
-            mensaje = mensaje_de(t_err + '\n' + t_out, agotado, self.timeout_seg / 60)
+            mensaje = self.mensaje_de(t_err + '\n' + t_out, agotado, self.timeout_seg / 60)
         detalle = _cola(sanear(t_err or t_out, env_todo), MAX_DETALLE)
         self._cerrar(id_, False, mensaje, detalle, salida)
-        registro.warning('tarea venta: corrida %s falló: %s', id_, mensaje)
+        registro.warning('%s: corrida %s falló: %s', self.NOMBRE, id_, mensaje)
         return False
+
+    def mensaje_de(self, texto: str, tiempo_agotado: bool = False, timeout_min: float = 0) -> str:
+        return mensaje_de(texto, tiempo_agotado, timeout_min)
 
     def lanzar_boton(self, quien: str):
         """Botón del admin: toma la corrida y la corre en un hilo aparte. Sale: id. EnCurso / Espera si no se puede."""
@@ -508,9 +527,9 @@ class TareaVenta:
         try:
             self.correr(id_)
         except Exception as e:                                 # nunca deja una corrida en curso por un error propio
-            registro.exception('tarea venta: error inesperado')
+            registro.exception('%s: error inesperado', self.NOMBRE)
             try:
-                self._cerrar(id_, False, MSG_GENERICO, sanear(f'{type(e).__name__}: {e}'))
+                self._cerrar(id_, False, self.MSG_GENERICO, sanear(f'{type(e).__name__}: {e}'))
             except sqlite3.Error:
                 pass
 
@@ -524,9 +543,9 @@ class TareaVenta:
         dia = ahora.date().isoformat()
         h0, m0 = map(int, self.horas[0].split(':'))
         desde = ahora.replace(hour=h0, minute=m0, second=0, microsecond=0).timestamp()
-        if con.execute("SELECT 1 FROM corridas_venta WHERE resultado = 'ok' AND inicio_ts >= ? AND dia = ?", (desde, dia)).fetchone():
+        if con.execute(f"SELECT 1 FROM {self.TABLA} WHERE resultado = 'ok' AND inicio_ts >= ? AND dia = ?", (desde, dia)).fetchone():
             return None
-        intentados = {r[0] for r in con.execute("SELECT turno FROM corridas_venta WHERE dia = ? AND turno != ''", (dia,))}
+        intentados = {r[0] for r in con.execute(f"SELECT turno FROM {self.TABLA} WHERE dia = ? AND turno != ''", (dia,))}
         turno = pasados[-1]
         if turno in intentados:
             return None
@@ -581,9 +600,9 @@ class TareaVenta:
         con = self.conectar()
         try:
             self._vencer(con, ts)
-            curso = con.execute("SELECT * FROM corridas_venta WHERE resultado = 'en_curso' ORDER BY id DESC LIMIT 1").fetchone()
-            ultima = con.execute("SELECT * FROM corridas_venta WHERE resultado != 'en_curso' ORDER BY id DESC LIMIT 1").fetchone()
-            u_boton = con.execute("SELECT MAX(inicio_ts) FROM corridas_venta WHERE origen = 'boton'").fetchone()[0]
+            curso = con.execute(f"SELECT * FROM {self.TABLA} WHERE resultado = 'en_curso' ORDER BY id DESC LIMIT 1").fetchone()
+            ultima = con.execute(f"SELECT * FROM {self.TABLA} WHERE resultado != 'en_curso' ORDER BY id DESC LIMIT 1").fetchone()
+            u_boton = con.execute(f"SELECT MAX(inicio_ts) FROM {self.TABLA} WHERE origen = 'boton'").fetchone()[0]
         finally:
             con.close()
         venta_hasta, version = venta_publicada(self.raiz())

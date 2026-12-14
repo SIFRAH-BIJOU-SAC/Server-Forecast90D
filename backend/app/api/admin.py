@@ -10,6 +10,7 @@ from app.datos import almacen as alm
 from app.datos import calculos as calc
 from app.reparto import config as cfgdb
 from app.reparto import plantilla, servicio
+from app.reparto import tarea_subida_dwh as tsd
 from app.reparto import tarea_venta as tv
 from app.reparto.base import cod_tienda, norm_codigo
 from app.reparto.candado import Ocupado
@@ -406,7 +407,9 @@ def admin_actualizar_venta(request: Request, usuario=Depends(requiere_admin)):
     seg = getattr(request.app.state, 'seguridad', None)
     try:
         tarea.lanzar_boton(usuario.correo)
-    except tv.EnCurso:
+    except tv.EnCurso as e:
+        if e.corrida.get('tabla') == tsd.TareaSubidaDwh.TABLA:
+            raise HTTPException(409, MSG_SUBIDA_EN_CURSO + ' Intenta cuando termine.')
         raise HTTPException(409, 'Ya hay una actualización de la venta en curso.')
     except tv.Espera as e:
         raise HTTPException(429, f'Espera {e.segundos} segundos antes de volver a actualizar.',
@@ -415,3 +418,38 @@ def admin_actualizar_venta(request: Request, usuario=Depends(requiere_admin)):
         seg.almacen.registrar('actualizar_venta', ip_cliente(request, seg.redes_xff), correo=usuario.correo,
                               ruta=request.url.path)
     return {'mensaje': 'Actualización iniciada.', **tarea.estado()}
+
+
+# ── subida del pronóstico bottom al DWH (botón «Subir pronóstico al DWH»; solo botón, sin horario) ──
+MSG_SUBIDA_EN_CURSO = 'Ya hay una subida del pronóstico al DWH en curso.'
+
+
+def _subida(request: Request) -> tsd.TareaSubidaDwh:
+    return getattr(request.app.state, 'tarea_subida_dwh', None) or tsd.obtener()
+
+
+@router.get('/admin/subida-dwh')
+def admin_subida_dwh(request: Request):
+    """{en_curso, ultima, version, espera_seg, vista_previa}. vista_previa (calculada aquí, sin tocar la base): {version,
+    desde, hasta, dias, tiendas, filas, unidades, por_linea, familias_ocultas} o {version, error}. ultima.resumen: {desde,
+    hasta, tiendas, filas, unidades, borradas, insertadas, coincide, ...} o None."""
+    return _subida(request).estado()
+
+
+@router.post('/admin/subida-dwh', dependencies=_cambia)
+def admin_subir_dwh(request: Request, usuario=Depends(requiere_admin)):
+    tarea = _subida(request)
+    seg = getattr(request.app.state, 'seguridad', None)
+    try:
+        tarea.lanzar_boton(usuario.correo)
+    except tv.EnCurso as e:
+        if e.corrida.get('tabla') == tv.TareaVenta.TABLA:
+            raise HTTPException(409, 'Hay una actualización de la venta en curso. Intenta cuando termine.')
+        raise HTTPException(409, MSG_SUBIDA_EN_CURSO)
+    except tv.Espera as e:
+        raise HTTPException(429, f'Espera {e.segundos} segundos antes de volver a subir.',
+                            headers={'Retry-After': str(e.segundos)})
+    if seg is not None:                                          # auditoría: quién lanzó la subida
+        seg.almacen.registrar('subir_pronostico_dwh', ip_cliente(request, seg.redes_xff), correo=usuario.correo,
+                              ruta=request.url.path)
+    return {'mensaje': 'Subida iniciada.', **tarea.estado()}
