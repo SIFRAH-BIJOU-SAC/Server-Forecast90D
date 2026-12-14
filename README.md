@@ -90,6 +90,8 @@ Debe responder `OK: https://<nombre-del-sitio>/salud responde.` Luego:
 
 El propio servicio trae la venta real del DWH todos los días a las **08:30**, con reintentos a las 09:00 y a las 10:00 si la anterior falló. No hace falta el Programador de tareas de Windows: **no** usar `backend\jobs\registrar_tarea_venta.ps1`. Se controla en el `.env` con `APP_TAREA_VENTA`, `APP_VENTA_HORAS` y `APP_VENTA_TIMEOUT_MIN`. Si un día falla, un administrador puede lanzarla con el botón **Actualizar ventas**.
 
+**Subir pronóstico al DWH** (Administración, solo botón, sin horario): escribe el pronóstico bottom de hoy al último día del pronóstico en `SIFRAH_DWH.dbo.FACT_UNIDADES_PROYECTADAS_DS` (borra esas fechas y las vuelve a escribir). El usuario SQL del `.env` necesita permiso de **DELETE e INSERT** (y SELECT) en esa tabla. Tope de tiempo: `APP_SUBIDA_DWH_TIMEOUT_MIN` (30).
+
 ## 8. Actualizar a una versión nueva del código
 
 ```powershell

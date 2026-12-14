@@ -203,6 +203,29 @@ export interface CorridaVenta {
   resultado: 'en_curso' | 'ok' | 'falla'; mensaje: string; detalle: string; venta_hasta: string | null
 }
 
+/** Resultado de una subida del pronóstico al DWH (GET /api/admin/subida-dwh, ultima.resumen). */
+export interface ResumenSubida {
+  desde: string; hasta: string; tiendas: number; filas: number; unidades: number
+  borradas: number | null; insertadas: number | null; coincide: boolean | null
+}
+
+export interface CorridaSubida {
+  id: number; origen: string; quien: string; inicio: string; fin: string | null
+  resultado: 'en_curso' | 'ok' | 'falla'; mensaje: string; detalle: string; resumen?: ResumenSubida | null
+}
+
+/** Vista previa de la subida, calculada en el servidor sin tocar la base. */
+export interface VistaPreviaSubida {
+  version: string | null; error?: string
+  desde?: string; hasta?: string; dias?: number; tiendas?: number; filas?: number; unidades?: number
+  por_linea?: { linea: string; unidades: number }[]
+}
+
+export interface EstadoSubida {
+  en_curso: CorridaSubida | null; ultima: CorridaSubida | null; version: string | null; espera_seg: number
+  vista_previa: VistaPreviaSubida
+}
+
 export interface EstadoVenta {
   en_curso: CorridaVenta | null; ultima: CorridaVenta | null; venta_hasta: string | null; version: string | null
   espera_seg: number; horas: string[]; horario_activo: boolean

@@ -216,6 +216,8 @@ tr.fila-form .panel { margin-top: 4px; }
 .venta-real .botones { margin-top: 10px; }
 .boton.gris { background: #fff; color: var(--gr); border: 1.5px solid #c9c9cf; padding: 7px 14px; min-height: 34px; }
 .boton.gris:disabled { color: #8a8a90; }
+.venta-real .previa-subida { flex-basis: 100%; margin: 0; padding-left: 20px; }
+.venta-real .confirmar details, .venta-real .confirmar .aviso { flex-basis: 100%; margin: 0; }
 .venta-real details pre { white-space: pre-wrap; word-break: break-word; font-size: 12px; background: #f6f6f8; padding: 8px; border-radius: 8px; }
 .campo select[aria-invalid="true"] { border-color: var(--bad); }
 .filtros-acc { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }

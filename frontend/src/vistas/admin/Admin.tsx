@@ -7,6 +7,7 @@ import { tiendaOpciones, usarCtx } from '../../contexto'
 import { cod3, fecha, fechaHora, mesTexto, soles, tiendaTxt, titulo, unid } from '../../formato'
 import { TXT } from '../../textos'
 import { validarTienda, type Errores } from './validacion'
+import { SubidaDwh } from './SubidaDwh'
 import { VentaReal } from './VentaReal'
 
 const A = TXT.admin
@@ -57,6 +58,7 @@ export function Admin() {
   return (
     <>
       <VentaReal />
+      <SubidaDwh />
       <div className="seg-fila">
         <Seg etiqueta={A.titulo} valor={p} onCambio={x => { setP(x); setAviso(null) }}
           opciones={(Object.keys(A.pestanas) as Pestana[]).map(k => [k, A.pestanas[k]] as const)} />
