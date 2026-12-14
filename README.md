@@ -110,7 +110,8 @@ cd iis; .\iniciar.ps1 -Sitio DashboardPronostico -Reciclar
 | Síntoma | Dónde |
 |---|---|
 | El sitio no arranca (502 o 503 de IIS) | `datos\registros\uvicorn*.log` |
-| «El sitio aún no está publicado» | Faltan `datos\publicado\VERSION` o su carpeta (paso 5) |
+| «El sitio aún no está publicado» | Falta compilar el frontend: no existe `frontend\dist\index.html` (paso 3.2) |
+| Página en blanco | F12 → Consola y Red. Si `/assets/index-….js` da 404: el sitio quedó publicado bajo una subruta (p. ej. `https://servidor/dashboard/`); la app necesita su propio sitio o nombre en la raíz (`https://<nombre-del-sitio>/`). Si `/api/...` da 503: faltan los datos del paso 5 |
 | No deja ingresar | URI de redirección en Entra = `APP_URL_PUBLICA` + `/api/auth/callback`; `APP_HTTPS=1` y el sitio en HTTPS |
 | La venta no se actualiza | Administración → **Actualizar ventas** (muestra el error); driver ODBC 18 y acceso de red al SQL Server |
 | La descarga del tablero en HTML tarda | Normal la primera vez después de cada actualización de venta : se arma una vez y queda guardada |

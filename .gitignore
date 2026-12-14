@@ -9,16 +9,16 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# Frontend: se compila en el servidor (npm ci + npm run build)
+# Frontend: dependencias de desarrollo (frontend/dist SÍ va: es lo que sirve el backend)
 frontend/node_modules/
-frontend/dist/
 
-# Datos que genera el servicio (sesiones, bitácora, versiones publicadas, registros).
-# datos/base/ SÍ va al repositorio: es el pronóstico de partida.
-datos/app.sqlite
+# Datos: van al repositorio la base (datos/base), la configuración de tiendas (datos/app.sqlite) y la versión
+# publicada vigente (datos/publicado/VERSION y su carpeta). Las demás versiones y lo que genera el servicio, no.
 datos/app.sqlite-*
 datos/*.lock
-datos/publicado/
+datos/publicado/*
+!datos/publicado/VERSION
+!datos/publicado/20261212T181819-74369d/
 datos/cache_tablero/
 datos/registros/
 
