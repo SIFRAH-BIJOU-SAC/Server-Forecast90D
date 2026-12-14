@@ -1,0 +1,118 @@
+# Dashboard de pronóstico de ventas · publicación en IIS
+
+Aplicación web interna: backend FastAPI (Python) + frontend React, con ingreso por Microsoft Entra ID (cuentas @sifrah.com).
+En el servidor corre detrás de IIS con HttpPlatformHandler. Todos los comandos son de PowerShell **como administrador**,
+desde la carpeta del repositorio (en adelante `C:\apps\dashboard`; puede ser otra).
+
+## 1. Requisitos del servidor
+
+| Requisito | Para qué |
+|---|---|
+| Windows Server con IIS | Sitio web |
+| [HttpPlatformHandler 1.2](https://www.iis.net/downloads/microsoft/httpplatformhandler) | IIS arranca la app de Python |
+| [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) (**obligatorio**) | Entrega a la app la IP real del cliente. Sin él, el instalador se detiene sin cambiar nada |
+| Python 3.14 (lanzador `py -3.14`) | Entorno de la app |
+| Node.js 22.12 o superior (con npm) | Compilar el frontend |
+| [ODBC Driver 18 for SQL Server](https://learn.microsoft.com/sql/connect/odbc/download-odbc-driver-for-sql-server) | Consulta diaria de la venta real al DWH |
+| Certificado HTTPS del nombre del sitio (huella) | El ingreso exige HTTPS |
+| Acceso de red del servidor al SQL Server del DWH | Tarea diaria de la venta |
+
+## 2. Registrar la app en Entra ID (TI)
+
+1. Registro de aplicación de **un solo inquilino** (Sifrah).
+2. URI de redirección (web): `https://<nombre-del-sitio>/api/auth/callback`.
+3. Crear un secreto de cliente.
+4. Anotar: id del inquilino, id de la aplicación (cliente) y el secreto. Van en el `.env` (paso 4).
+5. Bloqueo por contraseña errada (5 intentos): se configura en Entra (Smart Lockout). Detalle en [iis/LEEME_instalacion.md](iis/LEEME_instalacion.md).
+
+## 3. Primera instalación
+
+```powershell
+# 3.1 Código
+git clone <url-del-repositorio> C:\apps\dashboard
+cd C:\apps\dashboard
+
+# 3.2 Frontend (genera frontend\dist, que el backend sirve)
+cd frontend; npm ci; npm run build; cd ..
+
+# 3.3 Entorno de Python, sitio, grupo de aplicaciones, permisos y web.config
+cd iis
+.\instalar.ps1 -Sitio DashboardPronostico -HostName <nombre-del-sitio> -CertThumbprint <huella-del-certificado>
+cd ..
+```
+
+`instalar.ps1` crea `.venv` e instala `requirements.txt` (versiones fijas con hashes). También crea el sitio y su grupo de aplicaciones, y da permisos de lectura sobre la carpeta y de escritura solo sobre `datos\`. Arma `iis\sitio\web.config`, que es la única carpeta física del sitio: IIS nunca sirve el `.env`, el código ni los datos. **No copiar `iis\web.config` a mano.**
+
+## 4. Configurar el `.env`
+
+```powershell
+Copy-Item .env.ejemplo .env
+notepad .env
+```
+
+| Variable | Valor |
+|---|---|
+| `APP_ENTRA_TENANT_ID`, `APP_ENTRA_CLIENT_ID`, `APP_ENTRA_CLIENT_SECRET` | Los del paso 2 |
+| `APP_URL_PUBLICA` | `https://<nombre-del-sitio>` (sin `/` al final) |
+| `APP_ADMINS` | Correos con rol administrador, separados por coma |
+| `SIFRAH_SQL_SERVER`, `SIFRAH_SQL_DATABASE` | Servidor y base del DWH |
+| `SIFRAH_SQL_USER`, `SIFRAH_SQL_PASSWORD` | Usuario de solo lectura. Vacíos = autenticación de Windows con la identidad del grupo de aplicaciones (hacia otro servidor viaja como la cuenta de equipo del servidor) |
+
+El resto trae valores por defecto, explicados en el mismo archivo. El `.env` no se sube nunca al repositorio: ya está en `.gitignore`.
+
+## 5. Datos iniciales (solo la primera vez)
+
+El repositorio trae el pronóstico de partida en `datos\base\`. La configuración de tiendas y la versión publicada vigente **no** van en git: se copian una sola vez desde el equipo del responsable del pronóstico, con el sitio detenido.
+
+| Copiar del equipo de origen | Al servidor |
+|---|---|
+| `dashboard\datos\app.sqlite` | `C:\apps\dashboard\datos\app.sqlite` |
+| `dashboard\datos\publicado\VERSION` | `C:\apps\dashboard\datos\publicado\VERSION` |
+| La carpeta `dashboard\datos\publicado\<versión>`, cuyo nombre es el que dice `VERSION` | `C:\apps\dashboard\datos\publicado\<versión>` |
+
+Después, volver a dar permisos de escritura sobre `datos\` (los archivos copiados no los heredan siempre):
+
+```powershell
+icacls C:\apps\dashboard\datos /grant "IIS AppPool\DashboardPronostico:(OI)(CI)M" /T /Q
+```
+
+## 6. Arrancar y comprobar
+
+```powershell
+cd C:\apps\dashboard\iis
+.\iniciar.ps1 -Sitio DashboardPronostico
+```
+
+Debe responder `OK: https://<nombre-del-sitio>/salud responde.` Luego:
+
+1. Abrir `https://<nombre-del-sitio>` e ingresar con una cuenta @sifrah.com.
+2. Ingresar con un correo de `APP_ADMINS` y abrir **Administración**: debe verse el botón **Actualizar ventas**.
+3. Pulsar **Actualizar ventas** una vez. Si responde bien, arriba debe decir «Venta al» con la fecha de ayer. Si falla, el mensaje dice por qué (casi siempre es la conexión al SQL Server o el driver ODBC).
+
+## 7. Venta real diaria (automática)
+
+El propio servicio trae la venta real del DWH todos los días a las **08:30**, con reintentos a las 09:00 y a las 10:00 si la anterior falló. No hace falta el Programador de tareas de Windows: **no** usar `backend\jobs\registrar_tarea_venta.ps1`. Se controla en el `.env` con `APP_TAREA_VENTA`, `APP_VENTA_HORAS` y `APP_VENTA_TIMEOUT_MIN`. Si un día falla, un administrador puede lanzarla con el botón **Actualizar ventas**.
+
+## 8. Actualizar a una versión nueva del código
+
+```powershell
+cd C:\apps\dashboard
+git pull
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+cd frontend; npm ci; npm run build; cd ..
+cd iis; .\iniciar.ps1 -Sitio DashboardPronostico -Reciclar
+```
+
+`-Reciclar` reinicia la app sin cortar sesiones: viven en `datos\app.sqlite`, así que nadie tiene que volver a ingresar. Si solo cambió el `.env`, basta el último comando.
+
+## 9. Dónde mirar si algo falla
+
+| Síntoma | Dónde |
+|---|---|
+| El sitio no arranca (502 o 503 de IIS) | `datos\registros\uvicorn*.log` |
+| «El sitio aún no está publicado» | Faltan `datos\publicado\VERSION` o su carpeta (paso 5) |
+| No deja ingresar | URI de redirección en Entra = `APP_URL_PUBLICA` + `/api/auth/callback`; `APP_HTTPS=1` y el sitio en HTTPS |
+| La venta no se actualiza | Administración → **Actualizar ventas** (muestra el error); driver ODBC 18 y acceso de red al SQL Server |
+| La descarga del tablero en HTML tarda | Normal la primera vez después de cada actualización de venta : se arma una vez y queda guardada |
+
+Contrato técnico de la API y de los datos: [CONTRATO.md](CONTRATO.md).

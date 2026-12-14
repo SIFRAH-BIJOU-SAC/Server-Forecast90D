@@ -1,0 +1,100 @@
+{
+ "origen": "FACT_VENTAS con los filtros de SQL_VENTA (celda 3) y mapa_producto.csv; días que la forma «propia» (364 días antes) necesita y D.dr no trae",
+ "tiendas": {
+  "1": {
+   "2026-02-01": [
+    {
+     "linea": "ACCESORIO DE CABELLO",
+     "familia": "CLIP",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 3.0
+    },
+    {
+     "linea": "ACCESORIO DE CABELLO",
+     "familia": "VINCHA",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 3.0
+    },
+    {
+     "linea": "BELLEZA",
+     "familia": "ACCESORIOS DE MAQUILLAJE",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 4.0
+    },
+    {
+     "linea": "BELLEZA",
+     "familia": "CUIDADO DE LAS MANOS",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 1.0
+    },
+    {
+     "linea": "BISUTERIA",
+     "familia": "ARETE",
+     "subfamilia": "DAMAS",
+     "personalidad": "MODA",
+     "u": 6.0
+    },
+    {
+     "linea": "BISUTERIA",
+     "familia": "COLLAR + ARETE",
+     "subfamilia": "DAMAS",
+     "personalidad": "GLOW",
+     "u": 1.0
+    },
+    {
+     "linea": "BISUTERIA",
+     "familia": "COLLAR + ARETE",
+     "subfamilia": "DAMAS",
+     "personalidad": "PREMIUM",
+     "u": 2.0
+    },
+    {
+     "linea": "BISUTERIA",
+     "familia": "PULSERA",
+     "subfamilia": "DAMAS",
+     "personalidad": "GLOW",
+     "u": 2.0
+    },
+    {
+     "linea": "BISUTERIA",
+     "familia": "PULSERA",
+     "subfamilia": "DAMAS",
+     "personalidad": "MODA",
+     "u": 1.0
+    },
+    {
+     "linea": "CARTERAS Y MOCHILAS",
+     "familia": "CARTERA",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 2.0
+    },
+    {
+     "linea": "COMPLEMENTOS DE VESTIR",
+     "familia": "BOLSO DE PLAYA",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 1.0
+    },
+    {
+     "linea": "REGALERIA",
+     "familia": "LIBRERIA",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 1.0
+    },
+    {
+     "linea": "REGALERIA",
+     "familia": "REGALERIA",
+     "subfamilia": "DAMAS",
+     "personalidad": "BASICO",
+     "u": 1.0
+    }
+   ]
+  }
+ }
+}

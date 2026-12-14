@@ -1,0 +1,3075 @@
+## ingreso_escritorio
+SIFRAH
+Pronóstico de ventas
+Ingresar con Microsoft
+
+Acceso con la cuenta de Sifrah.
+
+## pronostico_cadena_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+Usuario de prueba
+Salir
+Pronóstico de unidades
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+TIENDA
+Todas las tiendas
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+LÍNEA
+Todas
+Accesorio de Cabello
+Belleza
+Bisuteria
+Calzado
+Carteras y Mochilas
+Complementos de Vestir
+Promocional
+Regaleria
+Reloj
+Ropa
+FAMILIA
+Todas
+Accesorios
+Accesorios de Maquillaje
+Anillo
+Arete
+Banana
+Billetera
+Blender
+Bobby Pin
+Bolso de Playa
+Brochas
+Canguro
+Cartera
+Cepillos
+Chalinas
+Clip
+Colet
+Collar + Arete
+Correa
+Cuidado de Cabello
+Cuidado de la Piel
+Cuidado de las Manos
+Dije
+Espejo
+Gancho
+Gorros Invierno
+Gorros Verano
+Guantes
+Lentes
+Libreria
+Ligas
+Limpieza de Piel
+Llavero
+Lonchera
+Menaje
+Mochila
+Monedero
+Organizador
+Organizador Bisuteria
+Otros Belleza
+Otros Bijou
+Otros Cartera
+Otros Complementos
+Otros Promocional
+Otros Regaleria
+Otros Ropa
+Pantuflas
+Pashminas
+Peineta
+Pico de Pato
+Porta Cosmeticos
+Pulsera
+Regaleria
+Reloj
+Ropa Interior
+Sombrero
+Tic Tac
+Tobillera
+Vanite
+Varios
+Vincha
+SUBFAMILIA
+Todas
+Damas
+Niñas
+PERSONALIDAD
+Todas
+Basico
+Casual
+Glow
+Moda
+Premium
+Limpiar filtros
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TOTAL DE DICIEMBRE 2026
+842,340
+164,103 reales + 678,237 por venir
+MISMO MES DEL AÑO ANTERIOR
+762,259
+diciembre 2025
+VARIACIÓN VS AÑO ANTERIOR
++10.5%
+por encima del año anterior (80,081)
+REAL VS PRONÓSTICO A LA FECHA
+-14.5%
+9 días con venta · WAPE 16.9%
+DÍA MÁS ALTO DEL MES
+70,468
+jueves 24 de diciembre · pronóstico
+Por semana
+Por semana
+Por día
+Mes acumulado
+Día a día · diciembre 2026
+Real en azul · pronóstico en magenta
+DÍA	REAL	PRONÓSTICO	AÑO ANTERIOR	EVENTO
+01 mar	11,958	
+12,847	11,193	
+02 mié	13,049	
+14,182	11,818	
+03 jue	15,758	
+16,686	13,278	
+04 vie	17,040	
+19,794	15,972	
+05 sáb	23,044	
+26,684	18,525	
+06 dom	20,104	
+23,016	26,050	
+07 lun	16,488	
+26,645	22,079	
+08 mar	23,659	
+28,329	23,946	Inmaculada Concepción
+09 mié	23,003	
+23,723	22,480	Feriado
+10 jue		
+18,769	14,958	Campaña Navidad
+11 vie		
+22,642	18,612	Campaña Navidad
+12 sáb		
+29,659	22,842	Campaña Navidad · Sábado de gratificación
+13 dom		
+24,447	30,710	Campaña Navidad
+14 lun		
+19,586	24,800	Campaña Navidad
+15 mar		
+21,425	19,651	Campaña Navidad
+16 mié		
+23,420	23,606	Campaña Navidad
+17 jue		
+26,223	26,274	Campaña Navidad
+18 vie		
+36,365	29,200	Campaña Navidad
+19 sáb		
+47,426	34,550	Campaña Navidad
+20 dom		
+44,826	38,133	Campaña Navidad
+21 lun		
+37,738	34,869	Campaña Navidad
+22 mar		
+43,375	34,822	Campaña Navidad
+23 mié		
+52,294	47,273	Campaña Navidad
+24 jue		
+70,468	60,961	Campaña Navidad
+25 vie	Tiendas cerradas	Navidad (cierre)
+26 sáb		
+31,343	22,874	
+27 dom		
+24,895	22,206	
+28 lun		
+21,566	19,477	
+29 mar		
+23,003	18,116	
+30 mié		
+25,891	22,533	
+31 jue		
+32,876	30,451	
+Total	164,103	870,143	762,259	+10.5% vs año anterior
+¿De dónde sale el mes?
+Clic en una fila para filtrar
+AGRUPAR POR
+Línea
+LÍNEA	UNIDADES	% DEL MES	VS AÑO ANTERIOR
+Bisuteria	
+452,588	53.7%	+17.0%
+Accesorio de Cabello	
+151,154	17.9%	+8.5%
+Carteras y Mochilas	
+70,266	8.3%	+16.1%
+Belleza	
+54,707	6.5%	-2.7%
+Complementos de Vestir	
+51,221	6.1%	+1.5%
+Regaleria	
+46,063	5.5%	+6.2%
+Promocional	
+10,282	1.2%	-44.1%
+Ropa	
+3,702	0.4%	-28.7%
+Reloj	
+2,358	0.3%	+15.0%
+Detalle por tienda
+Diciembre 2026 · Todas las tiendas
+LÍNEA / FAMILIA / SUBFAMILIA / PERSONALIDAD	PRONÓSTICO DEL MES	REAL A LA FECHA	CIERRE ESTIMADO	AÑO ANTERIOR	VAR. VS AÑO ANTERIOR	WAPE
+Total	870,143	164,103	842,340	762,259	+10.5%	16.9%
+▸Bisuteria	472,573	88,742	452,588	386,699	+17.0%	22.5%
+▸Accesorio de Cabello	153,749	34,644	151,154	139,281	+8.5%	7.5%
+▸Carteras y Mochilas	71,555	9,661	70,266	60,528	+16.1%	13.4%
+▸Belleza	56,070	10,119	54,707	56,241	-2.7%	13.5%
+▸Complementos de Vestir	49,853	9,650	51,221	50,488	+1.5%	14.2%
+▸Regaleria	47,814	9,253	46,062	43,367	+6.2%	18.9%
+▸Promocional	11,440	1,580	10,282	18,409	-44.1%	73.3%
+▸Ropa	4,585	192	3,702	5,196	-28.7%	459.9%
+▸Reloj	2,504	262	2,358	2,050	+15.0%	55.6%
+
+Cierre estimado = venta real a la fecha + pronóstico de los días que faltan.
+
+Azul: venta real · magenta: pronóstico · gris punteado: año anterior. WAPE: verde ≤ 25 %, ámbar ≤ 35 %, rojo > 35 %.
+
+## pronostico_tienda_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+Usuario de prueba
+Salir
+Pronóstico de unidades
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+TIENDA
+Todas las tiendas
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+LÍNEA
+Todas
+Accesorio de Cabello
+Belleza
+Bisuteria
+Calzado
+Carteras y Mochilas
+Complementos de Vestir
+Promocional
+Regaleria
+Reloj
+Ropa
+FAMILIA
+Todas
+Accesorios
+Accesorios de Maquillaje
+Anillo
+Arete
+Banana
+Billetera
+Blender
+Bobby Pin
+Bolso de Playa
+Brochas
+Canguro
+Cartera
+Cepillos
+Chalinas
+Clip
+Colet
+Collar + Arete
+Correa
+Cuidado de Cabello
+Cuidado de la Piel
+Cuidado de las Manos
+Dije
+Espejo
+Gancho
+Gorros Invierno
+Gorros Verano
+Guantes
+Lentes
+Libreria
+Ligas
+Limpieza de Piel
+Llavero
+Lonchera
+Menaje
+Mochila
+Monedero
+Organizador
+Organizador Bisuteria
+Otros Belleza
+Otros Bijou
+Otros Cartera
+Otros Complementos
+Otros Promocional
+Otros Regaleria
+Otros Ropa
+Pantuflas
+Pashminas
+Peineta
+Pico de Pato
+Porta Cosmeticos
+Pulsera
+Regaleria
+Reloj
+Ropa Interior
+Sombrero
+Tic Tac
+Tobillera
+Vanite
+Varios
+Vincha
+SUBFAMILIA
+Todas
+Damas
+Niñas
+PERSONALIDAD
+Todas
+Basico
+Casual
+Glow
+Moda
+Premium
+Limpiar filtros
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TOTAL DE DICIEMBRE 2026
+21,395
+4,281 reales + 17,114 por venir
+MISMO MES DEL AÑO ANTERIOR
+21,785
+diciembre 2025
+VARIACIÓN VS AÑO ANTERIOR
+-1.8%
+por debajo del año anterior (-390)
+REAL VS PRONÓSTICO A LA FECHA
+-2.6%
+9 días con venta · WAPE 12.8%
+DÍA MÁS ALTO DEL MES
+1,748
+jueves 24 de diciembre · pronóstico
+Por semana
+Por semana
+Por día
+Mes acumulado
+Día a día · diciembre 2026
+Real en azul · pronóstico en magenta
+DÍA	REAL	PRONÓSTICO	AÑO ANTERIOR	EVENTO
+01 mar	275	
+308	124	
+02 mié	217	
+332	215	
+03 jue	417	
+366	289	
+04 vie	378	
+478	386	
+05 sáb	626	
+611	527	
+06 dom	641	
+590	652	
+07 lun	413	
+496	682	
+08 mar	621	
+614	728	Inmaculada Concepción
+09 mié	693	
+601	720	Feriado
+10 jue		
+453	447	Campaña Navidad
+11 vie		
+576	538	Campaña Navidad
+12 sáb		
+741	613	Campaña Navidad · Sábado de gratificación
+13 dom		
+673	855	Campaña Navidad
+14 lun		
+464	756	Campaña Navidad
+15 mar		
+548	553	Campaña Navidad
+16 mié		
+585	707	Campaña Navidad
+17 jue		
+662	729	Campaña Navidad
+18 vie		
+917	836	Campaña Navidad
+19 sáb		
+1,160	972	Campaña Navidad
+20 dom		
+1,141	1,075	Campaña Navidad
+21 lun		
+966	1,139	Campaña Navidad
+22 mar		
+1,093	1,021	Campaña Navidad
+23 mié		
+1,282	1,332	Campaña Navidad
+24 jue		
+1,748	1,723	Campaña Navidad
+25 vie	Tiendas cerradas	Navidad (cierre)
+26 sáb		
+768	627	
+27 dom		
+702	692	
+28 lun		
+561	718	
+29 mar		
+590	522	
+30 mié		
+654	620	
+31 jue		
+831	987	
+Total	4,281	21,509	21,785	-1.8% vs año anterior
+¿De dónde sale el mes?
+Clic en una fila para filtrar
+AGRUPAR POR
+Línea
+LÍNEA	UNIDADES	% DEL MES	VS AÑO ANTERIOR
+Bisuteria	
+12,273	57.4%	+1.4%
+Accesorio de Cabello	
+3,338	15.6%	-3.3%
+Carteras y Mochilas	
+1,672	7.8%	+3.4%
+Belleza	
+1,331	6.2%	-24.2%
+Complementos de Vestir	
+1,213	5.7%	-10.1%
+Regaleria	
+1,202	5.6%	+15.0%
+Promocional	
+263	1.2%	-22.6%
+Ropa	
+62	0.3%	-9.4%
+Reloj	
+44	0.2%	-20.4%
+Detalle por tienda
+Diciembre 2026 · 011 · Mall del Sur
+LÍNEA / FAMILIA / SUBFAMILIA / PERSONALIDAD	PRONÓSTICO DEL MES	REAL A LA FECHA	CIERRE ESTIMADO	AÑO ANTERIOR	VAR. VS AÑO ANTERIOR	WAPE
+Total	21,509	4,281	21,395	21,785	-1.8%	3.4%
+▸Bisuteria	12,567	2,281	12,273	12,102	+1.4%	12.9%
+▸Accesorio de Cabello	3,258	816	3,338	3,453	-3.3%	15.0%
+▸Carteras y Mochilas	1,658	239	1,672	1,617	+3.4%	5.7%
+▸Belleza	1,214	359	1,331	1,757	-24.2%	32.5%
+▸Complementos de Vestir	1,260	206	1,212	1,349	-10.1%	23.1%
+▸Regaleria	1,204	284	1,202	1,045	+15.0%	3.7%
+▸Promocional	229	88	263	339	-22.6%	38.5%
+▸Ropa	77	0	62	68	-9.4%	–
+▸Reloj	42	8	44	55	-20.4%	52.5%
+
+Cierre estimado = venta real a la fecha + pronóstico de los días que faltan.
+
+Azul: venta real · magenta: pronóstico · gris punteado: año anterior. WAPE: verde ≤ 25 %, ámbar ≤ 35 %, rojo > 35 %.
+
+## tiendas_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+Usuario de prueba
+Salir
+Tiendas
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+SE PRONOSTICAN
+105
+NO ENTRAN
+11
+PRONÓSTICO DICIEMBRE 2026
+842,285
+Tiendas que se pronostican
+BUSCAR TIENDA
+TIENDA	VENDE DESDE	VENTA ÚLTIMOS 30 DÍAS	PRONÓSTICO DICIEMBRE 2026	% DEL MES	ESTADO
+011Mall del Sur	02-08-2025	12,833	
+21,509	2.6%	Con historia
+072Gamarra	02-08-2025	10,648	
+18,864	2.2%	Con historia
+048Mall Plaza Trujillo	02-08-2025	9,377	
+16,675	2.0%	Con historia
+067Mall Aventura Sjl	02-08-2025	8,282	
+15,708	1.9%	Con historia
+042Plaza San Miguel	02-08-2025	8,692	
+15,066	1.8%	Con historia
+037Jockey Plaza	02-08-2025	8,132	
+14,821	1.8%	Con historia
+044Real Plaza Piura	02-08-2025	5,266	
+14,806	1.8%	Con historia
+031Mall Plaza Comas	02-08-2025	8,919	
+14,496	1.7%	Con historia
+066Mall del Sur 2 Cierra el 31-12-2026	02-08-2025	7,443	
+14,439	1.7%	Con historia
+111Gamarra 2	01-08-2026	10,428	
+13,851	1.6%	Nueva
+056Real Plaza Centro Civico	02-08-2025	7,374	
+12,999	1.5%	Con historia
+009Plaza Norte	02-08-2025	6,748	
+12,871	1.5%	Con historia
+097Real Plaza Juliaca	02-08-2025	7,976	
+12,260	1.5%	Con historia
+019Real Plaza Primavera	02-08-2025	6,316	
+12,115	1.4%	Con historia
+049Jesus Maria	02-08-2025	8,109	
+11,785	1.4%	Con historia
+036Arequipa Mall Plaza	02-08-2025	8,265	
+11,748	1.4%	Con historia
+007Piura	02-08-2025	4,895	
+11,342	1.3%	Con historia
+092Mega Plaza Independencia	02-08-2025	6,062	
+11,301	1.3%	Con historia
+055Real Plaza Guardia Civil	02-08-2025	6,003	
+11,242	1.3%	Con historia
+040Open Plaza Huancayo	02-08-2025	7,245	
+10,906	1.3%	Con historia
+043Open Plaza Piura	02-08-2025	5,296	
+10,566	1.3%	Con historia
+021Mall Santa Anita	02-08-2025	5,858	
+10,555	1.3%	Con historia
+073Chimbote Ladislao Espinar	02-08-2025	5,436	
+10,506	1.2%	Con historia
+012Plaza Lima Sur	02-08-2025	6,012	
+10,481	1.2%	Con historia
+100Mall Aventura Arequipa R	06-12-2025	6,944	
+10,461	1.2%	Nueva
+065Trujillo Gamarra	02-08-2025	6,700	
+10,445	1.2%	Con historia
+020Rambla Brasil	02-08-2025	6,108	
+10,276	1.2%	Con historia
+014Mall Plaza Bellavista	02-08-2025	5,533	
+10,270	1.2%	Con historia
+060Real Plaza Cusco	02-08-2025	6,984	
+10,035	1.2%	Con historia
+016Jr.de la Union	02-08-2025	6,278	
+9,849	1.2%	Con historia
+030Mall Aventura Chiclayo	02-08-2025	5,211	
+9,781	1.2%	Con historia
+083Open Plaza Canta Callao	02-08-2025	5,061	
+9,547	1.1%	Con historia
+033La Placita	02-08-2025	5,101	
+9,454	1.1%	Con historia
+058Jockey Plaza 2	02-08-2025	5,792	
+9,452	1.1%	Con historia
+064Plaza Center Lurin	02-08-2025	4,240	
+9,332	1.1%	Con historia
+103Golf Trujillo	29-11-2026	2,165	
+9,195	1.1%	Proyectada
+022Real Plaza Puruchuco	02-08-2025	4,617	
+9,188	1.1%	Con historia
+006Higuereta	02-08-2025	5,881	
+9,085	1.1%	Con historia
+085Real Plaza Cajamarca	29-10-2025	6,330	
+8,992	1.1%	Nueva
+052Real Plaza Huancayo	02-08-2025	5,775	
+8,944	1.1%	Con historia
+045Open Plaza Atocongo	02-08-2025	6,537	
+8,818	1.0%	Con historia
+063Real Plaza Villa Maria del Triunfo	02-08-2025	4,699	
+8,794	1.0%	Con historia
+041Magdalena 2	02-08-2025	4,944	
+8,748	1.0%	Con historia
+008Chacarilla	02-08-2025	5,396	
+8,724	1.0%	Con historia
+047Plaza Norte 2	02-08-2025	4,660	
+8,708	1.0%	Con historia
+035Minka	02-08-2025	3,793	
+8,372	1.0%	Con historia
+071Arequipa Mercaderes	02-08-2025	6,074	
+8,329	1.0%	Con historia
+002Magdalena	02-08-2025	4,166	
+8,246	1.0%	Con historia
+077Mega Plaza Ica	02-08-2025	4,364	
+8,127	1.0%	Con historia
+004Larco	02-08-2025	5,004	
+8,025	1.0%	Con historia
+107Mall Plaza Huanuco	04-11-2026	2,948	
+7,980	0.9%	Proyectada
+062Real Plaza Pucallpa	02-08-2025	4,339	
+7,892	0.9%	Con historia
+034Royal Plaza	02-08-2025	4,562	
+7,812	0.9%	Con historia
+015Metro San Juan de Lurigancho	02-08-2025	5,205	
+7,553	0.9%	Con historia
+046Real Plaza Pro	02-08-2025	4,438	
+7,403	0.9%	Con historia
+017Metro Plaza Norte	02-08-2025	4,221	
+7,365	0.9%	Con historia
+080Plaza del Sol Huacho	02-08-2025	3,471	
+7,220	0.9%	Con historia
+096Mall Plaza Trujillo 2	02-08-2025	4,344	
+7,194	0.9%	Con historia
+082Arnaldo Marquez	02-08-2025	4,348	
+7,176	0.9%	Con historia
+115Mega Plaza Jaen	25-11-2026	2,717	
+7,020	0.8%	Proyectada
+088Portal F Trujillo	02-10-2025	3,535	
+6,833	0.8%	Nueva
+068Trujillo Pizarro	02-08-2025	3,760	
+6,799	0.8%	Con historia
+101Mega Plaza Chimbote	08-12-2025	3,764	
+6,798	0.8%	Nueva
+026Plaza Vea Piura	02-08-2025	3,306	
+6,607	0.8%	Con historia
+N10Gamarra 3	–	0	
+6,596	0.8%	Proyectada
+051Santo Domingo Arequipa	02-08-2025	4,778	
+6,538	0.8%	Con historia
+057El Sol Cusco	02-08-2025	4,423	
+6,348	0.8%	Con historia
+090Mega Plaza Barranca	02-08-2025	3,247	
+6,212	0.7%	Con historia
+076Plaza Vea Higuereta	02-08-2025	3,868	
+6,132	0.7%	Con historia
+078Real Plaza Huanuco	02-08-2025	3,201	
+5,901	0.7%	Con historia
+106Mall Plaza Angamos R	01-08-2026	4,936	
+5,849	0.7%	Nueva
+053Plaza Center Moquegua	02-08-2025	3,778	
+5,725	0.7%	Con historia
+N06Megaplaza Cajamarca	–	0	
+5,486	0.7%	Proyectada
+059Mall Aventura Iquitos	02-08-2025	3,119	
+5,366	0.6%	Con historia
+050Real Plaza Arequipa	02-08-2025	2,920	
+5,347	0.6%	Con historia
+061Plaza Center Tumbes	02-08-2025	2,853	
+5,275	0.6%	Con historia
+039Open Plaza la Marina	02-08-2025	3,170	
+5,162	0.6%	Con historia
+069Plaza Vea Salaverry	02-08-2025	3,494	
+5,101	0.6%	Con historia
+116Qhatu Plaza	27-10-2026	3,306	
+5,074	0.6%	Proyectada
+N07Porongoche 2	–	0	
+5,024	0.6%	Proyectada
+013Arequipa Cc	02-08-2025	3,128	
+4,899	0.6%	Con historia
+024Metro Breña	02-08-2025	2,802	
+4,864	0.6%	Con historia
+113Huancayo Real 2	14-08-2026	3,756	
+4,739	0.6%	Nueva
+099Tottus Jockey Plaza	04-09-2025	2,462	
+4,725	0.6%	Con historia
+118Jockey Plaza Outlet	12-11-2026	6,687	
+4,697	0.6%	Proyectada
+079Plaza del Sol Piura	02-08-2025	2,137	
+4,676	0.6%	Con historia
+010Canada	02-08-2025	2,474	
+4,661	0.6%	Con historia
+081Mega Plaza Chincha	02-08-2025	2,448	
+4,657	0.6%	Con historia
+094Arenales	02-08-2025	2,615	
+4,419	0.5%	Con historia
+074Plaza Vea Chincha	02-08-2025	2,296	
+4,388	0.5%	Con historia
+093Tottus los Olivos	02-08-2025	2,513	
+4,338	0.5%	Con historia
+089Mega Plaza Pisco	02-08-2025	1,726	
+4,275	0.5%	Con historia
+032Bajada Balta	02-08-2025	2,598	
+3,866	0.5%	Con historia
+091Mega Plaza Ves 1	01-08-2026	2,796	
+3,737	0.4%	Nueva
+054Portal la Molina	02-08-2025	2,088	
+3,530	0.4%	Con historia
+108Mall Plaza Chiclayo	21-08-2026	2,746	
+3,518	0.4%	Nueva
+075Plaza Vea Chimbote	02-08-2025	2,054	
+3,243	0.4%	Con historia
+114Outlet Arauco Arequipa	14-08-2026	2,341	
+2,533	0.3%	Nueva
+025Metro Plaza Lima Sur	02-08-2025	1,331	
+2,353	0.3%	Con historia
+086Boulevard Punta Hermosa	02-08-2025	1,132	
+2,296	0.3%	Con historia
+095Wong Aurora Cierra el 31-12-2026	04-08-2025	1,076	
+2,085	0.2%	Con historia
+102Boulevard Asia	06-12-2025	1,043	
+1,819	0.2%	Nueva
+098Parque la Molina	02-08-2025	881	
+1,738	0.2%	Con historia
+001E-commerce	02-08-2025	1,641	
+1,702	0.2%	Proyectada
+N09Real Plaza Sullana	–	0	
+1,637	0.2%	Proyectada
+Tiendas que no entran
+TIENDA	MOTIVO
+N04Jockey Plaza Outlet	Código provisional
+N03Megaplaza Jaen	Código provisional
+N08Murgia Trujillo	Código provisional
+N02Open Plaza Huanuco	Código provisional
+N01Qhtatu Plaza	Código provisional
+084Huancayo Real	Fuera del pronóstico
+018Mall Aventura Arequipa	Fuera del pronóstico
+023Metro Garzon	Fuera del pronóstico
+038Open Plaza Angamos	Fuera del pronóstico
+070Plaza Vea Trujillo	Fuera del pronóstico
+005Schell Miraflores	Fuera del pronóstico
+Cierres de tienda
+Pronóstico que deja de sumar en cada mes, en unidades y soles
+TIENDA	ÚLTIMO DÍA DE OPERACIÓN	OCTUBRE 2026	NOVIEMBRE 2026	DICIEMBRE 2026	ENERO 2027
+066Mall del Sur 2	31-12-2026	–	–	–	5,730 S/ 114,786
+095Wong Aurora	31-12-2026	–	–	–	1,187 S/ 27,418
+
+## resumen_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+Usuario de prueba
+Salir
+Resumen
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TIENDAS
+11
+6 abiertas · 5 por abrir
+PROYECTADO DE DICIEMBRE 2026
+54,412
+PRESUPUESTO DE DICIEMBRE 2026
+S/ 1,276,000
+-2.3%
+VENTA REAL A LA FECHA
+0
+Tiendas proyectadas
+TIENDA	APERTURA	TIENDA ESPEJO	% DEL PRESUPUESTO	PRESUPUESTO (S/)	PROYECTADO	VS PRESUPUESTO	REAL A LA FECHA
+1E-commerce	27-08-2025	Su propia venta	–	S/ 50,000	1,702	-0.1%	–
+116Qhatu Plaza	27-10-2026	22	–	S/ 150,000	5,074	-20.2%	–
+107Open Plaza Huanuco	04-11-2026	78	–	S/ 175,000	7,980	+0.0%	–
+118Jockey Plaza Outlet	12-11-2026	45	–	S/ 100,000	4,697	+0.2%	–
+115Megaplaza Jaen	25-11-2026	85	–	S/ 150,000	7,020	+0.3%	–
+103Golf Trujillo	29-11-2026	88	–	S/ 225,000	9,195	-0.0%	–
+N06Megaplaza Cajamarca	17-12-2026	85	–	S/ 119,000	5,486	+0.0%	–
+N07Porongoche 2	19-12-2026	100	–	S/ 119,000	5,024	-0.1%	–
+N09Real Plaza Sullana	19-12-2026	79	–	S/ 40,000	1,637	+0.1%	–
+N10Gamarra 3	19-12-2026	72	–	S/ 148,000	6,596	-0.0%	–
+N08Murgia Trujillo	01-02-2027	88	–	–	0	–	–
+106Mall Plaza Angamos	–	–	–	S/ 145,000	–	-100.0%	–
+108Mall Plaza Chiclayo	–	–	–	S/ 175,000	–	-100.0%	–
+111Gamarra 2	–	–	–	S/ 450,000	–	-100.0%	–
+113Huancayo Real 2	–	–	–	S/ 250,000	–	-100.0%	–
+114Outlet Arauco Arequipa	–	–	–	S/ 77,500	–	-100.0%	–
+Resumen por semana
+Pronóstico
+Real
+Real + pronóstico
+Descargar CSV
+LÍNEA	FAMILIA	SUBFAMILIA	PERSONALIDAD	SEMANA 1 (1–6 DIC)	SEMANA 2 (7–13 DIC)	SEMANA 3 (14–20 DIC)	SEMANA 4 (21–27 DIC)	SEMANA 5 (28–31 DIC)	TOTAL
+Total	113,209	174,214	219,271	260,113	103,336	870,143
+Accesorio de Cabello	Banana	Damas	Basico	241	329	344	315	166	1,396
+Accesorio de Cabello	Bobby Pin	Damas	Basico	1,063	1,421	1,431	1,267	690	5,871
+Accesorio de Cabello	Clip	Damas	Basico	7,984	11,329	12,024	10,818	5,620	47,776
+Accesorio de Cabello	Clip	Niñas	Basico	237	319	346	315	144	1,362
+Accesorio de Cabello	Colet	Damas	Basico	1,309	1,728	1,705	1,566	850	7,157
+Accesorio de Cabello	Colet	Niñas	Basico	223	242	290	332	131	1,217
+Accesorio de Cabello	Gancho	Damas	Basico	1,696	2,245	2,203	1,901	931	8,976
+Accesorio de Cabello	Gancho	Niñas	Basico	326	421	350	677	163	1,936
+Accesorio de Cabello	Ligas	Damas	Basico	1,980	2,598	2,579	2,299	1,194	10,650
+Accesorio de Cabello	Ligas	Niñas	Basico	482	660	834	965	277	3,219
+Accesorio de Cabello	Peineta	Damas	Basico	161	199	200	173	74	807
+Accesorio de Cabello	Pico de Pato	Damas	Basico	1,199	1,639	1,612	1,419	699	6,568
+Accesorio de Cabello	Pico de Pato	Niñas	Basico	843	1,212	1,210	1,976	800	6,040
+Accesorio de Cabello	Tic Tac	Damas	Basico	462	606	608	528	279	2,483
+Accesorio de Cabello	Tic Tac	Niñas	Basico	407	505	514	519	260	2,205
+Accesorio de Cabello	Vincha	Damas	Basico	2,173	2,933	2,835	2,534	1,286	11,761
+Accesorio de Cabello	Vincha	Niñas	Basico	671	919	855	780	322	3,546
+Belleza	Accesorios de Maquillaje	Damas	Basico	1,995	2,932	3,105	2,723	1,208	11,964
+Belleza	Blender	Damas	Basico	33	49	50	60	31	223
+Belleza	Brochas	Damas	Basico	42	57	58	65	35	256
+Belleza	Cepillos	Damas	Basico	49	66	67	81	41	304
+Belleza	Cuidado de Cabello	Damas	Basico	1,754	2,649	3,571	4,368	1,580	13,922
+Belleza	Cuidado de la Piel	Damas	Basico	618	1,182	1,896	2,896	864	7,455
+Belleza	Cuidado de las Manos	Damas	Basico	135	230	273	259	127	1,024
+Belleza	Espejo	Damas	Basico	35	50	49	54	29	216
+Belleza	Otros Belleza	Damas	Basico	381	429	413	355	155	1,734
+Belleza	Porta Cosmeticos	Damas	Basico	130	141	230	413	90	1,003
+Bisuteria	Anillo	Damas	Casual	188	324	793	925	408	2,638
+Bisuteria	Anillo	Damas	Glow	4,099	4,691	5,897	6,438	3,253	24,377
+Bisuteria	Anillo	Damas	Moda	2,779	3,552	5,363	6,036	3,003	20,732
+Bisuteria	Anillo	Damas	Premium	168	213	475	501	204	1,561
+Bisuteria	Arete	Damas	Casual	376	496	959	1,266	562	3,659
+Bisuteria	Arete	Damas	Glow	2,306	3,925	3,789	4,215	1,875	16,109
+Bisuteria	Arete	Damas	Moda	20,866	32,491	38,561	44,674	20,204	156,795
+Bisuteria	Arete	Damas	Premium	7,170	12,630	15,581	19,014	7,928	62,322
+Bisuteria	Arete	Niñas	Premium	80	136	375	393	153	1,136
+Bisuteria	Collar + Arete	Damas	Casual	621	934	1,296	1,608	648	5,107
+Bisuteria	Collar + Arete	Damas	Glow	2,387	4,573	5,238	6,588	2,380	21,165
+Bisuteria	Collar + Arete	Damas	Moda	5,847	7,565	8,555	10,622	4,714	37,303
+Bisuteria	Collar + Arete	Damas	Premium	5,217	6,009	7,253	9,366	3,269	31,114
+Bisuteria	Collar + Arete	Niñas	Premium	87	145	326	342	125	1,026
+Bisuteria	Dije	Damas	Moda	252	158	448	424	171	1,453
+Bisuteria	Dije	Damas	Premium	4	19	66	66	29	183
+Bisuteria	Pulsera	Damas	Casual	519	1,416	2,241	2,790	1,105	8,070
+Bisuteria	Pulsera	Damas	Glow	1,853	2,708	2,766	3,060	1,255	11,642
+Bisuteria	Pulsera	Damas	Moda	7,588	11,463	14,268	17,566	7,482	58,367
+Bisuteria	Pulsera	Damas	Premium	1,441	1,765	2,246	2,624	1,006	9,082
+Bisuteria	Tobillera	Damas	Moda	18	112	442	450	204	1,225
+Carteras y Mochilas	Billetera	Damas	Basico	1,103	1,871	2,738	4,311	1,415	11,438
+Carteras y Mochilas	Canguro	Damas	Basico	165	389	324	289	51	1,217
+Carteras y Mochilas	Cartera	Damas	Basico	3,956	7,100	13,422	15,435	2,971	42,883
+Carteras y Mochilas	Cartera	Niñas	Basico	42	34	154	418	68	716
+Carteras y Mochilas	Mochila	Damas	Basico	146	314	339	256	61	1,116
+Carteras y Mochilas	Monedero	Damas	Basico	576	949	1,062	995	396	3,978
+Carteras y Mochilas	Otros Cartera	Damas	Basico	4	3	7	17	2	33
+Carteras y Mochilas	Otros Carteras y Mochilas	Damas	Basico	8	11	22	45	6	91
+Carteras y Mochilas	Vanite	Damas	Basico	879	1,455	1,424	1,412	941	6,111
+Complementos de Vestir	Bolso de Playa	Damas	Basico	144	252	292	865	210	1,763
+Complementos de Vestir	Bolso de Playa	Niñas	Basico	32	143	89	317	48	628
+Complementos de Vestir	Chalinas	Damas	Basico	152	245	288	284	99	1,068
+Complementos de Vestir	Chalinas	Niñas	Basico	0	3	4	23	2	31
+Complementos de Vestir	Correa	Damas	Basico	1,084	1,489	1,926	2,353	1,177	8,030
+Complementos de Vestir	Correa	Niñas	Basico	43	103	118	179	56	499
+Complementos de Vestir	Gorros Invierno	Damas	Basico	47	76	98	118	50	390
+Complementos de Vestir	Gorros Invierno	Niñas	Basico	8	14	28	22	6	79
+Complementos de Vestir	Gorros Verano	Damas	Basico	702	1,253	1,295	1,996	1,271	6,518
+Complementos de Vestir	Gorros Verano	Niñas	Basico	351	562	821	1,372	431	3,538
+Complementos de Vestir	Guantes	Damas	Basico	40	55	73	82	45	295
+Complementos de Vestir	Guantes	Niñas	Basico	13	17	21	24	15	90
+Complementos de Vestir	Lentes	Damas	Basico	2,584	3,368	4,054	4,999	2,411	17,416
+Complementos de Vestir	Lentes	Niñas	Basico	87	212	333	506	301	1,440
+Complementos de Vestir	Otros Complementos	Damas	Basico	13	13	16	37	2	80
+Complementos de Vestir	Pashminas	Damas	Basico	403	520	498	376	160	1,958
+Complementos de Vestir	Sombrero	Damas	Basico	474	1,035	1,091	2,820	1,007	6,427
+Complementos de Vestir	Sombrero	Niñas	Basico	28	82	64	383	88	645
+Promocional	Accesorios	Damas	Basico	0	1	1	1	0	3
+Promocional	Arete	Damas	Basico	9	11	15	30	11	75
+Promocional	Lonchera	Damas	Basico	2	30	46	38	1	116
+Promocional	Mochila	Damas	Basico	2	3	8	9	3	26
+Promocional	Organizador	Damas	Basico	0	0	0	1	0	1
+Promocional	Otros Bijou	Damas	Basico	2	21	87	180	41	332
+Promocional	Otros Cartera	Damas	Basico	1	0	1	2	1	4
+Promocional	Otros Promocional	Damas	Basico	623	846	880	763	398	3,509
+Promocional	Pulsera	Damas	Basico	218	386	448	242	70	1,363
+Promocional	Regaleria	Damas	Basico	33	49	75	91	63	311
+Promocional	Varios	Damas	Basico	2	1	1	2	0	5
+Regaleria	Libreria	Damas	Basico	3,509	4,939	3,324	4,099	721	16,591
+Regaleria	Llavero	Damas	Basico	57	91	93	68	26	334
+Regaleria	Menaje	Damas	Basico	303	385	384	356	123	1,551
+Regaleria	Otros Regaleria	Damas	Basico	420	448	440	414	186	1,908
+Regaleria	Regaleria	Damas	Basico	3,648	5,440	5,806	5,177	2,242	22,313
+Reloj	Reloj	Damas	Basico	171	243	347	512	140	1,414
+Ropa	Ropa Interior	Damas	Basico	345	526	666	588	295	2,420
+
+## metricas_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+Usuario de prueba
+Salir
+Métricas
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+WAPE · CADENA
+16.9%
+SESGO · CADENA
++16.9%
+Por línea
+Días con venta real del mes. Sesgo positivo: el pronóstico quedó por encima de la venta.
+LÍNEA	WAPE	SESGO
+Accesorio de Cabello	10.8%	+7.5%
+Belleza	26.6%	+13.5%
+Bisuteria	22.5%	+22.5%
+Calzado	–	–
+Carteras y Mochilas	15.2%	+13.4%
+Complementos de Vestir	22.1%	-14.2%
+Promocional	73.3%	+73.3%
+Regaleria	18.9%	+18.9%
+Reloj	68.9%	+55.6%
+Ropa	459.9%	+459.9%
+
+## admin_tiendas_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+✦
+Administración
+Administrador de prueba
+Salir
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+TIENDA	TIENDA ESPEJO	MONTO OCTUBRE 2026 (S/)	MONTO NOVIEMBRE 2026 (S/)	MONTO DICIEMBRE 2026 (S/)	MONTO ENERO 2027 (S/)	APERTURA	CIERRE	
+EDITAR
+
+1E-commerce	Su propia venta	S/ 12,000	S/ 50,000	S/ 50,000	S/ 52,627	–	–	Editar
+103Golf Trujillo	88 · Portal F Trujillo	S/ 0	S/ 4,600	S/ 225,000	S/ 94,500	29-11-2026	–	Editar
+106Mall Plaza Angamos	–	S/ 84,000	S/ 80,000	S/ 145,000	S/ 80,000	–	–	Editar
+107Open Plaza Huanuco	78 · Real Plaza Huanuco	S/ 0	S/ 48,000	S/ 175,000	S/ 73,500	04-11-2026	–	Editar
+108Mall Plaza Chiclayo	–	S/ 50,000	S/ 55,000	S/ 175,000	S/ 73,500	–	–	Editar
+111Gamarra 2	–	S/ 187,000	S/ 200,000	S/ 450,000	S/ 189,000	–	–	Editar
+113Huancayo Real 2	–	S/ 55,000	S/ 70,000	S/ 250,000	S/ 105,000	–	–	Editar
+114Outlet Arauco Arequipa	–	S/ 29,000	S/ 35,000	S/ 77,500	S/ 33,000	–	–	Editar
+115Megaplaza Jaen	85 · Real Plaza Cajamarca	S/ 0	S/ 5,000	S/ 150,000	S/ 63,000	29-11-2026	–	Editar
+116Qhatu Plaza	22 · Real Plaza Puruchuco	S/ 3,000	S/ 50,000	S/ 150,000	S/ 60,000	29-10-2026	–	Editar
+118Jockey Plaza Outlet	45 · Open Plaza Atocongo	S/ 0	S/ 25,500	S/ 100,000	S/ 42,000	12-11-2026	–	Editar
+N06Megaplaza Cajamarca	85 · Real Plaza Cajamarca	S/ 0	S/ 0	S/ 119,000	S/ 94,500	17-12-2026	–	Editar
+N07Porongoche 2	100 · Mall Aventura Arequipa R	S/ 0	S/ 0	S/ 119,000	S/ 80,000	19-12-2026	–	Editar
+N08Murgia Trujillo	88 · Portal F Trujillo	S/ 0	S/ 0	S/ 0	S/ 0	01-02-2027	–	Editar
+N09Real Plaza Sullana	79 · Plaza del Sol Piura	S/ 0	S/ 0	S/ 40,000	S/ 50,000	19-12-2026	–	Editar
+N10Gamarra 3	72 · Gamarra	S/ 0	S/ 0	S/ 148,000	S/ 210,000	19-12-2026	–	Editar
+
+## admin_guardado_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+✦
+Administración
+Administrador de prueba
+Salir
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+
+Guardado. Versión 20261210T201555-c0f58f.
+
+TIENDA	TIENDA ESPEJO	MONTO OCTUBRE 2026 (S/)	MONTO NOVIEMBRE 2026 (S/)	MONTO DICIEMBRE 2026 (S/)	MONTO ENERO 2027 (S/)	APERTURA	CIERRE	
+EDITAR
+
+1E-commerce	Su propia venta	S/ 12,000	S/ 50,000	S/ 50,000	S/ 52,627	–	–	Editar
+103Golf Trujillo	88 · Portal F Trujillo	S/ 0	S/ 4,600	S/ 225,000	S/ 94,500	29-11-2026	–	Editar
+106Mall Plaza Angamos	–	S/ 84,000	S/ 80,000	S/ 145,000	S/ 80,000	–	–	Editar
+107Open Plaza Huanuco	78 · Real Plaza Huanuco	S/ 0	S/ 48,000	S/ 175,000	S/ 73,500	04-11-2026	–	Editar
+108Mall Plaza Chiclayo	–	S/ 50,000	S/ 55,000	S/ 175,000	S/ 73,500	–	–	Editar
+111Gamarra 2	–	S/ 187,000	S/ 200,000	S/ 450,000	S/ 189,000	–	–	Editar
+113Huancayo Real 2	–	S/ 55,000	S/ 70,000	S/ 250,000	S/ 105,000	–	–	Editar
+114Outlet Arauco Arequipa	–	S/ 29,000	S/ 35,000	S/ 77,500	S/ 33,000	–	–	Editar
+115Megaplaza Jaen	85 · Real Plaza Cajamarca	S/ 0	S/ 5,000	S/ 150,000	S/ 63,000	29-11-2026	–	Editar
+116Qhatu Plaza	22 · Real Plaza Puruchuco	S/ 3,000	S/ 50,000	S/ 150,000	S/ 60,000	29-10-2026	–	Editar
+118Jockey Plaza Outlet	45 · Open Plaza Atocongo	S/ 0	S/ 25,500	S/ 100,000	S/ 42,000	12-11-2026	–	Editar
+N06Megaplaza Cajamarca	85 · Real Plaza Cajamarca	S/ 0	S/ 0	S/ 119,000	S/ 94,500	17-12-2026	–	Editar
+N07Porongoche 2	100 · Mall Aventura Arequipa R	S/ 0	S/ 0	S/ 119,000	S/ 80,000	19-12-2026	–	Editar
+N08Murgia Trujillo	88 · Portal F Trujillo	S/ 0	S/ 0	S/ 0	S/ 0	16-01-2027	–	Editar
+N09Real Plaza Sullana	79 · Plaza del Sol Piura	S/ 0	S/ 0	S/ 40,000	S/ 50,000	19-12-2026	–	Editar
+N10Gamarra 3	72 · Gamarra	S/ 0	S/ 0	S/ 148,000	S/ 210,000	19-12-2026	–	Editar
+
+## admin_cierres_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+✦
+Administración
+Administrador de prueba
+Salir
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+TIENDA
+Elegir
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+ÚLTIMO DÍA DE OPERACIÓN
+Programar cierre
+
+## admin_plantilla_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+✦
+Administración
+Administrador de prueba
+Salir
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+Estado actual de las tiendas y sus objetivos. Corrige o agrega filas y súbela.
+Descargar plantilla
+ARCHIVO DE LA PLANTILLA (.XLSX)
+Revisar cambios
+
+## admin_historial_escritorio
+Ir al contenido
+SIFRAH
+DATA INTELLIGENCE
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+✦
+Administración
+Administrador de prueba
+Salir
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+FECHA	USUARIO	ACCIÓN	DETALLE	VERSIÓN
+10-12-2026 15:15	admin@sifrah.com	tienda	N08: apertura 2027-02-01 → 2027-01-16	20261210T201555-c0f58f
+10-12-2026 15:15	carga inicial	carga inicial	16 tiendas y 2 cierres	–
+
+## ingreso_celular
+SIFRAH
+Pronóstico de ventas
+Ingresar con Microsoft
+
+Acceso con la cuenta de Sifrah.
+
+## pronostico_cadena_celular
+Ir al contenido
+SIFRAH
+☰
+Pronóstico de unidades
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+TIENDA
+Todas las tiendas
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+LÍNEA
+Todas
+Accesorio de Cabello
+Belleza
+Bisuteria
+Calzado
+Carteras y Mochilas
+Complementos de Vestir
+Promocional
+Regaleria
+Reloj
+Ropa
+FAMILIA
+Todas
+Accesorios
+Accesorios de Maquillaje
+Anillo
+Arete
+Banana
+Billetera
+Blender
+Bobby Pin
+Bolso de Playa
+Brochas
+Canguro
+Cartera
+Cepillos
+Chalinas
+Clip
+Colet
+Collar + Arete
+Correa
+Cuidado de Cabello
+Cuidado de la Piel
+Cuidado de las Manos
+Dije
+Espejo
+Gancho
+Gorros Invierno
+Gorros Verano
+Guantes
+Lentes
+Libreria
+Ligas
+Limpieza de Piel
+Llavero
+Lonchera
+Menaje
+Mochila
+Monedero
+Organizador
+Organizador Bisuteria
+Otros Belleza
+Otros Bijou
+Otros Cartera
+Otros Complementos
+Otros Promocional
+Otros Regaleria
+Otros Ropa
+Pantuflas
+Pashminas
+Peineta
+Pico de Pato
+Porta Cosmeticos
+Pulsera
+Regaleria
+Reloj
+Ropa Interior
+Sombrero
+Tic Tac
+Tobillera
+Vanite
+Varios
+Vincha
+SUBFAMILIA
+Todas
+Damas
+Niñas
+PERSONALIDAD
+Todas
+Basico
+Casual
+Glow
+Moda
+Premium
+Limpiar filtros
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TOTAL DE DICIEMBRE 2026
+842,340
+164,103 reales + 678,237 por venir
+MISMO MES DEL AÑO ANTERIOR
+762,259
+diciembre 2025
+VARIACIÓN VS AÑO ANTERIOR
++10.5%
+por encima del año anterior (80,081)
+REAL VS PRONÓSTICO A LA FECHA
+-14.5%
+9 días con venta · WAPE 16.9%
+DÍA MÁS ALTO DEL MES
+70,468
+jueves 24 de diciembre · pronóstico
+Por semana
+Por semana
+Por día
+Mes acumulado
+Día a día · diciembre 2026
+Real en azul · pronóstico en magenta
+DÍA	REAL	PRONÓSTICO	AÑO ANTERIOR	EVENTO
+01 mar	11,958	
+12,847	11,193	
+02 mié	13,049	
+14,182	11,818	
+03 jue	15,758	
+16,686	13,278	
+04 vie	17,040	
+19,794	15,972	
+05 sáb	23,044	
+26,684	18,525	
+06 dom	20,104	
+23,016	26,050	
+07 lun	16,488	
+26,645	22,079	
+08 mar	23,659	
+28,329	23,946	Inmaculada Concepción
+09 mié	23,003	
+23,723	22,480	Feriado
+10 jue		
+18,769	14,958	Campaña Navidad
+11 vie		
+22,642	18,612	Campaña Navidad
+12 sáb		
+29,659	22,842	Campaña Navidad · Sábado de gratificación
+13 dom		
+24,447	30,710	Campaña Navidad
+14 lun		
+19,586	24,800	Campaña Navidad
+15 mar		
+21,425	19,651	Campaña Navidad
+16 mié		
+23,420	23,606	Campaña Navidad
+17 jue		
+26,223	26,274	Campaña Navidad
+18 vie		
+36,365	29,200	Campaña Navidad
+19 sáb		
+47,426	34,550	Campaña Navidad
+20 dom		
+44,826	38,133	Campaña Navidad
+21 lun		
+37,738	34,869	Campaña Navidad
+22 mar		
+43,375	34,822	Campaña Navidad
+23 mié		
+52,294	47,273	Campaña Navidad
+24 jue		
+70,468	60,961	Campaña Navidad
+25 vie	Tiendas cerradas	Navidad (cierre)
+26 sáb		
+31,343	22,874	
+27 dom		
+24,895	22,206	
+28 lun		
+21,566	19,477	
+29 mar		
+23,003	18,116	
+30 mié		
+25,891	22,533	
+31 jue		
+32,876	30,451	
+Total	164,103	870,143	762,259	+10.5% vs año anterior
+¿De dónde sale el mes?
+Clic en una fila para filtrar
+AGRUPAR POR
+Línea
+LÍNEA	UNIDADES	% DEL MES	VS AÑO ANTERIOR
+Bisuteria	
+452,588	53.7%	+17.0%
+Accesorio de Cabello	
+151,154	17.9%	+8.5%
+Carteras y Mochilas	
+70,266	8.3%	+16.1%
+Belleza	
+54,707	6.5%	-2.7%
+Complementos de Vestir	
+51,221	6.1%	+1.5%
+Regaleria	
+46,063	5.5%	+6.2%
+Promocional	
+10,282	1.2%	-44.1%
+Ropa	
+3,702	0.4%	-28.7%
+Reloj	
+2,358	0.3%	+15.0%
+Detalle por tienda
+Diciembre 2026 · Todas las tiendas
+LÍNEA / FAMILIA / SUBFAMILIA / PERSONALIDAD	PRONÓSTICO DEL MES	REAL A LA FECHA	CIERRE ESTIMADO	AÑO ANTERIOR	VAR. VS AÑO ANTERIOR	WAPE
+Total	870,143	164,103	842,340	762,259	+10.5%	16.9%
+▸Bisuteria	472,573	88,742	452,588	386,699	+17.0%	22.5%
+▸Accesorio de Cabello	153,749	34,644	151,154	139,281	+8.5%	7.5%
+▸Carteras y Mochilas	71,555	9,661	70,266	60,528	+16.1%	13.4%
+▸Belleza	56,070	10,119	54,707	56,241	-2.7%	13.5%
+▸Complementos de Vestir	49,853	9,650	51,221	50,488	+1.5%	14.2%
+▸Regaleria	47,814	9,253	46,062	43,367	+6.2%	18.9%
+▸Promocional	11,440	1,580	10,282	18,409	-44.1%	73.3%
+▸Ropa	4,585	192	3,702	5,196	-28.7%	459.9%
+▸Reloj	2,504	262	2,358	2,050	+15.0%	55.6%
+
+Cierre estimado = venta real a la fecha + pronóstico de los días que faltan.
+
+Azul: venta real · magenta: pronóstico · gris punteado: año anterior. WAPE: verde ≤ 25 %, ámbar ≤ 35 %, rojo > 35 %.
+
+## pronostico_tienda_celular
+Ir al contenido
+SIFRAH
+☰
+Pronóstico de unidades
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+TIENDA
+Todas las tiendas
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+LÍNEA
+Todas
+Accesorio de Cabello
+Belleza
+Bisuteria
+Calzado
+Carteras y Mochilas
+Complementos de Vestir
+Promocional
+Regaleria
+Reloj
+Ropa
+FAMILIA
+Todas
+Accesorios
+Accesorios de Maquillaje
+Anillo
+Arete
+Banana
+Billetera
+Blender
+Bobby Pin
+Bolso de Playa
+Brochas
+Canguro
+Cartera
+Cepillos
+Chalinas
+Clip
+Colet
+Collar + Arete
+Correa
+Cuidado de Cabello
+Cuidado de la Piel
+Cuidado de las Manos
+Dije
+Espejo
+Gancho
+Gorros Invierno
+Gorros Verano
+Guantes
+Lentes
+Libreria
+Ligas
+Limpieza de Piel
+Llavero
+Lonchera
+Menaje
+Mochila
+Monedero
+Organizador
+Organizador Bisuteria
+Otros Belleza
+Otros Bijou
+Otros Cartera
+Otros Complementos
+Otros Promocional
+Otros Regaleria
+Otros Ropa
+Pantuflas
+Pashminas
+Peineta
+Pico de Pato
+Porta Cosmeticos
+Pulsera
+Regaleria
+Reloj
+Ropa Interior
+Sombrero
+Tic Tac
+Tobillera
+Vanite
+Varios
+Vincha
+SUBFAMILIA
+Todas
+Damas
+Niñas
+PERSONALIDAD
+Todas
+Basico
+Casual
+Glow
+Moda
+Premium
+Limpiar filtros
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TOTAL DE DICIEMBRE 2026
+21,395
+4,281 reales + 17,114 por venir
+MISMO MES DEL AÑO ANTERIOR
+21,785
+diciembre 2025
+VARIACIÓN VS AÑO ANTERIOR
+-1.8%
+por debajo del año anterior (-390)
+REAL VS PRONÓSTICO A LA FECHA
+-2.6%
+9 días con venta · WAPE 12.8%
+DÍA MÁS ALTO DEL MES
+1,748
+jueves 24 de diciembre · pronóstico
+Por semana
+Por semana
+Por día
+Mes acumulado
+Día a día · diciembre 2026
+Real en azul · pronóstico en magenta
+DÍA	REAL	PRONÓSTICO	AÑO ANTERIOR	EVENTO
+01 mar	275	
+308	124	
+02 mié	217	
+332	215	
+03 jue	417	
+366	289	
+04 vie	378	
+478	386	
+05 sáb	626	
+611	527	
+06 dom	641	
+590	652	
+07 lun	413	
+496	682	
+08 mar	621	
+614	728	Inmaculada Concepción
+09 mié	693	
+601	720	Feriado
+10 jue		
+453	447	Campaña Navidad
+11 vie		
+576	538	Campaña Navidad
+12 sáb		
+741	613	Campaña Navidad · Sábado de gratificación
+13 dom		
+673	855	Campaña Navidad
+14 lun		
+464	756	Campaña Navidad
+15 mar		
+548	553	Campaña Navidad
+16 mié		
+585	707	Campaña Navidad
+17 jue		
+662	729	Campaña Navidad
+18 vie		
+917	836	Campaña Navidad
+19 sáb		
+1,160	972	Campaña Navidad
+20 dom		
+1,141	1,075	Campaña Navidad
+21 lun		
+966	1,139	Campaña Navidad
+22 mar		
+1,093	1,021	Campaña Navidad
+23 mié		
+1,282	1,332	Campaña Navidad
+24 jue		
+1,748	1,723	Campaña Navidad
+25 vie	Tiendas cerradas	Navidad (cierre)
+26 sáb		
+768	627	
+27 dom		
+702	692	
+28 lun		
+561	718	
+29 mar		
+590	522	
+30 mié		
+654	620	
+31 jue		
+831	987	
+Total	4,281	21,509	21,785	-1.8% vs año anterior
+¿De dónde sale el mes?
+Clic en una fila para filtrar
+AGRUPAR POR
+Línea
+LÍNEA	UNIDADES	% DEL MES	VS AÑO ANTERIOR
+Bisuteria	
+12,273	57.4%	+1.4%
+Accesorio de Cabello	
+3,338	15.6%	-3.3%
+Carteras y Mochilas	
+1,672	7.8%	+3.4%
+Belleza	
+1,331	6.2%	-24.2%
+Complementos de Vestir	
+1,213	5.7%	-10.1%
+Regaleria	
+1,202	5.6%	+15.0%
+Promocional	
+263	1.2%	-22.6%
+Ropa	
+62	0.3%	-9.4%
+Reloj	
+44	0.2%	-20.4%
+Detalle por tienda
+Diciembre 2026 · 011 · Mall del Sur
+LÍNEA / FAMILIA / SUBFAMILIA / PERSONALIDAD	PRONÓSTICO DEL MES	REAL A LA FECHA	CIERRE ESTIMADO	AÑO ANTERIOR	VAR. VS AÑO ANTERIOR	WAPE
+Total	21,509	4,281	21,395	21,785	-1.8%	3.4%
+▸Bisuteria	12,567	2,281	12,273	12,102	+1.4%	12.9%
+▸Accesorio de Cabello	3,258	816	3,338	3,453	-3.3%	15.0%
+▸Carteras y Mochilas	1,658	239	1,672	1,617	+3.4%	5.7%
+▸Belleza	1,214	359	1,331	1,757	-24.2%	32.5%
+▸Complementos de Vestir	1,260	206	1,212	1,349	-10.1%	23.1%
+▸Regaleria	1,204	284	1,202	1,045	+15.0%	3.7%
+▸Promocional	229	88	263	339	-22.6%	38.5%
+▸Ropa	77	0	62	68	-9.4%	–
+▸Reloj	42	8	44	55	-20.4%	52.5%
+
+Cierre estimado = venta real a la fecha + pronóstico de los días que faltan.
+
+Azul: venta real · magenta: pronóstico · gris punteado: año anterior. WAPE: verde ≤ 25 %, ámbar ≤ 35 %, rojo > 35 %.
+
+## menu_celular
+Ir al contenido
+SIFRAH
+✕
+✦
+Pronóstico
+✦
+Tiendas
+✦
+Resumen
+✦
+Métricas
+Usuario de prueba
+Salir
+Pronóstico de unidades
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+TIENDA
+Todas las tiendas
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+LÍNEA
+Todas
+Accesorio de Cabello
+Belleza
+Bisuteria
+Calzado
+Carteras y Mochilas
+Complementos de Vestir
+Promocional
+Regaleria
+Reloj
+Ropa
+FAMILIA
+Todas
+Accesorios
+Accesorios de Maquillaje
+Anillo
+Arete
+Banana
+Billetera
+Blender
+Bobby Pin
+Bolso de Playa
+Brochas
+Canguro
+Cartera
+Cepillos
+Chalinas
+Clip
+Colet
+Collar + Arete
+Correa
+Cuidado de Cabello
+Cuidado de la Piel
+Cuidado de las Manos
+Dije
+Espejo
+Gancho
+Gorros Invierno
+Gorros Verano
+Guantes
+Lentes
+Libreria
+Ligas
+Limpieza de Piel
+Llavero
+Lonchera
+Menaje
+Mochila
+Monedero
+Organizador
+Organizador Bisuteria
+Otros Belleza
+Otros Bijou
+Otros Cartera
+Otros Complementos
+Otros Promocional
+Otros Regaleria
+Otros Ropa
+Pantuflas
+Pashminas
+Peineta
+Pico de Pato
+Porta Cosmeticos
+Pulsera
+Regaleria
+Reloj
+Ropa Interior
+Sombrero
+Tic Tac
+Tobillera
+Vanite
+Varios
+Vincha
+SUBFAMILIA
+Todas
+Damas
+Niñas
+PERSONALIDAD
+Todas
+Basico
+Casual
+Glow
+Moda
+Premium
+Limpiar filtros
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TOTAL DE DICIEMBRE 2026
+21,395
+4,281 reales + 17,114 por venir
+MISMO MES DEL AÑO ANTERIOR
+21,785
+diciembre 2025
+VARIACIÓN VS AÑO ANTERIOR
+-1.8%
+por debajo del año anterior (-390)
+REAL VS PRONÓSTICO A LA FECHA
+-2.6%
+9 días con venta · WAPE 12.8%
+DÍA MÁS ALTO DEL MES
+1,748
+jueves 24 de diciembre · pronóstico
+Por semana
+Por semana
+Por día
+Mes acumulado
+Día a día · diciembre 2026
+Real en azul · pronóstico en magenta
+DÍA	REAL	PRONÓSTICO	AÑO ANTERIOR	EVENTO
+01 mar	275	
+308	124	
+02 mié	217	
+332	215	
+03 jue	417	
+366	289	
+04 vie	378	
+478	386	
+05 sáb	626	
+611	527	
+06 dom	641	
+590	652	
+07 lun	413	
+496	682	
+08 mar	621	
+614	728	Inmaculada Concepción
+09 mié	693	
+601	720	Feriado
+10 jue		
+453	447	Campaña Navidad
+11 vie		
+576	538	Campaña Navidad
+12 sáb		
+741	613	Campaña Navidad · Sábado de gratificación
+13 dom		
+673	855	Campaña Navidad
+14 lun		
+464	756	Campaña Navidad
+15 mar		
+548	553	Campaña Navidad
+16 mié		
+585	707	Campaña Navidad
+17 jue		
+662	729	Campaña Navidad
+18 vie		
+917	836	Campaña Navidad
+19 sáb		
+1,160	972	Campaña Navidad
+20 dom		
+1,141	1,075	Campaña Navidad
+21 lun		
+966	1,139	Campaña Navidad
+22 mar		
+1,093	1,021	Campaña Navidad
+23 mié		
+1,282	1,332	Campaña Navidad
+24 jue		
+1,748	1,723	Campaña Navidad
+25 vie	Tiendas cerradas	Navidad (cierre)
+26 sáb		
+768	627	
+27 dom		
+702	692	
+28 lun		
+561	718	
+29 mar		
+590	522	
+30 mié		
+654	620	
+31 jue		
+831	987	
+Total	4,281	21,509	21,785	-1.8% vs año anterior
+¿De dónde sale el mes?
+Clic en una fila para filtrar
+AGRUPAR POR
+Línea
+LÍNEA	UNIDADES	% DEL MES	VS AÑO ANTERIOR
+Bisuteria	
+12,273	57.4%	+1.4%
+Accesorio de Cabello	
+3,338	15.6%	-3.3%
+Carteras y Mochilas	
+1,672	7.8%	+3.4%
+Belleza	
+1,331	6.2%	-24.2%
+Complementos de Vestir	
+1,213	5.7%	-10.1%
+Regaleria	
+1,202	5.6%	+15.0%
+Promocional	
+263	1.2%	-22.6%
+Ropa	
+62	0.3%	-9.4%
+Reloj	
+44	0.2%	-20.4%
+Detalle por tienda
+Diciembre 2026 · 011 · Mall del Sur
+LÍNEA / FAMILIA / SUBFAMILIA / PERSONALIDAD	PRONÓSTICO DEL MES	REAL A LA FECHA	CIERRE ESTIMADO	AÑO ANTERIOR	VAR. VS AÑO ANTERIOR	WAPE
+Total	21,509	4,281	21,395	21,785	-1.8%	3.4%
+▸Bisuteria	12,567	2,281	12,273	12,102	+1.4%	12.9%
+▸Accesorio de Cabello	3,258	816	3,338	3,453	-3.3%	15.0%
+▸Carteras y Mochilas	1,658	239	1,672	1,617	+3.4%	5.7%
+▸Belleza	1,214	359	1,331	1,757	-24.2%	32.5%
+▸Complementos de Vestir	1,260	206	1,212	1,349	-10.1%	23.1%
+▸Regaleria	1,204	284	1,202	1,045	+15.0%	3.7%
+▸Promocional	229	88	263	339	-22.6%	38.5%
+▸Ropa	77	0	62	68	-9.4%	–
+▸Reloj	42	8	44	55	-20.4%	52.5%
+
+Cierre estimado = venta real a la fecha + pronóstico de los días que faltan.
+
+Azul: venta real · magenta: pronóstico · gris punteado: año anterior. WAPE: verde ≤ 25 %, ámbar ≤ 35 %, rojo > 35 %.
+
+## tiendas_celular
+Ir al contenido
+SIFRAH
+☰
+Tiendas
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+SE PRONOSTICAN
+105
+NO ENTRAN
+11
+PRONÓSTICO DICIEMBRE 2026
+842,285
+Tiendas que se pronostican
+BUSCAR TIENDA
+TIENDA	VENDE DESDE	VENTA ÚLTIMOS 30 DÍAS	PRONÓSTICO DICIEMBRE 2026	% DEL MES	ESTADO
+011Mall del Sur	02-08-2025	12,833	
+21,509	2.6%	Con historia
+072Gamarra	02-08-2025	10,648	
+18,864	2.2%	Con historia
+048Mall Plaza Trujillo	02-08-2025	9,377	
+16,675	2.0%	Con historia
+067Mall Aventura Sjl	02-08-2025	8,282	
+15,708	1.9%	Con historia
+042Plaza San Miguel	02-08-2025	8,692	
+15,066	1.8%	Con historia
+037Jockey Plaza	02-08-2025	8,132	
+14,821	1.8%	Con historia
+044Real Plaza Piura	02-08-2025	5,266	
+14,806	1.8%	Con historia
+031Mall Plaza Comas	02-08-2025	8,919	
+14,496	1.7%	Con historia
+066Mall del Sur 2 Cierra el 31-12-2026	02-08-2025	7,443	
+14,439	1.7%	Con historia
+111Gamarra 2	01-08-2026	10,428	
+13,851	1.6%	Nueva
+056Real Plaza Centro Civico	02-08-2025	7,374	
+12,999	1.5%	Con historia
+009Plaza Norte	02-08-2025	6,748	
+12,871	1.5%	Con historia
+097Real Plaza Juliaca	02-08-2025	7,976	
+12,260	1.5%	Con historia
+019Real Plaza Primavera	02-08-2025	6,316	
+12,115	1.4%	Con historia
+049Jesus Maria	02-08-2025	8,109	
+11,785	1.4%	Con historia
+036Arequipa Mall Plaza	02-08-2025	8,265	
+11,748	1.4%	Con historia
+007Piura	02-08-2025	4,895	
+11,342	1.3%	Con historia
+092Mega Plaza Independencia	02-08-2025	6,062	
+11,301	1.3%	Con historia
+055Real Plaza Guardia Civil	02-08-2025	6,003	
+11,242	1.3%	Con historia
+040Open Plaza Huancayo	02-08-2025	7,245	
+10,906	1.3%	Con historia
+043Open Plaza Piura	02-08-2025	5,296	
+10,566	1.3%	Con historia
+021Mall Santa Anita	02-08-2025	5,858	
+10,555	1.3%	Con historia
+073Chimbote Ladislao Espinar	02-08-2025	5,436	
+10,506	1.2%	Con historia
+012Plaza Lima Sur	02-08-2025	6,012	
+10,481	1.2%	Con historia
+100Mall Aventura Arequipa R	06-12-2025	6,944	
+10,461	1.2%	Nueva
+065Trujillo Gamarra	02-08-2025	6,700	
+10,445	1.2%	Con historia
+020Rambla Brasil	02-08-2025	6,108	
+10,276	1.2%	Con historia
+014Mall Plaza Bellavista	02-08-2025	5,533	
+10,270	1.2%	Con historia
+060Real Plaza Cusco	02-08-2025	6,984	
+10,035	1.2%	Con historia
+016Jr.de la Union	02-08-2025	6,278	
+9,849	1.2%	Con historia
+030Mall Aventura Chiclayo	02-08-2025	5,211	
+9,781	1.2%	Con historia
+083Open Plaza Canta Callao	02-08-2025	5,061	
+9,547	1.1%	Con historia
+033La Placita	02-08-2025	5,101	
+9,454	1.1%	Con historia
+058Jockey Plaza 2	02-08-2025	5,792	
+9,452	1.1%	Con historia
+064Plaza Center Lurin	02-08-2025	4,240	
+9,332	1.1%	Con historia
+103Golf Trujillo	29-11-2026	2,165	
+9,195	1.1%	Proyectada
+022Real Plaza Puruchuco	02-08-2025	4,617	
+9,188	1.1%	Con historia
+006Higuereta	02-08-2025	5,881	
+9,085	1.1%	Con historia
+085Real Plaza Cajamarca	29-10-2025	6,330	
+8,992	1.1%	Nueva
+052Real Plaza Huancayo	02-08-2025	5,775	
+8,944	1.1%	Con historia
+045Open Plaza Atocongo	02-08-2025	6,537	
+8,818	1.0%	Con historia
+063Real Plaza Villa Maria del Triunfo	02-08-2025	4,699	
+8,794	1.0%	Con historia
+041Magdalena 2	02-08-2025	4,944	
+8,748	1.0%	Con historia
+008Chacarilla	02-08-2025	5,396	
+8,724	1.0%	Con historia
+047Plaza Norte 2	02-08-2025	4,660	
+8,708	1.0%	Con historia
+035Minka	02-08-2025	3,793	
+8,372	1.0%	Con historia
+071Arequipa Mercaderes	02-08-2025	6,074	
+8,329	1.0%	Con historia
+002Magdalena	02-08-2025	4,166	
+8,246	1.0%	Con historia
+077Mega Plaza Ica	02-08-2025	4,364	
+8,127	1.0%	Con historia
+004Larco	02-08-2025	5,004	
+8,025	1.0%	Con historia
+107Mall Plaza Huanuco	04-11-2026	2,948	
+7,980	0.9%	Proyectada
+062Real Plaza Pucallpa	02-08-2025	4,339	
+7,892	0.9%	Con historia
+034Royal Plaza	02-08-2025	4,562	
+7,812	0.9%	Con historia
+015Metro San Juan de Lurigancho	02-08-2025	5,205	
+7,553	0.9%	Con historia
+046Real Plaza Pro	02-08-2025	4,438	
+7,403	0.9%	Con historia
+017Metro Plaza Norte	02-08-2025	4,221	
+7,365	0.9%	Con historia
+080Plaza del Sol Huacho	02-08-2025	3,471	
+7,220	0.9%	Con historia
+096Mall Plaza Trujillo 2	02-08-2025	4,344	
+7,194	0.9%	Con historia
+082Arnaldo Marquez	02-08-2025	4,348	
+7,176	0.9%	Con historia
+115Mega Plaza Jaen	25-11-2026	2,717	
+7,020	0.8%	Proyectada
+088Portal F Trujillo	02-10-2025	3,535	
+6,833	0.8%	Nueva
+068Trujillo Pizarro	02-08-2025	3,760	
+6,799	0.8%	Con historia
+101Mega Plaza Chimbote	08-12-2025	3,764	
+6,798	0.8%	Nueva
+026Plaza Vea Piura	02-08-2025	3,306	
+6,607	0.8%	Con historia
+N10Gamarra 3	–	0	
+6,596	0.8%	Proyectada
+051Santo Domingo Arequipa	02-08-2025	4,778	
+6,538	0.8%	Con historia
+057El Sol Cusco	02-08-2025	4,423	
+6,348	0.8%	Con historia
+090Mega Plaza Barranca	02-08-2025	3,247	
+6,212	0.7%	Con historia
+076Plaza Vea Higuereta	02-08-2025	3,868	
+6,132	0.7%	Con historia
+078Real Plaza Huanuco	02-08-2025	3,201	
+5,901	0.7%	Con historia
+106Mall Plaza Angamos R	01-08-2026	4,936	
+5,849	0.7%	Nueva
+053Plaza Center Moquegua	02-08-2025	3,778	
+5,725	0.7%	Con historia
+N06Megaplaza Cajamarca	–	0	
+5,486	0.7%	Proyectada
+059Mall Aventura Iquitos	02-08-2025	3,119	
+5,366	0.6%	Con historia
+050Real Plaza Arequipa	02-08-2025	2,920	
+5,347	0.6%	Con historia
+061Plaza Center Tumbes	02-08-2025	2,853	
+5,275	0.6%	Con historia
+039Open Plaza la Marina	02-08-2025	3,170	
+5,162	0.6%	Con historia
+069Plaza Vea Salaverry	02-08-2025	3,494	
+5,101	0.6%	Con historia
+116Qhatu Plaza	27-10-2026	3,306	
+5,074	0.6%	Proyectada
+N07Porongoche 2	–	0	
+5,024	0.6%	Proyectada
+013Arequipa Cc	02-08-2025	3,128	
+4,899	0.6%	Con historia
+024Metro Breña	02-08-2025	2,802	
+4,864	0.6%	Con historia
+113Huancayo Real 2	14-08-2026	3,756	
+4,739	0.6%	Nueva
+099Tottus Jockey Plaza	04-09-2025	2,462	
+4,725	0.6%	Con historia
+118Jockey Plaza Outlet	12-11-2026	6,687	
+4,697	0.6%	Proyectada
+079Plaza del Sol Piura	02-08-2025	2,137	
+4,676	0.6%	Con historia
+010Canada	02-08-2025	2,474	
+4,661	0.6%	Con historia
+081Mega Plaza Chincha	02-08-2025	2,448	
+4,657	0.6%	Con historia
+094Arenales	02-08-2025	2,615	
+4,419	0.5%	Con historia
+074Plaza Vea Chincha	02-08-2025	2,296	
+4,388	0.5%	Con historia
+093Tottus los Olivos	02-08-2025	2,513	
+4,338	0.5%	Con historia
+089Mega Plaza Pisco	02-08-2025	1,726	
+4,275	0.5%	Con historia
+032Bajada Balta	02-08-2025	2,598	
+3,866	0.5%	Con historia
+091Mega Plaza Ves 1	01-08-2026	2,796	
+3,737	0.4%	Nueva
+054Portal la Molina	02-08-2025	2,088	
+3,530	0.4%	Con historia
+108Mall Plaza Chiclayo	21-08-2026	2,746	
+3,518	0.4%	Nueva
+075Plaza Vea Chimbote	02-08-2025	2,054	
+3,243	0.4%	Con historia
+114Outlet Arauco Arequipa	14-08-2026	2,341	
+2,533	0.3%	Nueva
+025Metro Plaza Lima Sur	02-08-2025	1,331	
+2,353	0.3%	Con historia
+086Boulevard Punta Hermosa	02-08-2025	1,132	
+2,296	0.3%	Con historia
+095Wong Aurora Cierra el 31-12-2026	04-08-2025	1,076	
+2,085	0.2%	Con historia
+102Boulevard Asia	06-12-2025	1,043	
+1,819	0.2%	Nueva
+098Parque la Molina	02-08-2025	881	
+1,738	0.2%	Con historia
+001E-commerce	02-08-2025	1,641	
+1,702	0.2%	Proyectada
+N09Real Plaza Sullana	–	0	
+1,637	0.2%	Proyectada
+Tiendas que no entran
+TIENDA	MOTIVO
+N04Jockey Plaza Outlet	Código provisional
+N03Megaplaza Jaen	Código provisional
+N08Murgia Trujillo	Código provisional
+N02Open Plaza Huanuco	Código provisional
+N01Qhtatu Plaza	Código provisional
+084Huancayo Real	Fuera del pronóstico
+018Mall Aventura Arequipa	Fuera del pronóstico
+023Metro Garzon	Fuera del pronóstico
+038Open Plaza Angamos	Fuera del pronóstico
+070Plaza Vea Trujillo	Fuera del pronóstico
+005Schell Miraflores	Fuera del pronóstico
+Cierres de tienda
+Pronóstico que deja de sumar en cada mes, en unidades y soles
+TIENDA	ÚLTIMO DÍA DE OPERACIÓN	OCTUBRE 2026	NOVIEMBRE 2026	DICIEMBRE 2026	ENERO 2027
+066Mall del Sur 2	31-12-2026	–	–	–	5,730 S/ 114,786
+095Wong Aurora	31-12-2026	–	–	–	1,187 S/ 27,418
+
+## resumen_celular
+Ir al contenido
+SIFRAH
+☰
+Resumen
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+TIENDAS
+11
+6 abiertas · 5 por abrir
+PROYECTADO DE DICIEMBRE 2026
+54,412
+PRESUPUESTO DE DICIEMBRE 2026
+S/ 1,276,000
+-2.3%
+VENTA REAL A LA FECHA
+0
+Tiendas proyectadas
+TIENDA	APERTURA	TIENDA ESPEJO	% DEL PRESUPUESTO	PRESUPUESTO (S/)	PROYECTADO	VS PRESUPUESTO	REAL A LA FECHA
+1E-commerce	27-08-2025	Su propia venta	–	S/ 50,000	1,702	-0.1%	–
+116Qhatu Plaza	27-10-2026	22	–	S/ 150,000	5,074	-20.2%	–
+107Open Plaza Huanuco	04-11-2026	78	–	S/ 175,000	7,980	+0.0%	–
+118Jockey Plaza Outlet	12-11-2026	45	–	S/ 100,000	4,697	+0.2%	–
+115Megaplaza Jaen	25-11-2026	85	–	S/ 150,000	7,020	+0.3%	–
+103Golf Trujillo	29-11-2026	88	–	S/ 225,000	9,195	-0.0%	–
+N06Megaplaza Cajamarca	17-12-2026	85	–	S/ 119,000	5,486	+0.0%	–
+N07Porongoche 2	19-12-2026	100	–	S/ 119,000	5,024	-0.1%	–
+N09Real Plaza Sullana	19-12-2026	79	–	S/ 40,000	1,637	+0.1%	–
+N10Gamarra 3	19-12-2026	72	–	S/ 148,000	6,596	-0.0%	–
+N08Murgia Trujillo	16-01-2027	88	–	–	0	–	–
+106Mall Plaza Angamos	–	–	–	S/ 145,000	–	-100.0%	–
+108Mall Plaza Chiclayo	–	–	–	S/ 175,000	–	-100.0%	–
+111Gamarra 2	–	–	–	S/ 450,000	–	-100.0%	–
+113Huancayo Real 2	–	–	–	S/ 250,000	–	-100.0%	–
+114Outlet Arauco Arequipa	–	–	–	S/ 77,500	–	-100.0%	–
+Resumen por semana
+Pronóstico
+Real
+Real + pronóstico
+Descargar CSV
+LÍNEA	FAMILIA	SUBFAMILIA	PERSONALIDAD	SEMANA 1 (1–6 DIC)	SEMANA 2 (7–13 DIC)	SEMANA 3 (14–20 DIC)	SEMANA 4 (21–27 DIC)	SEMANA 5 (28–31 DIC)	TOTAL
+Total	113,209	174,214	219,271	260,113	103,336	870,143
+Accesorio de Cabello	Banana	Damas	Basico	241	329	344	315	166	1,396
+Accesorio de Cabello	Bobby Pin	Damas	Basico	1,063	1,421	1,431	1,267	690	5,871
+Accesorio de Cabello	Clip	Damas	Basico	7,984	11,329	12,024	10,818	5,620	47,776
+Accesorio de Cabello	Clip	Niñas	Basico	237	319	346	315	144	1,362
+Accesorio de Cabello	Colet	Damas	Basico	1,309	1,728	1,705	1,566	850	7,157
+Accesorio de Cabello	Colet	Niñas	Basico	223	242	290	332	131	1,217
+Accesorio de Cabello	Gancho	Damas	Basico	1,696	2,245	2,203	1,901	931	8,976
+Accesorio de Cabello	Gancho	Niñas	Basico	326	421	350	677	163	1,936
+Accesorio de Cabello	Ligas	Damas	Basico	1,980	2,598	2,579	2,299	1,194	10,650
+Accesorio de Cabello	Ligas	Niñas	Basico	482	660	834	965	277	3,219
+Accesorio de Cabello	Peineta	Damas	Basico	161	199	200	173	74	807
+Accesorio de Cabello	Pico de Pato	Damas	Basico	1,199	1,639	1,612	1,419	699	6,568
+Accesorio de Cabello	Pico de Pato	Niñas	Basico	843	1,212	1,210	1,976	800	6,040
+Accesorio de Cabello	Tic Tac	Damas	Basico	462	606	608	528	279	2,483
+Accesorio de Cabello	Tic Tac	Niñas	Basico	407	505	514	519	260	2,205
+Accesorio de Cabello	Vincha	Damas	Basico	2,173	2,933	2,835	2,534	1,286	11,761
+Accesorio de Cabello	Vincha	Niñas	Basico	671	919	855	780	322	3,546
+Belleza	Accesorios de Maquillaje	Damas	Basico	1,995	2,932	3,105	2,723	1,208	11,964
+Belleza	Blender	Damas	Basico	33	49	50	60	31	223
+Belleza	Brochas	Damas	Basico	42	57	58	65	35	256
+Belleza	Cepillos	Damas	Basico	49	66	67	81	41	304
+Belleza	Cuidado de Cabello	Damas	Basico	1,754	2,649	3,571	4,368	1,580	13,922
+Belleza	Cuidado de la Piel	Damas	Basico	618	1,182	1,896	2,896	864	7,455
+Belleza	Cuidado de las Manos	Damas	Basico	135	230	273	259	127	1,024
+Belleza	Espejo	Damas	Basico	35	50	49	54	29	216
+Belleza	Otros Belleza	Damas	Basico	381	429	413	355	155	1,734
+Belleza	Porta Cosmeticos	Damas	Basico	130	141	230	413	90	1,003
+Bisuteria	Anillo	Damas	Casual	188	324	793	925	408	2,638
+Bisuteria	Anillo	Damas	Glow	4,099	4,691	5,897	6,438	3,253	24,377
+Bisuteria	Anillo	Damas	Moda	2,779	3,552	5,363	6,036	3,003	20,732
+Bisuteria	Anillo	Damas	Premium	168	213	475	501	204	1,561
+Bisuteria	Arete	Damas	Casual	376	496	959	1,266	562	3,659
+Bisuteria	Arete	Damas	Glow	2,306	3,925	3,789	4,215	1,875	16,109
+Bisuteria	Arete	Damas	Moda	20,866	32,491	38,561	44,674	20,204	156,795
+Bisuteria	Arete	Damas	Premium	7,170	12,630	15,581	19,014	7,928	62,322
+Bisuteria	Arete	Niñas	Premium	80	136	375	393	153	1,136
+Bisuteria	Collar + Arete	Damas	Casual	621	934	1,296	1,608	648	5,107
+Bisuteria	Collar + Arete	Damas	Glow	2,387	4,573	5,238	6,588	2,380	21,165
+Bisuteria	Collar + Arete	Damas	Moda	5,847	7,565	8,555	10,622	4,714	37,303
+Bisuteria	Collar + Arete	Damas	Premium	5,217	6,009	7,253	9,366	3,269	31,114
+Bisuteria	Collar + Arete	Niñas	Premium	87	145	326	342	125	1,026
+Bisuteria	Dije	Damas	Moda	252	158	448	424	171	1,453
+Bisuteria	Dije	Damas	Premium	4	19	66	66	29	183
+Bisuteria	Pulsera	Damas	Casual	519	1,416	2,241	2,790	1,105	8,070
+Bisuteria	Pulsera	Damas	Glow	1,853	2,708	2,766	3,060	1,255	11,642
+Bisuteria	Pulsera	Damas	Moda	7,588	11,463	14,268	17,566	7,482	58,367
+Bisuteria	Pulsera	Damas	Premium	1,441	1,765	2,246	2,624	1,006	9,082
+Bisuteria	Tobillera	Damas	Moda	18	112	442	450	204	1,225
+Carteras y Mochilas	Billetera	Damas	Basico	1,103	1,871	2,738	4,311	1,415	11,438
+Carteras y Mochilas	Canguro	Damas	Basico	165	389	324	289	51	1,217
+Carteras y Mochilas	Cartera	Damas	Basico	3,956	7,100	13,422	15,435	2,971	42,883
+Carteras y Mochilas	Cartera	Niñas	Basico	42	34	154	418	68	716
+Carteras y Mochilas	Mochila	Damas	Basico	146	314	339	256	61	1,116
+Carteras y Mochilas	Monedero	Damas	Basico	576	949	1,062	995	396	3,978
+Carteras y Mochilas	Otros Cartera	Damas	Basico	4	3	7	17	2	33
+Carteras y Mochilas	Otros Carteras y Mochilas	Damas	Basico	8	11	22	45	6	91
+Carteras y Mochilas	Vanite	Damas	Basico	879	1,455	1,424	1,412	941	6,111
+Complementos de Vestir	Bolso de Playa	Damas	Basico	144	252	292	865	210	1,763
+Complementos de Vestir	Bolso de Playa	Niñas	Basico	32	143	89	317	48	628
+Complementos de Vestir	Chalinas	Damas	Basico	152	245	288	284	99	1,068
+Complementos de Vestir	Chalinas	Niñas	Basico	0	3	4	23	2	31
+Complementos de Vestir	Correa	Damas	Basico	1,084	1,489	1,926	2,353	1,177	8,030
+Complementos de Vestir	Correa	Niñas	Basico	43	103	118	179	56	499
+Complementos de Vestir	Gorros Invierno	Damas	Basico	47	76	98	118	50	390
+Complementos de Vestir	Gorros Invierno	Niñas	Basico	8	14	28	22	6	79
+Complementos de Vestir	Gorros Verano	Damas	Basico	702	1,253	1,295	1,996	1,271	6,518
+Complementos de Vestir	Gorros Verano	Niñas	Basico	351	562	821	1,372	431	3,538
+Complementos de Vestir	Guantes	Damas	Basico	40	55	73	82	45	295
+Complementos de Vestir	Guantes	Niñas	Basico	13	17	21	24	15	90
+Complementos de Vestir	Lentes	Damas	Basico	2,584	3,368	4,054	4,999	2,411	17,416
+Complementos de Vestir	Lentes	Niñas	Basico	87	212	333	506	301	1,440
+Complementos de Vestir	Otros Complementos	Damas	Basico	13	13	16	37	2	80
+Complementos de Vestir	Pashminas	Damas	Basico	403	520	498	376	160	1,958
+Complementos de Vestir	Sombrero	Damas	Basico	474	1,035	1,091	2,820	1,007	6,427
+Complementos de Vestir	Sombrero	Niñas	Basico	28	82	64	383	88	645
+Promocional	Accesorios	Damas	Basico	0	1	1	1	0	3
+Promocional	Arete	Damas	Basico	9	11	15	30	11	75
+Promocional	Lonchera	Damas	Basico	2	30	46	38	1	116
+Promocional	Mochila	Damas	Basico	2	3	8	9	3	26
+Promocional	Organizador	Damas	Basico	0	0	0	1	0	1
+Promocional	Otros Bijou	Damas	Basico	2	21	87	180	41	332
+Promocional	Otros Cartera	Damas	Basico	1	0	1	2	1	4
+Promocional	Otros Promocional	Damas	Basico	623	846	880	763	398	3,509
+Promocional	Pulsera	Damas	Basico	218	386	448	242	70	1,363
+Promocional	Regaleria	Damas	Basico	33	49	75	91	63	311
+Promocional	Varios	Damas	Basico	2	1	1	2	0	5
+Regaleria	Libreria	Damas	Basico	3,509	4,939	3,324	4,099	721	16,591
+Regaleria	Llavero	Damas	Basico	57	91	93	68	26	334
+Regaleria	Menaje	Damas	Basico	303	385	384	356	123	1,551
+Regaleria	Otros Regaleria	Damas	Basico	420	448	440	414	186	1,908
+Regaleria	Regaleria	Damas	Basico	3,648	5,440	5,806	5,177	2,242	22,313
+Reloj	Reloj	Damas	Basico	171	243	347	512	140	1,414
+Ropa	Ropa Interior	Damas	Basico	345	526	666	588	295	2,420
+
+## metricas_celular
+Ir al contenido
+SIFRAH
+☰
+Métricas
+
+Último pronóstico: 10-12-2026
+
+Unidades
+Soles (S/)
+Octubre 2026
+Noviembre 2026
+Diciembre 2026
+Enero 2027
+WAPE · CADENA
+16.9%
+SESGO · CADENA
++16.9%
+Por línea
+Días con venta real del mes. Sesgo positivo: el pronóstico quedó por encima de la venta.
+LÍNEA	WAPE	SESGO
+Accesorio de Cabello	10.8%	+7.5%
+Belleza	26.6%	+13.5%
+Bisuteria	22.5%	+22.5%
+Calzado	–	–
+Carteras y Mochilas	15.2%	+13.4%
+Complementos de Vestir	22.1%	-14.2%
+Promocional	73.3%	+73.3%
+Regaleria	18.9%	+18.9%
+Reloj	68.9%	+55.6%
+Ropa	459.9%	+459.9%
+
+## admin_tiendas_celular
+Ir al contenido
+SIFRAH
+☰
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+TIENDA	TIENDA ESPEJO	MONTO OCTUBRE 2026 (S/)	MONTO NOVIEMBRE 2026 (S/)	MONTO DICIEMBRE 2026 (S/)	MONTO ENERO 2027 (S/)	APERTURA	CIERRE	
+EDITAR
+
+1E-commerce	Su propia venta	S/ 12,000	S/ 50,000	S/ 50,000	S/ 52,627	–	–	Editar
+103Golf Trujillo	88 · Portal F Trujillo	S/ 0	S/ 4,600	S/ 225,000	S/ 94,500	29-11-2026	–	Editar
+106Mall Plaza Angamos	–	S/ 84,000	S/ 80,000	S/ 145,000	S/ 80,000	–	–	Editar
+107Open Plaza Huanuco	78 · Real Plaza Huanuco	S/ 0	S/ 48,000	S/ 175,000	S/ 73,500	04-11-2026	–	Editar
+108Mall Plaza Chiclayo	–	S/ 50,000	S/ 55,000	S/ 175,000	S/ 73,500	–	–	Editar
+111Gamarra 2	–	S/ 187,000	S/ 200,000	S/ 450,000	S/ 189,000	–	–	Editar
+113Huancayo Real 2	–	S/ 55,000	S/ 70,000	S/ 250,000	S/ 105,000	–	–	Editar
+114Outlet Arauco Arequipa	–	S/ 29,000	S/ 35,000	S/ 77,500	S/ 33,000	–	–	Editar
+115Megaplaza Jaen	85 · Real Plaza Cajamarca	S/ 0	S/ 5,000	S/ 150,000	S/ 63,000	29-11-2026	–	Editar
+116Qhatu Plaza	22 · Real Plaza Puruchuco	S/ 3,000	S/ 50,000	S/ 150,000	S/ 60,000	29-10-2026	–	Editar
+118Jockey Plaza Outlet	45 · Open Plaza Atocongo	S/ 0	S/ 25,500	S/ 100,000	S/ 42,000	12-11-2026	–	Editar
+N06Megaplaza Cajamarca	85 · Real Plaza Cajamarca	S/ 0	S/ 0	S/ 119,000	S/ 94,500	17-12-2026	–	Editar
+N07Porongoche 2	100 · Mall Aventura Arequipa R	S/ 0	S/ 0	S/ 119,000	S/ 80,000	19-12-2026	–	Editar
+N08Murgia Trujillo	88 · Portal F Trujillo	S/ 0	S/ 0	S/ 0	S/ 0	16-01-2027	–	Editar
+N09Real Plaza Sullana	79 · Plaza del Sol Piura	S/ 0	S/ 0	S/ 40,000	S/ 50,000	19-12-2026	–	Editar
+N10Gamarra 3	72 · Gamarra	S/ 0	S/ 0	S/ 148,000	S/ 210,000	19-12-2026	–	Editar
+
+## admin_cierres_celular
+Ir al contenido
+SIFRAH
+☰
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+TIENDA
+Elegir
+001 · E-commerce
+002 · Magdalena
+004 · Larco
+006 · Higuereta
+007 · Piura
+008 · Chacarilla
+009 · Plaza Norte
+010 · Canada
+011 · Mall del Sur
+012 · Plaza Lima Sur
+013 · Arequipa Cc
+014 · Mall Plaza Bellavista
+015 · Metro San Juan de Lurigancho
+016 · Jr.de la Union
+017 · Metro Plaza Norte
+019 · Real Plaza Primavera
+020 · Rambla Brasil
+021 · Mall Santa Anita
+022 · Real Plaza Puruchuco
+024 · Metro Breña
+025 · Metro Plaza Lima Sur
+026 · Plaza Vea Piura
+030 · Mall Aventura Chiclayo
+031 · Mall Plaza Comas
+032 · Bajada Balta
+033 · La Placita
+034 · Royal Plaza
+035 · Minka
+036 · Arequipa Mall Plaza
+037 · Jockey Plaza
+039 · Open Plaza la Marina
+040 · Open Plaza Huancayo
+041 · Magdalena 2
+042 · Plaza San Miguel
+043 · Open Plaza Piura
+044 · Real Plaza Piura
+045 · Open Plaza Atocongo
+046 · Real Plaza Pro
+047 · Plaza Norte 2
+048 · Mall Plaza Trujillo
+049 · Jesus Maria
+050 · Real Plaza Arequipa
+051 · Santo Domingo Arequipa
+052 · Real Plaza Huancayo
+053 · Plaza Center Moquegua
+054 · Portal la Molina
+055 · Real Plaza Guardia Civil
+056 · Real Plaza Centro Civico
+057 · El Sol Cusco
+058 · Jockey Plaza 2
+059 · Mall Aventura Iquitos
+060 · Real Plaza Cusco
+061 · Plaza Center Tumbes
+062 · Real Plaza Pucallpa
+063 · Real Plaza Villa Maria del Triunfo
+064 · Plaza Center Lurin
+065 · Trujillo Gamarra
+066 · Mall del Sur 2
+067 · Mall Aventura Sjl
+068 · Trujillo Pizarro
+069 · Plaza Vea Salaverry
+071 · Arequipa Mercaderes
+072 · Gamarra
+073 · Chimbote Ladislao Espinar
+074 · Plaza Vea Chincha
+075 · Plaza Vea Chimbote
+076 · Plaza Vea Higuereta
+077 · Mega Plaza Ica
+078 · Real Plaza Huanuco
+079 · Plaza del Sol Piura
+080 · Plaza del Sol Huacho
+081 · Mega Plaza Chincha
+082 · Arnaldo Marquez
+083 · Open Plaza Canta Callao
+085 · Real Plaza Cajamarca
+086 · Boulevard Punta Hermosa
+088 · Portal F Trujillo
+089 · Mega Plaza Pisco
+090 · Mega Plaza Barranca
+091 · Mega Plaza Ves 1
+092 · Mega Plaza Independencia
+093 · Tottus los Olivos
+094 · Arenales
+095 · Wong Aurora
+096 · Mall Plaza Trujillo 2
+097 · Real Plaza Juliaca
+098 · Parque la Molina
+099 · Tottus Jockey Plaza
+100 · Mall Aventura Arequipa R
+101 · Mega Plaza Chimbote
+102 · Boulevard Asia
+103 · Golf Trujillo
+106 · Mall Plaza Angamos R
+107 · Mall Plaza Huanuco
+108 · Mall Plaza Chiclayo
+111 · Gamarra 2
+113 · Huancayo Real 2
+114 · Outlet Arauco Arequipa
+115 · Mega Plaza Jaen
+116 · Qhatu Plaza
+118 · Jockey Plaza Outlet
+N06 · Megaplaza Cajamarca
+N07 · Porongoche 2
+N09 · Real Plaza Sullana
+N10 · Gamarra 3
+ÚLTIMO DÍA DE OPERACIÓN
+Programar cierre
+
+## admin_plantilla_celular
+Ir al contenido
+SIFRAH
+☰
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+Estado actual de las tiendas y sus objetivos. Corrige o agrega filas y súbela.
+Descargar plantilla
+ARCHIVO DE LA PLANTILLA (.XLSX)
+Revisar cambios
+
+## admin_historial_celular
+Ir al contenido
+SIFRAH
+☰
+Administración
+
+Último pronóstico: 10-12-2026
+
+Tiendas proyectadas
+Nuevas detectadas
+Cierres
+Plantilla
+Historial
+FECHA	USUARIO	ACCIÓN	DETALLE	VERSIÓN
+10-12-2026 15:15	admin@sifrah.com	tienda	N08: apertura 2027-02-01 → 2027-01-16	20261210T201555-c0f58f
+10-12-2026 15:15	carga inicial	carga inicial	16 tiendas y 2 cierres	–
+
+## bloqueo_escritorio
+Demasiados intentos fallidos. Vuelve a intentarlo en 15 min.
+
+Volver a intentar · Inicio
+
+## bloqueo_celular
+Demasiados intentos fallidos. Vuelve a intentarlo en 15 min.
+
+Volver a intentar · Inicio

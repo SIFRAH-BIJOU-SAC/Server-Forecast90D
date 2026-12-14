@@ -1,0 +1,26 @@
+# Secretos: nunca al repositorio (la plantilla es .env.ejemplo)
+.env
+.env.*
+!.env.ejemplo
+
+# Entorno de Python y cachés
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend: se compila en el servidor (npm ci + npm run build)
+frontend/node_modules/
+frontend/dist/
+
+# Datos que genera el servicio (sesiones, bitácora, versiones publicadas, registros).
+# datos/base/ SÍ va al repositorio: es el pronóstico de partida.
+datos/app.sqlite
+datos/app.sqlite-*
+datos/*.lock
+datos/publicado/
+datos/cache_tablero/
+datos/registros/
+
+# Sitio de IIS que arma instalar.ps1
+iis/sitio/
