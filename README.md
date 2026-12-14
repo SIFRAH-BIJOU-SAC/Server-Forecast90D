@@ -12,7 +12,6 @@ desde la carpeta del repositorio (en adelante `C:\apps\dashboard`; puede ser otr
 | [HttpPlatformHandler 1.2](https://www.iis.net/downloads/microsoft/httpplatformhandler) | IIS arranca la app de Python |
 | [URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite) (**obligatorio**) | Entrega a la app la IP real del cliente. Sin él, el instalador se detiene sin cambiar nada |
 | Python 3.14 (lanzador `py -3.14`) | Entorno de la app |
-| Node.js 22.12 o superior (con npm) | Compilar el frontend |
 | [ODBC Driver 18 for SQL Server](https://learn.microsoft.com/sql/connect/odbc/download-odbc-driver-for-sql-server) | Consulta diaria de la venta real al DWH |
 | Certificado HTTPS del nombre del sitio (huella) | El ingreso exige HTTPS |
 | Acceso de red del servidor al SQL Server del DWH | Tarea diaria de la venta |
@@ -28,18 +27,22 @@ desde la carpeta del repositorio (en adelante `C:\apps\dashboard`; puede ser otr
 ## 3. Primera instalación
 
 ```powershell
-# 3.1 Código
+# 3.1 Código, frontend ya compilado (frontend\dist) y datos iniciales (datos\)
 git clone <url-del-repositorio> C:\apps\dashboard
 cd C:\apps\dashboard
 
-# 3.2 Frontend (genera frontend\dist, que el backend sirve)
-cd frontend; npm ci; npm run build; cd ..
+# 3.2 Los datos los cambia el servicio cada día: git no debe tomarlos como cambios locales (ver § 8)
+git update-index --skip-worktree (git ls-files datos/app.sqlite datos/publicado)
 
 # 3.3 Entorno de Python, sitio, grupo de aplicaciones, permisos y web.config
 cd iis
 .\instalar.ps1 -Sitio DashboardPronostico -HostName <nombre-del-sitio> -CertThumbprint <huella-del-certificado>
 cd ..
 ```
+
+El repositorio trae todo lo necesario para arrancar: el frontend compilado (`frontend\dist`), el pronóstico de partida
+(`datos\base\`), la configuración de tiendas (`datos\app.sqlite`) y la versión publicada vigente (`datos\publicado\`).
+No hace falta Node.js en el servidor ni copiar nada a mano.
 
 `instalar.ps1` crea `.venv` e instala `requirements.txt` (versiones fijas con hashes). También crea el sitio y su grupo de aplicaciones, y da permisos de lectura sobre la carpeta y de escritura solo sobre `datos\`. Arma `iis\sitio\web.config`, que es la única carpeta física del sitio: IIS nunca sirve el `.env`, el código ni los datos. **No copiar `iis\web.config` a mano.**
 
@@ -60,17 +63,11 @@ notepad .env
 
 El resto trae valores por defecto, explicados en el mismo archivo. El `.env` no se sube nunca al repositorio: ya está en `.gitignore`.
 
-## 5. Datos iniciales (solo la primera vez)
+## 5. Datos
 
-El repositorio trae el pronóstico de partida en `datos\base\`. La configuración de tiendas y la versión publicada vigente **no** van en git: se copian una sola vez desde el equipo del responsable del pronóstico, con el sitio detenido.
-
-| Copiar del equipo de origen | Al servidor |
-|---|---|
-| `dashboard\datos\app.sqlite` | `C:\apps\dashboard\datos\app.sqlite` |
-| `dashboard\datos\publicado\VERSION` | `C:\apps\dashboard\datos\publicado\VERSION` |
-| La carpeta `dashboard\datos\publicado\<versión>`, cuyo nombre es el que dice `VERSION` | `C:\apps\dashboard\datos\publicado\<versión>` |
-
-Después, volver a dar permisos de escritura sobre `datos\` (los archivos copiados no los heredan siempre):
+Vienen en el repositorio (paso 3.1). Desde que arranca, el servicio los actualiza solo: la venta real de cada día crea
+una versión nueva en `datos\publicado\` (esas versiones nuevas no van a git) y los cambios de Administración quedan en
+`datos\app.sqlite`. Si el sitio responde 503 en `/api/...`, revisar que el grupo de aplicaciones pueda escribir en `datos\`:
 
 ```powershell
 icacls C:\apps\dashboard\datos /grant "IIS AppPool\DashboardPronostico:(OI)(CI)M" /T /Q
@@ -99,21 +96,28 @@ El propio servicio trae la venta real del DWH todos los días a las **08:30**, c
 cd C:\apps\dashboard
 git pull
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-cd frontend; npm ci; npm run build; cd ..
 cd iis; .\iniciar.ps1 -Sitio DashboardPronostico -Reciclar
 ```
 
 `-Reciclar` reinicia la app sin cortar sesiones: viven en `datos\app.sqlite`, así que nadie tiene que volver a ingresar. Si solo cambió el `.env`, basta el último comando.
+
+**Datos y `git pull`:** en el servidor, `datos\app.sqlite` y `datos\publicado\` son los datos vivos del servicio (paso 3.2: git
+no los toma como cambios). Por eso, quien mantiene el repositorio **no debe volver a subir** esos archivos después del primer
+commit: si los cambia, `git pull` en el servidor se detiene con un error en vez de pisar los datos vivos. Lo que sí se puede subir
+cuando cambia es `datos\base\` (pronóstico nuevo de una línea), y después, en el servidor, publicar.
+
+**Frontend:** `frontend\dist` va compilado en el repositorio. Quien cambie el frontend lo compila antes del commit
+(`cd frontend; npm ci; npm run build`, con Node.js 22.12 o superior).
 
 ## 9. Dónde mirar si algo falla
 
 | Síntoma | Dónde |
 |---|---|
 | El sitio no arranca (502 o 503 de IIS) | `datos\registros\uvicorn*.log` |
-| «El sitio aún no está publicado» | Falta compilar el frontend: no existe `frontend\dist\index.html` (paso 3.2) |
-| Página en blanco | F12 → Consola y Red. Si `/assets/index-….js` da 404: el sitio quedó publicado bajo una subruta (p. ej. `https://servidor/dashboard/`); la app necesita su propio sitio o nombre en la raíz (`https://<nombre-del-sitio>/`). Si `/api/...` da 503: faltan los datos del paso 5 |
+| «El sitio aún no está publicado» | Falta `frontend\dist\index.html` (el clon no trajo el frontend compilado) |
+| Página en blanco | F12 → Consola y Red. Si `/assets/index-….js` da 404: el sitio quedó publicado bajo una subruta (p. ej. `https://servidor/dashboard/`); la app necesita su propio sitio o nombre en la raíz (`https://<nombre-del-sitio>/`). Si `/api/...` da 503: permisos sobre `datos\` (paso 5) |
 | No deja ingresar | URI de redirección en Entra = `APP_URL_PUBLICA` + `/api/auth/callback`; `APP_HTTPS=1` y el sitio en HTTPS |
 | La venta no se actualiza | Administración → **Actualizar ventas** (muestra el error); driver ODBC 18 y acceso de red al SQL Server |
-| La descarga del tablero en HTML tarda | Normal la primera vez después de cada actualización de venta : se arma una vez y queda guardada |
+| La descarga del tablero en HTML tarda | Normal la primera vez después de cada actualización de venta: se arma una vez y queda guardada |
 
 Contrato técnico de la API y de los datos: [CONTRATO.md](CONTRATO.md).
