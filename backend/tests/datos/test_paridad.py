@@ -409,13 +409,20 @@ def test_paridad(entorno):
 
 
 def test_solo_bottom_datos_html(entorno, monkeypatch):
-    """Decisión del 10-12 con los datos del HTML: Bisutería desde el 10-12 = Σ series (unidades y Σ PPU × unidades, sumas
-    hechas aquí con numpy); antes del 10-12 y las demás líneas, igual que sin la regla (= HTML, test_paridad)."""
+    """Verifica la regla solo bottom en los datos del HTML para tres líneas:
+    Bisutería desde el 10-12 y Carteras y mochilas y Complementos de vestir desde el 11-12.
+    """
     from app.datos import almacen, calculos as c, formato
     a = entorno[0]
     monkeypatch.delenv('APP_SOLO_BOTTOM_DESDE', raising=False)
     b = almacen.Almacen(*formato.leer_version(almacen.raiz_publicado() / a.version))
-    corte = a.fp.index('2026-12-10')
+    fechas = almacen.SOLO_BOTTOM_DESDE
+    assert fechas == {
+        'BISUTERIA': '2026-12-10',
+        'CARTERAS Y MOCHILAS': '2026-12-11',
+        'COMPLEMENTOS DE VESTIR': '2026-12-11',
+    }
+    verificadas = set()
     for k, nom in enumerate(a.cat['linea']):
         idx = np.nonzero(a.visible & (a.codes[:, 1] == k))[0]
         if not len(idx):
@@ -423,14 +430,15 @@ def test_solo_bottom_datos_html(entorno, monkeypatch):
         F = {'linea': k}
         for mon in 'us':
             sin, con = c.pron_vista(a, idx, F, mon), c.pron_vista(b, idx, F, mon)
-            if nom != 'BISUTERIA':
+            if nom not in fechas:
                 assert np.allclose(sin, con, rtol=1e-12, atol=0), nom
                 continue
+            corte = a.fp.index(fechas[nom])
+            verificadas.add(nom)
             assert np.allclose(sin[:corte], con[:corte], rtol=1e-12, atol=0)
             suma = (a.P[idx].sum(0) if mon == 'u' else a.ppu[idx] @ a.P[idx]) / 10
             assert np.allclose(con[corte:], suma[corte:], rtol=1e-12, atol=1e-9)
-        # unidades: el HTML (CP-10) ya traía la línea = Σ series desde el 10-12 → con y sin la regla dan lo mismo
-        assert np.allclose(c.pron_vista(a, idx, F, 'u'), c.pron_vista(b, idx, F, 'u'), rtol=1e-12, atol=0)
+    assert verificadas == fechas.keys()
 
 
 def test_validacion_y_cache(entorno):

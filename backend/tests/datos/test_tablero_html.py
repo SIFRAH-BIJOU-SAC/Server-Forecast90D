@@ -622,3 +622,32 @@ r.then(v => process.stdout.write(JSON.stringify({ v, red })), e => process.stdou
     res = json.loads(r.stdout)
     assert res.get('v') and res['v'][0] == ['Diario', 'Mensual', 'Filtros'] and res['v'][1] > 1000, res
     assert res['v'][2] == 1 + 31 and res['red'] == [], res                  # encabezado + 31 días de diciembre
+
+
+def test_html_sin_bom(tmp_path, monkeypatch):
+    from app.datos import tablero_html as t
+
+    assert '\ufeff' not in t.html_desde({'titulo': 'Prueba'})
+    for nombre in ('ESTILO_INFORME', 'INFORME'):
+        original = getattr(t, nombre)
+        copia = tmp_path / original.name
+        copia.write_text(original.read_text(encoding='utf-8-sig'), encoding='utf-8-sig')
+        monkeypatch.setattr(t, nombre, copia)
+    assert '\ufeff' not in t.html_desde({'titulo': 'Prueba'})
+
+
+def test_informe_anillo_premium():
+    from app.datos import tablero_html as t
+    html = t.html_desde({'titulo': 'Prueba'})
+    for texto in ('Ver informe', 'Cerrar', 'Anillo Premium:', 'S/ 2,643', 'Mega Plaza Independencia',
+                  'Jockey Plaza 2', 'aria-modal', 'showModal', 'esAnilloPremium(sel', 'ANILLO', 'PREMIUM'):
+        assert texto in html
+    inicio = html.index('function esAnilloPremium')
+    condicion = html[inicio:html.index('function abrirInforme', inicio)]
+    casos = """
+    const cat = {familia:['COLLAR','ANILLO'], personalidad:['PREMIUM'], linea:['BISUTERIA','OTRA']};
+    const probar = (familia, personalidad, linea) => esAnilloPremium({familia, personalidad, linea}, cat);
+    console.log(JSON.stringify([probar(1,0,-1), probar(1,0,0), probar(0,0,0), probar(1,-1,0), probar(1,0,1)]));
+    """
+    resultado = subprocess.run(['node', '-e', condicion + casos], capture_output=True, text=True, check=True)
+    assert json.loads(resultado.stdout) == [True, True, False, False, False]

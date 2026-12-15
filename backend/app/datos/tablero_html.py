@@ -37,10 +37,12 @@ from . import formato, minificar
 from .almacen import fecha_aa, solo_bottom_desde, validar_solo_bottom
 
 PLANTILLA = Path(__file__).with_name('plantilla_tablero.html')
+INFORME = PLANTILLA.with_name('informe_anillo.json')
+ESTILO_INFORME = INFORME.with_suffix('.css')
 XLSX = Path(__file__).with_name('vendor') / 'xlsx-0.18.5.full.min.js'
 LICENCIA_XLSX = ('/*! SheetJS xlsx 0.18.5 · Apache License 2.0 · http://www.apache.org/licenses/LICENSE-2.0 · '
                  '(C) 2013-present SheetJS */')
-ARMADO = '4'                      # cambia si cambia la forma de armar el archivo (entra en la firma y en el ETag)
+ARMADO = '7'                      # cambia si cambia la forma de armar el archivo (entra en la firma y en el ETag)
 MARCA_D = 'const D = __DATOS_TABLERO__;'
 MARCA_TITULO = '__TITULO__'
 VIGENCIA_TMP = 3600                # s: temporales huérfanos más viejos que esto se borran al generar
@@ -194,6 +196,8 @@ def _plantilla_armada(firma: str) -> str:
     texto = PLANTILLA.read_text(encoding='utf-8')
     if texto.count(MARCA_D) != 1 or texto.count(MARCA_TITULO) != 1:
         raise ValueError('la plantilla del tablero no tiene las marcas esperadas')
+    texto = texto.replace('__ESTILO_INFORME__', ESTILO_INFORME.read_text(encoding='utf-8-sig'))
+    texto = texto.replace('__INFORME_ANILLO__', _json_script(json.loads(INFORME.read_text(encoding='utf-8-sig'))))
     texto = minificar.html(texto, conservar=lambda contenido: MARCA_D not in contenido)
     xlsx = XLSX.read_text(encoding='utf-8')
     if '</script' in xlsx.lower() or '<script' in xlsx.lower():
@@ -217,7 +221,7 @@ def html_desde(D: dict, plantilla: str = None) -> str:
 
 def firma_plantilla() -> str:
     h = hashlib.md5(ARMADO.encode())
-    for f in (PLANTILLA, XLSX, Path(minificar.__file__)):
+    for f in (PLANTILLA, INFORME, ESTILO_INFORME, XLSX, Path(minificar.__file__)):
         h.update(f.read_bytes())
     return h.hexdigest().upper()[:8]
 

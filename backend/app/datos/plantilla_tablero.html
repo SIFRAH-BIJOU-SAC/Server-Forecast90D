@@ -205,6 +205,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
     #pt table { min-width:620px; }
     #pt th:first-child, #pt td:first-child { min-width:150px; max-width:170px; }
   }
+__ESTILO_INFORME__
 </style>
 </head>
 <body>
@@ -237,6 +238,7 @@ var Vr={},Br={};var Fr=function(){function t(t,e,n){var i=this;this._sleepAfterS
   <div class="chips" id="chips"></div>
 
   <div class="meses" id="meses"></div>
+  <div id="entrada-informe"></div>
 
   <div class="kpis">
     <div class="kpi"><div class="t" id="k1t">Total del mes</div><div class="v mag" id="k1">–</div><div class="d" id="k1d"></div></div>
@@ -690,6 +692,42 @@ function filas(excluir) {
 }
 const nombre = (a, k) => a === 'T' ? titulo(D.cat.T[k]).replace(/^(\w+) · /, '$1 · ') : titulo(D.cat[a][k]);
 
+const informeAnillo = __INFORME_ANILLO__;
+
+function esAnilloPremium(filtros, cat) {
+  return cat.familia[filtros.familia] === 'ANILLO' && cat.personalidad[filtros.personalidad] === 'PREMIUM'
+    && (filtros.linea < 0 || cat.linea[filtros.linea] === 'BISUTERIA');
+}
+
+function abrirInforme() {
+  const i = informeAnillo;
+  const modal = document.createElement('dialog');
+  modal.className = 'informe';
+  modal.setAttribute('role', 'dialog');
+  modal.setAttribute('aria-modal', 'true');
+  modal.setAttribute('aria-labelledby', 'titulo-informe');
+  const celdas = (valores, tag) => valores.map(v => `<${tag}>${esc(v)}</${tag}>`).join('');
+  const tabla = t => `<h3>${esc(t.titulo)}</h3><div class="tabla-informe"><table>
+    <thead><tr>${celdas(t.columnas, 'th')}</tr></thead>
+    <tbody>${t.filas.map(f => '<tr>' + celdas(f, 'td') + '</tr>').join('')}</tbody></table></div>`;
+  const lista = items => items.map(t => `<li><strong>${esc(t.titulo)}</strong> ${esc(t.texto)}</li>`).join('');
+  const indicadores = i.resumen.filas.map(([nombre, anterior, actual, cambio]) =>
+    `<div><span>${esc(nombre)}</span><b>${esc(actual)}</b>
+      <span>${esc(i.resumen.columnas[1])}: ${esc(anterior)}</span>
+      <strong class="${cambio.startsWith('−') ? 'caida' : ''}">${esc(cambio)}</strong></div>`).join('');
+  modal.innerHTML = `<article><div class="cab-informe"><h2 id="titulo-informe">${esc(i.titulo)}</h2>
+    <button class="limpiar" autofocus>${esc(i.cerrar)}</button></div>
+    <p>${esc(i.bajada)}</p><div class="causa"><strong>${esc(i.principal)}</strong> <b>${esc(i.clave)}</b> ${esc(i.causa)}</div>
+    <h3>${esc(i.resumen.titulo)}</h3><div class="indicadores">${indicadores}</div><h3>${esc(i.quePaso)}</h3><ul>${lista(i.hechos)}</ul>
+    <section>${tabla(i.tiendas)}</section><h3>${esc(i.recomendaciones)}</h3><ol>${lista(i.acciones)}</ol>
+    <small>${esc(i.nota)}</small></article>`;
+  modal.querySelector('button').onclick = () => modal.close();
+  modal.onclick = e => { if (e.target === modal) modal.close(); };
+  modal.onclose = () => modal.remove();
+  document.body.appendChild(modal);
+  modal.showModal();
+}
+
 function armarFiltros() {
   const cont = document.getElementById('filtros');
   cont.innerHTML = '';
@@ -709,6 +747,15 @@ function armarFiltros() {
   const b = document.createElement('button'); b.className = 'limpiar'; b.textContent = '✕ Limpiar filtros'; b.disabled = !hay;
   b.onclick = () => { A.forEach(a => sel[a] = -1); armarFiltros(); render(); };
   cont.appendChild(b);
+  const entrada = document.getElementById('entrada-informe');
+  entrada.innerHTML = '';
+  if (esAnilloPremium(sel, D.cat)) {
+    const i = informeAnillo;
+    entrada.innerHTML = `<aside class="aviso-informe" role="note" aria-label="${esc(i.titulo)}">
+      <span><strong>${esc(i.aviso)}</strong> ${esc(i.detalle)}</span>
+      <button type="button">${esc(i.abrir)}</button></aside>`;
+    entrada.querySelector('button').onclick = abrirInforme;
+  }
   document.getElementById('chips').innerHTML = A.filter(a => sel[a] >= 0)
     .map(a => `<span class="chip" data-a="${a}" title="Quitar">${NOMB[a]}: ${esc(nombre(a, sel[a]))} ✕</span>`).join('');
   document.querySelectorAll('#chips .chip').forEach(c => c.onclick = () => { sel[c.dataset.a] = -1; armarFiltros(); render(); });
@@ -1324,7 +1371,7 @@ document.getElementById('semCsv').onclick = () => {
   const q = s => '"' + String(s).replace(/"/g, '""') + '"';
   const filas = [['Línea', 'Familia', 'Subfamilia', 'Personalidad', ...S.sem.map((w, j) => semEtiqueta(w, j, mm)), 'Total'].map(q).join(';')];
   S.filas.forEach(f => filas.push([...f.nom.map(q), ...[...f.v].map(x => Math.round(x)), Math.round(f.tot)].join(';')));
-  const blob = new Blob(['﻿' + filas.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const blob = new Blob(['\uFEFF' + filas.join('\r\n')], { type: 'text/csv;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
   a.download = `resumen_semanal_${sel.mes}_${semVista}_${moneda === 's' ? 'soles' : 'unidades'}.csv`;

@@ -148,7 +148,8 @@ def test_valor_fijo_y_linea_que_no_esta(tmp_path, monkeypatch):
     (en la versión o en la variable) detiene la carga; antes se ignoraba en silencio."""
     from app.datos import almacen
     monkeypatch.delenv('APP_SOLO_BOTTOM_DESDE', raising=False)
-    assert almacen.solo_bottom_desde() == {'BISUTERIA': '2026-12-10', 'CARTERAS Y MOCHILAS': '2026-12-11'}
+    assert almacen.solo_bottom_desde() == {'BISUTERIA': '2026-12-10', 'CARTERAS Y MOCHILAS': '2026-12-11',
+                                           'COMPLEMENTOS DE VESTIR': '2026-12-11'}
     with pytest.raises(ValueError, match='CARTERAS Y MOCHILAS'):
         _mundo(tmp_path, monkeypatch)                      # catálogo con «CARTERAS», no «CARTERAS Y MOCHILAS»
     with pytest.raises(ValueError, match='BISUTERIAX'):

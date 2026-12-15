@@ -1,7 +1,10 @@
 // Todos los textos visibles del tablero, en un solo lugar para revisarlos juntos.
 // Reglas: español correcto, sin redundancia, sin nombres de personas ni códigos internos; «WAPE» sin traducir.
 
+import informe from '../../backend/app/datos/informe_anillo.json'
+
 export const TXT = {
+  informe,
   marca: 'SIFRAH',
   marcaSub: 'Data Intelligence',
   control: (pron: string, venta?: string) => `Último pronóstico: ${pron}${venta ? ` · Venta al ${venta}` : ''}`,

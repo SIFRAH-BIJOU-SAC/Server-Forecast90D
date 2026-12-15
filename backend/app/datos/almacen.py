@@ -30,7 +30,7 @@ A = ['T', 'linea', 'familia', 'subfamilia', 'personalidad']  # app.js l. 5
 # de nodo. Línea (nombre del catálogo) → primer día. Se puede cambiar con APP_SOLO_BOTTOM_DESDE y queda en cada versión
 # publicada (meta.niv.solo_bottom_desde). Decisión #106: Carteras y mochilas desde el 11-12-2026 (pronóstico nuevo del bottom
 # cargado con jobs/cargar_pronostico_linea.py). Una línea que no está en el catálogo detiene la carga (no se ignora).
-SOLO_BOTTOM_DESDE = {'BISUTERIA': '2026-12-10', 'CARTERAS Y MOCHILAS': '2026-12-11'}
+SOLO_BOTTOM_DESDE = {'BISUTERIA': '2026-12-10', 'CARTERAS Y MOCHILAS': '2026-12-11', 'COMPLEMENTOS DE VESTIR': '2026-12-11'}
 
 
 def raiz_publicado() -> Path:

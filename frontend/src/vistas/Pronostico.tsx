@@ -10,6 +10,7 @@ import { COLORES, Grafico, type Serie } from '../componentes/Grafico'
 import { opciones, tiendaOpciones, usarCtx } from '../contexto'
 import { diaCorto, diaLargo, fecha, mesTexto, mesTitulo, num, pct, soles, titulo, tonoVar, tonoWape, unid, valor } from '../formato'
 import { TXT } from '../textos'
+import { InformeAnillo } from './InformeAnillo'
 import { Semanas } from './Resumen'
 
 export type PestanaPron = 'mes' | 'desglose' | 'detalle' | 'semanas'
@@ -115,6 +116,8 @@ export function Pronostico({ pestana }: { pestana: PestanaPron }) {
       <Pestanas base="pronostico" actual={pestana} etiqueta={`${TXT.ux.pestanas} · ${TXT.menu.pronostico}`}
         opciones={PESTANAS.map(p => [p, TXT.ux.pron[p]] as const)} />
 
+      {selOk.familia === 'ANILLO' && selOk.personalidad === 'PREMIUM' &&
+        (!selOk.linea || selOk.linea === 'BISUTERIA') && <InformeAnillo />}
       {pestana === 'semanas' && <>{selectorMes}<Semanas filtros={selOk} /></>}
       {pestana !== 'semanas' && <Estado cargando={cargando && !datos} error={error} />}
       {pestana !== 'semanas' && datos && (
