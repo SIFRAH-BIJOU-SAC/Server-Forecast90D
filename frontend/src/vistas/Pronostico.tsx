@@ -116,8 +116,8 @@ export function Pronostico({ pestana }: { pestana: PestanaPron }) {
       <Pestanas base="pronostico" actual={pestana} etiqueta={`${TXT.ux.pestanas} · ${TXT.menu.pronostico}`}
         opciones={PESTANAS.map(p => [p, TXT.ux.pron[p]] as const)} />
 
-      {selOk.familia === 'ANILLO' && selOk.personalidad === 'PREMIUM' &&
-        (!selOk.linea || selOk.linea === 'BISUTERIA') && <InformeAnillo />}
+      {selOk.familia === 'ANILLO' &&
+        (!selOk.linea || selOk.linea === 'BISUTERIA') && <InformeAnillo key={selOk.personalidad} personalidad={selOk.personalidad} />}
       {pestana === 'semanas' && <>{selectorMes}<Semanas filtros={selOk} /></>}
       {pestana !== 'semanas' && <Estado cargando={cargando && !datos} error={error} />}
       {pestana !== 'semanas' && datos && (

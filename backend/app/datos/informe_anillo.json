@@ -1,169 +1,344 @@
-{
-  "abrir": "Ver informe",
-  "cerrar": "Cerrar",
-  "titulo": "Anillo Premium: por qué la venta va por debajo del pronóstico",
-  "bajada": "Venta del 1 al 14 de diciembre de 2026 frente a los mismos días de 2025.",
-  "causa": "En diciembre 2025 la quincena la sostuvo un lanzamiento navideño: 9 SKU nuevos hicieron 506 de las 900 unidades (56%). En diciembre 2026 no hubo lanzamiento y la colección 2026 ya no rota.",
-  "resumen": {
-    "titulo": "1 al 14 de diciembre",
-    "columnas": [
-      "Indicador",
-      "2025",
-      "2026",
-      "Var."
-    ],
-    "filas": [
-      [
-        "SKU vendidos",
-        "76",
-        "32",
-        "−58%"
+[
+  {
+    "abrir": "Ver informe",
+    "cerrar": "Cerrar",
+    "titulo": "¿Por qué cayó la venta de Anillo Premium este diciembre?",
+    "bajada": "Comparamos las ventas del 1 al 14 de diciembre de 2026 con los mismos días de 2025.",
+    "causa": "Para Navidad de 2026 solo lanzamos un set de anillos midi, que vendió 23 unidades. En diciembre de 2025, los 9 SKU nuevos aportaron 506 de las 900 unidades vendidas (56%).",
+    "resumen": {
+      "titulo": "1 al 14 de diciembre",
+      "columnas": [
+        "Indicador",
+        "2025",
+        "2026",
+        "Var."
       ],
-      [
-        "Unidades",
-        "900",
-        "112",
-        "−88%"
-      ],
-      [
-        "Venta con IGV",
-        "S/ 20,569",
-        "S/ 2,643",
-        "−87%"
-      ],
-      [
-        "Tiendas con venta",
-        "86",
-        "43",
-        "−50%"
-      ],
-      [
-        "Precio medio por unidad",
-        "S/ 22.9",
-        "S/ 23.6",
-        "+3%"
+      "filas": [
+        [
+          "SKU vendidos",
+          "76",
+          "32",
+          "−58%"
+        ],
+        [
+          "Unidades",
+          "900",
+          "112",
+          "−88%"
+        ],
+        [
+          "Venta con IGV",
+          "S/ 20,569",
+          "S/ 2,643",
+          "−87%"
+        ],
+        [
+          "Tiendas con venta",
+          "86",
+          "43",
+          "−50%"
+        ],
+        [
+          "Precio medio por unidad",
+          "S/ 22.9",
+          "S/ 23.6",
+          "+3%"
+        ]
       ]
-    ]
-  },
-  "hechos": [
-    {
-      "titulo": "Stock:",
-      "texto": "al último corte de inventario (31-jul-2026) las tiendas tenían más variedad que en diciembre 2025: 17.8 SKU por tienda contra 15.3."
     },
-    {
-      "titulo": "Colección 2026:",
-      "texto": "sus 36 SKU vendieron la mitad de su stock entre agosto y noviembre (1,887 de 3,799 unidades); en diciembre, solo 82 unidades."
-    },
-    {
-      "titulo": "Tendencia:",
-      "texto": "la venta mensual cayó de 1,197 unidades en julio a 382 en noviembre, y las tiendas con venta pasaron de 94 a 43."
-    }
-  ],
-  "tiendas": {
-    "titulo": "Las 10 tiendas que más cayeron",
-    "columnas": [
-      "Tienda",
-      "Unid. 1–14 dic 2025",
-      "Unid. 1–14 dic 2026",
-      "SKU con stock jul-26",
-      "Unid. en stock jul-26"
+    "hechos": [
+      {
+        "titulo": "Había más variedad.",
+        "texto": "El 31 de julio de 2026 había en promedio 17.8 SKU con stock por tienda, frente a 15.3 el 1 de diciembre de 2025."
+      },
+      {
+        "titulo": "La colección 2026 perdió fuerza.",
+        "texto": "Sus 36 SKU vendieron entre agosto y noviembre la mitad de lo que tenían en julio (1,887 de 3,799 unidades). Del 1 al 14 de diciembre vendimos solo 82 unidades."
+      },
+      {
+        "titulo": "La caída empezó antes de Navidad.",
+        "texto": "La venta mensual bajó de 1,197 unidades en julio a 382 en noviembre. Las tiendas con venta bajaron de 94 en julio a 43 en diciembre."
+      }
     ],
-    "filas": [
-      [
-        "Mega Plaza Independencia",
-        "29",
-        "0",
-        "26",
-        "62"
+    "tiendas": {
+      "titulo": "Las 10 tiendas que más cayeron",
+      "columnas": [
+        "Tienda",
+        "Unid. 1–14 dic 2025",
+        "Unid. 1–14 dic 2026",
+        "SKU con stock jul-26",
+        "Unid. en stock jul-26"
       ],
-      [
-        "Plaza Center Lurín",
-        "28",
-        "0",
-        "19",
-        "42"
-      ],
-      [
-        "Chimbote Ladislao Espinar",
-        "28",
-        "1",
-        "19",
-        "47"
-      ],
-      [
-        "Plaza Norte",
-        "24",
-        "1",
-        "29",
-        "60"
-      ],
-      [
-        "Plaza San Miguel",
-        "23",
-        "1",
-        "20",
-        "39"
-      ],
-      [
-        "Mall Aventura Chiclayo",
-        "21",
-        "0",
-        "31",
-        "77"
-      ],
-      [
-        "Higuereta",
-        "21",
-        "0",
-        "24",
-        "61"
-      ],
-      [
-        "Minka",
-        "21",
-        "0",
-        "30",
-        "61"
-      ],
-      [
-        "Mall del Sur",
-        "23",
-        "2",
-        "19",
-        "55"
-      ],
-      [
-        "Jockey Plaza 2",
-        "20",
-        "0",
-        "25",
-        "55"
+      "filas": [
+        [
+          "Mega Plaza Independencia",
+          "29",
+          "0",
+          "26",
+          "62"
+        ],
+        [
+          "Plaza Center Lurín",
+          "28",
+          "0",
+          "19",
+          "42"
+        ],
+        [
+          "Chimbote Ladislao Espinar",
+          "28",
+          "1",
+          "19",
+          "47"
+        ],
+        [
+          "Plaza Norte",
+          "24",
+          "1",
+          "29",
+          "60"
+        ],
+        [
+          "Plaza San Miguel",
+          "23",
+          "1",
+          "20",
+          "39"
+        ],
+        [
+          "Mall Aventura Chiclayo",
+          "21",
+          "0",
+          "31",
+          "77"
+        ],
+        [
+          "Higuereta",
+          "21",
+          "0",
+          "24",
+          "61"
+        ],
+        [
+          "Minka",
+          "21",
+          "0",
+          "30",
+          "61"
+        ],
+        [
+          "Mall del Sur",
+          "23",
+          "2",
+          "19",
+          "55"
+        ],
+        [
+          "Jockey Plaza 2",
+          "20",
+          "0",
+          "25",
+          "55"
+        ]
       ]
-    ]
+    },
+    "acciones": [
+      {
+        "titulo": "Lanzar nuevos modelos en la segunda quincena de diciembre o en enero.",
+        "texto": "Proponemos precios entre S/ 19.9 y S/ 29.9. Ese rango concentró el 97% de las unidades vendidas en 2025."
+      },
+      {
+        "titulo": "Evaluar la recompra de los más vendidos de Navidad de 2025.",
+        "texto": "Los SKU 1113753, 1113789 y 1113754 vendieron 308 unidades en 14 días y hoy están agotados."
+      },
+      {
+        "titulo": "Revisar la exhibición de la colección 2026.",
+        "texto": "Veamos si los modelos están a la vista en las 43 tiendas con stock y sin ventas en diciembre."
+      },
+      {
+        "titulo": "Evaluar una promoción para los 8 SKU de febrero.",
+        "texto": "Otra opción es concentrarlos en menos tiendas. A S/ 34.9, venden en promedio 3.2 unidades por SKU al mes."
+      }
+    ],
+    "nota": "El último inventario disponible es del 31-jul-2026. Con esos datos no podemos confirmar el stock de diciembre de 2026.",
+    "quePaso": "Qué pasó",
+    "recomendaciones": "Recomendaciones",
+    "principal": "Causa principal:",
+    "aviso": "Este diciembre vendimos 88% menos unidades de Anillo Premium que el año pasado.",
+    "detalle": "¿Qué cambió desde la Navidad de 2025?",
+    "clave": "Faltó novedad, no stock.",
+    "personalidad": "PREMIUM",
+    "notaTiendas": ""
   },
-  "acciones": [
-    {
-      "titulo": "Recuperar novedad:",
-      "texto": "un lanzamiento de anillo Premium para la segunda quincena de diciembre o para enero, entre S/ 19.9 y S/ 29.9 (rango que concentró el 97% de las unidades en 2025)."
+  {
+    "abrir": "Ver informe",
+    "cerrar": "Cerrar",
+    "titulo": "¿Por qué vendimos menos Anillo Glow este diciembre que el año pasado?",
+    "bajada": "Comparamos las ventas del 1 al 14 de diciembre de 2026 con los mismos días de 2025.",
+    "causa": "Se vendieron 54% más SKU, pero la venta promedio por SKU bajó de 45.4 a 27.4 unidades.",
+    "resumen": {
+      "titulo": "1 al 14 de diciembre",
+      "columnas": [
+        "Indicador",
+        "2025",
+        "2026",
+        "Var."
+      ],
+      "filas": [
+        [
+          "SKU vendidos",
+          "156",
+          "240",
+          "+54%"
+        ],
+        [
+          "Unidades",
+          "7,090",
+          "6,583",
+          "−7%"
+        ],
+        [
+          "Venta con IGV",
+          "S/ 152,126",
+          "S/ 144,919",
+          "−5%"
+        ],
+        [
+          "Tiendas con venta",
+          "89",
+          "95",
+          "+7%"
+        ],
+        [
+          "Unidades por SKU",
+          "45.4",
+          "27.4",
+          "−40%"
+        ]
+      ]
     },
-    {
-      "titulo": "Reponer los ganadores de 2025:",
-      "texto": "evaluar recompra de los SKU del lanzamiento navideño 2025 (1113753, 1113789, 1113754), que vendieron 308 unidades en 14 días y hoy están quebrados."
+    "hechos": [
+      {
+        "titulo": "El lanzamiento de diciembre vendió menos.",
+        "texto": "Vendimos 2,960 unidades frente a 3,801 el año pasado."
+      },
+      {
+        "titulo": "Las tiendas tenían más variedad.",
+        "texto": "El 31 de julio de 2026 había en promedio 122.7 SKU con stock por tienda, frente a 74.2 el 1 de diciembre de 2025."
+      },
+      {
+        "titulo": "Las tiendas nuevas ayudaron.",
+        "texto": "Aportaron 587 unidades, pero las 85 que vendieron ambos años cayeron 12% en unidades."
+      }
+    ],
+    "tiendas": {
+      "titulo": "Las 10 tiendas que más cayeron",
+      "columnas": [
+        "Tienda",
+        "Unid. 1–14 dic 2025",
+        "Unid. 1–14 dic 2026",
+        "SKU con stock jul-26",
+        "Unid. en stock jul-26"
+      ],
+      "filas": [
+        [
+          "Huancayo Real",
+          "129",
+          "0",
+          "157",
+          "403"
+        ],
+        [
+          "Gamarra",
+          "273",
+          "149",
+          "111",
+          "586"
+        ],
+        [
+          "Mall Plaza Trujillo",
+          "260",
+          "162",
+          "112",
+          "483"
+        ],
+        [
+          "Real Plaza Piura",
+          "140",
+          "50",
+          "158",
+          "609"
+        ],
+        [
+          "Plaza Center Lurín",
+          "124",
+          "44",
+          "106",
+          "260"
+        ],
+        [
+          "Open Plaza Piura",
+          "112",
+          "47",
+          "164",
+          "383"
+        ],
+        [
+          "Piura",
+          "112",
+          "50",
+          "131",
+          "627"
+        ],
+        [
+          "Open Plaza Angamos",
+          "60",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Real Plaza Primavera",
+          "126",
+          "70",
+          "113",
+          "303"
+        ],
+        [
+          "Real Plaza Centro Cívico",
+          "148",
+          "93",
+          "119",
+          "475"
+        ]
+      ]
     },
-    {
-      "titulo": "Activar la colección 2026",
-      "texto": "en las tiendas con stock y sin venta en diciembre (exhibición y visibilidad)."
-    },
-    {
-      "titulo": "Liquidar lo que no rota:",
-      "texto": "los 8 SKU de febrero (S/ 34.9) venden 3.2 unidades por SKU al mes."
-    }
-  ],
-  "nota": "El inventario disponible llega al 31-jul-2026; no hay stock real de diciembre 2026.",
-  "quePaso": "Qué pasó",
-  "recomendaciones": "Recomendaciones",
-  "principal": "Causa principal:",
-  "aviso": "La venta de Anillo Premium va por debajo del pronóstico.",
-  "detalle": "Ya revisamos por qué.",
-  "clave": "Faltó novedad, no stock."
-}
+    "acciones": [
+      {
+        "titulo": "Definir un surtido base para cada grupo de tiendas.",
+        "texto": "Tener más modelos por tienda no aumentó las ventas de diciembre."
+      },
+      {
+        "titulo": "Evaluar promociones o traslados.",
+        "texto": "Empecemos por los modelos de enero a junio de 2026 que casi no se venden."
+      },
+      {
+        "titulo": "Revisar los modelos más vendidos entre S/ 16.9 y S/ 19.9.",
+        "texto": "En ese rango perdimos 718 unidades. Revisemos los precios, la exhibición y si alguno de esos modelos está agotado."
+      },
+      {
+        "titulo": "Revisar el Grupo A y las tiendas de Piura.",
+        "texto": "En las tiendas comparables del Grupo A vendimos 23% menos unidades. En cinco tiendas de Piura y Lurín, la caída fue de entre 55% y 70%."
+      }
+    ],
+    "nota": "El último inventario disponible es del 31-jul-2026. Con esos datos no podemos confirmar el stock de diciembre de 2026.",
+    "quePaso": "Qué pasó",
+    "recomendaciones": "Recomendaciones",
+    "principal": "Causa principal:",
+    "aviso": "Este diciembre vendimos 7% menos unidades de Anillo Glow que el año pasado.",
+    "detalle": "En promedio, vendimos menos unidades por SKU.",
+    "clave": "La venta se repartió entre más modelos.",
+    "personalidad": "GLOW",
+    "notaTiendas": "Huancayo Real pudo haberse trasladado a Huancayo Real 2. Gamarra 2 captó parte de la venta de Gamarra. Gamarra y Gamarra 2 vendieron juntas 332 unidades."
+  }
+]

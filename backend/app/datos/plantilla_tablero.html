@@ -692,15 +692,15 @@ function filas(excluir) {
 }
 const nombre = (a, k) => a === 'T' ? titulo(D.cat.T[k]).replace(/^(\w+) · /, '$1 · ') : titulo(D.cat[a][k]);
 
-const informeAnillo = __INFORME_ANILLO__;
+const informesAnillo = __INFORME_ANILLO__;
 
-function esAnilloPremium(filtros, cat) {
-  return cat.familia[filtros.familia] === 'ANILLO' && cat.personalidad[filtros.personalidad] === 'PREMIUM'
-    && (filtros.linea < 0 || cat.linea[filtros.linea] === 'BISUTERIA');
+function buscarInforme(filtros, cat) {
+  if (cat.familia[filtros.familia] !== 'ANILLO' ||
+      (filtros.linea >= 0 && cat.linea[filtros.linea] !== 'BISUTERIA')) return;
+  return informesAnillo.find(i => i.personalidad === cat.personalidad[filtros.personalidad]);
 }
 
-function abrirInforme() {
-  const i = informeAnillo;
+function abrirInforme(i) {
   const modal = document.createElement('dialog');
   modal.className = 'informe';
   modal.setAttribute('role', 'dialog');
@@ -719,7 +719,7 @@ function abrirInforme() {
     <button class="limpiar" autofocus>${esc(i.cerrar)}</button></div>
     <p>${esc(i.bajada)}</p><div class="causa"><strong>${esc(i.principal)}</strong> <b>${esc(i.clave)}</b> ${esc(i.causa)}</div>
     <h3>${esc(i.resumen.titulo)}</h3><div class="indicadores">${indicadores}</div><h3>${esc(i.quePaso)}</h3><ul>${lista(i.hechos)}</ul>
-    <section>${tabla(i.tiendas)}</section><h3>${esc(i.recomendaciones)}</h3><ol>${lista(i.acciones)}</ol>
+    <section>${tabla(i.tiendas)}${i.notaTiendas ? '<small>' + esc(i.notaTiendas) + '</small>' : ''}</section><h3>${esc(i.recomendaciones)}</h3><ol>${lista(i.acciones)}</ol>
     <small>${esc(i.nota)}</small></article>`;
   modal.querySelector('button').onclick = () => modal.close();
   modal.onclick = e => { if (e.target === modal) modal.close(); };
@@ -749,12 +749,12 @@ function armarFiltros() {
   cont.appendChild(b);
   const entrada = document.getElementById('entrada-informe');
   entrada.innerHTML = '';
-  if (esAnilloPremium(sel, D.cat)) {
-    const i = informeAnillo;
+  const i = buscarInforme(sel, D.cat);
+  if (i) {
     entrada.innerHTML = `<aside class="aviso-informe" role="note" aria-label="${esc(i.titulo)}">
       <span><strong>${esc(i.aviso)}</strong> ${esc(i.detalle)}</span>
       <button type="button">${esc(i.abrir)}</button></aside>`;
-    entrada.querySelector('button').onclick = abrirInforme;
+    entrada.querySelector('button').onclick = () => abrirInforme(i);
   }
   document.getElementById('chips').innerHTML = A.filter(a => sel[a] >= 0)
     .map(a => `<span class="chip" data-a="${a}" title="Quitar">${NOMB[a]}: ${esc(nombre(a, sel[a]))} ✕</span>`).join('');

@@ -636,18 +636,38 @@ def test_html_sin_bom(tmp_path, monkeypatch):
     assert '\ufeff' not in t.html_desde({'titulo': 'Prueba'})
 
 
-def test_informe_anillo_premium():
+def test_informes_anillo():
     from app.datos import tablero_html as t
     html = t.html_desde({'titulo': 'Prueba'})
-    for texto in ('Ver informe', 'Cerrar', 'Anillo Premium:', 'S/ 2,643', 'Mega Plaza Independencia',
-                  'Jockey Plaza 2', 'aria-modal', 'showModal', 'esAnilloPremium(sel', 'ANILLO', 'PREMIUM'):
+    assert '\ufeff' not in html
+    for texto in ('Ver informe', 'Cerrar', 'Anillo Premium', 'S/ 2,643', 'Mega Plaza Independencia',
+                  'Jockey Plaza 2', 'aria-modal', 'showModal', 'buscarInforme(sel', 'ANILLO', 'PREMIUM',
+                  'Anillo Glow', 'GLOW', 'S/ 144,919', 'Huancayo Real 2', 'Gamarra 2'):
         assert texto in html
-    inicio = html.index('function esAnilloPremium')
+    inicio = html.index('const informesAnillo =')
     condicion = html[inicio:html.index('function abrirInforme', inicio)]
     casos = """
-    const cat = {familia:['COLLAR','ANILLO'], personalidad:['PREMIUM'], linea:['BISUTERIA','OTRA']};
-    const probar = (familia, personalidad, linea) => esAnilloPremium({familia, personalidad, linea}, cat);
-    console.log(JSON.stringify([probar(1,0,-1), probar(1,0,0), probar(0,0,0), probar(1,-1,0), probar(1,0,1)]));
+    const cat = {familia:['COLLAR','ANILLO'], personalidad:['PREMIUM','GLOW','MODA'], linea:['BISUTERIA','OTRA']};
+    const probar = (familia, personalidad, linea) => buscarInforme({familia, personalidad, linea}, cat)?.personalidad;
+    console.log(JSON.stringify([0,1,2].map(p => [probar(1,p,-1), probar(1,p,0), probar(0,p,0), probar(1,p,1)])));
     """
-    resultado = subprocess.run(['node', '-e', condicion + casos], capture_output=True, text=True, check=True)
-    assert json.loads(resultado.stdout) == [True, True, False, False, False]
+    resultado = subprocess.run(['node'], input=condicion + casos, capture_output=True, encoding='utf-8', check=True)
+    assert json.loads(resultado.stdout) == [[p, p, None, None] for p in ('PREMIUM', 'GLOW', None)]
+
+
+def test_cifras_glow():
+    import re
+    from pathlib import Path
+    from app.datos.tablero_html import INFORME
+
+    def cifras(texto):
+        texto = re.sub(r'(?<=\d),(?=\d{3}\b)', '', texto.replace('−', '-'))
+        return set(re.findall(r'(?<![\d.])[+-]?\d+(?:\.\d+)?%?', texto))
+
+    # Texto íntegro de pypdf. La caída calculada solo figura en la entrega, fuera del JSON.
+    pdf = Path(__file__).with_name('glow.txt').read_text(encoding='utf-8')
+    glow = next(i for i in json.loads(INFORME.read_text(encoding='utf-8')) if i['personalidad'] == 'GLOW')
+    assert not cifras(json.dumps(glow, ensure_ascii=False)) - cifras(pdf)
+    filas = glow['tiendas']['filas']
+    assert len(filas) == 10
+    assert filas == sorted(filas, key=lambda r: (int(r[1]) - int(r[2]), int(r[4])), reverse=True)

@@ -204,58 +204,58 @@ function servidorAnillo(fallarCombinacion = false) {
   vi.stubGlobal('fetch', vi.fn(async (u: RequestInfo | URL) => {
     if (!String(u).startsWith('/api/catalogo')) return base(u)
     const q = new URL(String(u), 'http://x').searchParams
-    if (fallarCombinacion && q.get('familia') === 'ANILLO' && q.get('personalidad') === 'PREMIUM') {
+    if (fallarCombinacion && q.get('familia') === 'ANILLO' && q.get('personalidad')) {
       return new Response('{}', { status: 500 })
     }
-    return json({ ...catalogo(new URLSearchParams()), familias: ['ANILLO', 'COLLAR'], personalidades: ['PREMIUM'] })
+    return json({ ...catalogo(new URLSearchParams()), familias: ['ANILLO', 'COLLAR'], personalidades: ['PREMIUM', 'GLOW', 'MODA'] })
   }))
 }
 
-async function elegirAnilloPremium() {
+async function elegirAnillo(codigo: string) {
   fireEvent.change(screen.getByLabelText('Familia'), { target: { value: 'ANILLO' } })
   await waitFor(() => expect(pedidos.some(p => p.startsWith('/api/pronostico') && p.includes('familia=ANILLO'))).toBe(true))
-  fireEvent.change(screen.getByLabelText('Personalidad'), { target: { value: 'PREMIUM' } })
+  fireEvent.change(screen.getByLabelText('Personalidad'), { target: { value: codigo } })
 }
 
-function pronosticoPremium() {
-  return pedidos.find(p => p.startsWith('/api/pronostico') && p.includes('familia=ANILLO') && p.includes('personalidad=PREMIUM'))
+function pedidoAnillo(codigo: string) {
+  return pedidos.find(p => p.startsWith('/api/pronostico') && p.includes('familia=ANILLO') && p.includes('personalidad=' + codigo))
 }
 
-it('oculta Ver informe con ANILLO y PREMIUM aplicados en una línea distinta de BISUTERIA', async () => {
+it.each(['PREMIUM', 'GLOW'])('oculta Ver informe con ANILLO y %s aplicados en una línea distinta de BISUTERIA', async codigo => {
   servidorAnillo()
   render(<App />)
   fireEvent.change(await screen.findByLabelText('Línea'), { target: { value: 'X' } })
-  await elegirAnilloPremium()
-  await waitFor(() => expect(pronosticoPremium()).toContain('linea=X'))
+  await elegirAnillo(codigo)
+  await waitFor(() => expect(pedidoAnillo(codigo)).toContain('linea=X'))
   expect(screen.queryByText('Ver informe')).toBeNull()
-  expect(screen.queryByRole('note', { name: /Anillo Premium/ })).toBeNull()
+  expect(screen.queryByRole('note', { name: codigo === 'GLOW' ? /Anillo Glow/ : /Anillo Premium/ })).toBeNull()
 })
 
-it('muestra Ver informe con ANILLO y PREMIUM aplicados en una tienda', async () => {
+it.each(['PREMIUM', 'GLOW'])('muestra Ver informe con ANILLO y %s aplicados en una tienda', async codigo => {
   servidorAnillo()
   render(<App />)
   fireEvent.click(await screen.findByRole('combobox', { name: 'Tienda' }))
   fireEvent.mouseDown(screen.getByRole('option', { name: 'T1 · T1' }))
-  await elegirAnilloPremium()
-  await waitFor(() => expect(pronosticoPremium()).toContain('tienda=T1'))
-  expect(screen.getByRole('note', { name: /Anillo Premium/ })).toBeVisible()
+  await elegirAnillo(codigo)
+  await waitFor(() => expect(pedidoAnillo(codigo)).toContain('tienda=T1'))
+  expect(screen.getByRole('note', { name: codigo === 'GLOW' ? /Anillo Glow/ : /Anillo Premium/ })).toBeVisible()
   expect(screen.getByRole('button', { name: 'Ver informe' })).toBeVisible()
 })
 
-it('oculta Ver informe si los selectores muestran ANILLO y PREMIUM pero el catálogo no valida la combinación', async () => {
+it.each(['PREMIUM', 'GLOW'])('oculta Ver informe si los selectores muestran ANILLO y %s pero el catálogo no valida la combinación', async codigo => {
   servidorAnillo(true)
   render(<App />)
   await screen.findByLabelText('Familia')
-  await elegirAnilloPremium()
+  await elegirAnillo(codigo)
   await screen.findByText(/No se pudieron revisar los filtros elegidos/)
   expect(screen.getByLabelText('Familia')).toHaveValue('ANILLO')
-  expect(screen.getByLabelText('Personalidad')).toHaveValue('PREMIUM')
-  expect(pronosticoPremium()).toBeUndefined()
+  expect(screen.getByLabelText('Personalidad')).toHaveValue(codigo)
+  expect(pedidoAnillo(codigo)).toBeUndefined()
   expect(screen.queryByText('Ver informe')).toBeNull()
-  expect(screen.queryByRole('note', { name: /Anillo Premium/ })).toBeNull()
+  expect(screen.queryByRole('note', { name: codigo === 'GLOW' ? /Anillo Glow/ : /Anillo Premium/ })).toBeNull()
 })
 
-it('informe de Anillo Premium según los filtros aplicados y cierre del diálogo', async () => {
+it.each(['PREMIUM', 'GLOW'])('informe de Anillo %s según los filtros aplicados y cierre del diálogo', async codigo => {
   servidorAnillo()
   // jsdom no implementa los métodos del diálogo nativo.
   render(<App />)
@@ -264,37 +264,38 @@ it('informe de Anillo Premium según los filtros aplicados y cierre del diálogo
   const cambiar = (control: HTMLElement, value: string) => fireEvent.change(control, { target: { value } })
   const ausente = () => {
     expect(screen.queryByText('Ver informe')).toBeNull()
-    expect(screen.queryByRole('note', { name: /Anillo Premium/ })).toBeNull()
+    expect(screen.queryByRole('note', { name: codigo === 'GLOW' ? /Anillo Glow/ : /Anillo Premium/ })).toBeNull()
   }
   ausente()
   cambiar(familia, 'ANILLO')
   await waitFor(() => expect(pedidos.some(p => p.includes('/api/pronostico') && p.includes('familia=ANILLO'))).toBe(true))
   ausente()
   cambiar(familia, '')
-  cambiar(personalidad, 'PREMIUM')
-  await waitFor(() => expect(pedidos.some(p => p.includes('/api/pronostico') && p.includes('personalidad=PREMIUM') && !p.includes('familia='))).toBe(true))
+  cambiar(personalidad, codigo)
+  await waitFor(() => expect(pedidos.some(p => p.includes('/api/pronostico') && p.includes('personalidad=' + codigo) && !p.includes('familia='))).toBe(true))
   ausente()
   cambiar(familia, 'COLLAR')
-  await waitFor(() => expect(pedidos.some(p => p.includes('/api/pronostico') && p.includes('familia=COLLAR') && p.includes('personalidad=PREMIUM'))).toBe(true))
+  await waitFor(() => expect(pedidos.some(p => p.includes('/api/pronostico') && p.includes('familia=COLLAR') && p.includes('personalidad=' + codigo))).toBe(true))
   ausente()
   cambiar(familia, 'ANILLO')
   const abrir = await screen.findByText('Ver informe')
-  expect(screen.getByRole('note', { name: /Anillo Premium/ })).toHaveTextContent(
-    'La venta de Anillo Premium va por debajo del pronóstico. Ya revisamos por qué.')
+  expect(screen.getByRole('note', { name: codigo === 'GLOW' ? /Anillo Glow/ : /Anillo Premium/ })).toHaveTextContent(
+    codigo === 'GLOW' ? 'Este diciembre vendimos 7% menos unidades de Anillo Glow' : 'Este diciembre vendimos 88% menos unidades de Anillo Premium que el año pasado.')
   const modal = document.querySelector('dialog.informe')!
   Object.assign(modal, {
     showModal() { modal.setAttribute('open', '') },
     close() { modal.removeAttribute('open') },
   })
   fireEvent.click(abrir)
-  const informe = within(screen.getByRole('dialog', { name: /Anillo Premium/ }))
-  expect(informe.getByText('112')).toBeVisible()
-  expect(informe.getByText('S/ 2,643')).toBeVisible()
+  const informe = within(screen.getByRole('dialog', { name: codigo === 'GLOW' ? /Anillo Glow/ : /Anillo Premium/ }))
+  expect(informe.getByText(codigo === 'GLOW' ? '6,583' : '112')).toBeVisible()
+  expect(informe.getByText(codigo === 'GLOW' ? 'S/ 144,919' : 'S/ 2,643')).toBeVisible()
   expect(modal.querySelectorAll('.indicadores > div')).toHaveLength(5)
   expect(modal.querySelectorAll('ul > li')).toHaveLength(3)
   expect(modal.querySelectorAll('ol > li')).toHaveLength(4)
   expect(within(informe.getByRole('table')).getAllByRole('row').slice(1).map(r => r.children[0].textContent))
-    .toEqual(['Mega Plaza Independencia', 'Plaza Center Lurín', 'Chimbote Ladislao Espinar', 'Plaza Norte',
+    .toEqual(codigo === 'GLOW' ? ['Huancayo Real', 'Gamarra', 'Mall Plaza Trujillo', 'Real Plaza Piura',
+      'Plaza Center Lurín', 'Open Plaza Piura', 'Piura', 'Open Plaza Angamos', 'Real Plaza Primavera', 'Real Plaza Centro Cívico'] : ['Mega Plaza Independencia', 'Plaza Center Lurín', 'Chimbote Ladislao Espinar', 'Plaza Norte',
       'Plaza San Miguel', 'Mall Aventura Chiclayo', 'Higuereta', 'Minka', 'Mall del Sur', 'Jockey Plaza 2'])
   fireEvent.keyDown(modal, { key: 'Escape' })
   expect(modal).not.toHaveAttribute('open')
@@ -306,4 +307,13 @@ it('informe de Anillo Premium según los filtros aplicados y cierre del diálogo
   expect(modal).not.toHaveAttribute('open')
   cambiar(familia, '')
   await waitFor(ausente)
+})
+
+it('oculta el informe para ANILLO y MODA', async () => {
+  servidorAnillo()
+  render(<App />)
+  await screen.findByLabelText('Familia')
+  await elegirAnillo('MODA')
+  await waitFor(() => expect(pedidoAnillo('MODA')).toBeDefined())
+  expect(screen.queryByText('Ver informe')).toBeNull()
 })

@@ -2,9 +2,9 @@ import { useRef } from 'react'
 import { TXT } from '../textos'
 import '../../../backend/app/datos/informe_anillo.css'
 
-const i = TXT.informe
+type Informe = typeof TXT.informe[number]
 
-function TablaInforme({ tabla }: { tabla: typeof i.tiendas }) {
+function TablaInforme({ tabla }: { tabla: Informe['tiendas'] }) {
   return <>
     <h3>{tabla.titulo}</h3>
     <div className="tabla-informe">
@@ -18,8 +18,10 @@ function TablaInforme({ tabla }: { tabla: typeof i.tiendas }) {
   </>
 }
 
-export function InformeAnillo() {
+export function InformeAnillo({ personalidad }: { personalidad: string }) {
   const modal = useRef<HTMLDialogElement>(null)
+  const i = TXT.informe.find(item => item.personalidad === personalidad)
+  if (!i) return null
   return <>
     <aside className="aviso-informe" role="note" aria-label={i.titulo}>
       <span><strong>{i.aviso}</strong> {i.detalle}</span>
@@ -46,7 +48,7 @@ export function InformeAnillo() {
         </div>
         <h3>{i.quePaso}</h3>
         <ul>{i.hechos.map(t => <li key={t.titulo}><strong>{t.titulo}</strong> {t.texto}</li>)}</ul>
-        <section><TablaInforme tabla={i.tiendas} /></section>
+        <section><TablaInforme tabla={i.tiendas} />{i.notaTiendas && <small>{i.notaTiendas}</small>}</section>
         <h3>{i.recomendaciones}</h3>
         <ol>{i.acciones.map(t => <li key={t.titulo}><strong>{t.titulo}</strong> {t.texto}</li>)}</ol>
         <small>{i.nota}</small>

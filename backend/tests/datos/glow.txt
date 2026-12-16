@@ -1,0 +1,796 @@
+Anillo Glow: stock y variedad por tienda (dic 
+2025 vs dic 2026)
+Dec 15, 2026  · Armando Castro
+Resumen ejecutivo
+Del 1 al 14 de diciembre de 2026 el anillo Glow vendió 240 SKU y 6,583 unidades (S/ 
+144,919). En los mismos días de 2025 fueron 156 SKU y 7,090 unidades (S/ 152,126). Con 
+54% más variedad, Glow vende 7% menos unidades y 5% menos en soles. Al revés que 
+Premium, Glow sí tuvo colección navideña y tiene stock de sobra; lo que pasa es que cada 
+SKU rinde menos.
+2026 fue un gran año para Glow hasta noviembre. De enero a noviembre vendió 
+133,007 unidades, 48% más que en 2025, y la venta en soles subió 45%. Noviembre 
+2026 superó a noviembre 2025 en 15%.
+Diciembre no tuvo el salto del año pasado. En 2025 la primera quincena de diciembre 
+tuvo el mejor ritmo diario del año: 506 unidades por día, frente a 380 en noviembre. En 
+2026 el ritmo diario es de 470 unidades, apenas 8% más que las 436 de noviembre.
+Cada SKU vende menos. Las unidades por SKU bajaron de 45.4 a 27.4 (−40%). El SKU 
+más vendido de 2026 hizo 187 unidades; el de 2025, 227.
+Mucho más stock y variedad en tienda. Al 31-jul-2026 había 409 SKU y 32,857 
+unidades en tiendas (122.7 SKU por tienda), contra 235 SKU y 25,921 unidades al 01-
+dic-2025 (74.2 por tienda). El almacén central tenía 27,404 unidades.
+Las tiendas existentes venden menos. Las 85 tiendas con venta en ambos años 
+bajaron 12% en unidades; las del Grupo A, 23%. Las 10 tiendas nuevas sumaron 587 
+unidades.
+Limitación: el kardex del DWH solo llega al 31-jul-2026, así que no hay stock real de 
+diciembre 2026.
+Alcance y advertencia de datos
+El universo son 985 SKU de catálogo de anillo Glow. Las ventas comparan el 1 al 14 de 
+diciembre de cada año, porque el DWH tiene datos de 2026 hasta el 14-dic.
+Anillo Glow: línea BISUTERIA, familia ANILLO, Personalidad = GLOW. La regla 
+Personalidad2 no cambia esta personalidad.
+Stock: FACT_KARDEX.Stock_Final > 0  por tienda y SKU, comparando el 01-dic-2025 
+con el 31-jul-2026. Solo se cuentan tiendas (sin almacenes), salvo cuando se indica.
+1 / 12
+Advertencia: FACT_KARDEX  no tiene datos después del 31-jul-2026, así que no se 
+puede medir el stock de diciembre 2026 desde el DWH.
+Lanzamiento: año y mes de Fecha_Traslado  (por ejemplo, "26.12" corresponde a 
+diciembre 2026). Algunos lanzamientos empiezan a venderse el mes anterior a su 
+etiqueta.
+Evolución mensual de ventas
+SIFRAH_DWH · FACT_VENTAS · ene-2025 a 14-dic-2026
+Entre junio y octubre 2026, Glow vendió entre 1.8 y 2.3 veces lo del mismo mes de 2025. En 
+noviembre la ventaja bajó a +15%, porque en 2025 la venta ya subió ese mes con los 
+lanzamientos navideños. En diciembre 2026 no se repite el salto: la primera quincena va 
+casi al mismo ritmo que noviembre.
+Variedad de SKU vendidos: diciembre 2025 vs 2026
+Este diciembre se venden 84 SKU más que el año pasado, pero cada uno vende 40% 
+menos. Casi toda la venta viene de SKU nuevos: los 212 SKU que solo vendieron en 2026 
+hacen el 99% de las unidades.
+Indicador (1–14 dic) 2025 2026 Var.
+SKU vendidos 156 240 +54%
+Unidades 7,090 6,583 −7%
+2 / 12
+Indicador (1–14 dic) 2025 2026 Var.
+Venta con IGV S/ 152,126 S/ 144,919 −5%
+Tiendas con venta 89 95 +7%
+Unidades por SKU 45.4 27.4 −40%
+Precio medio por unidad S/ 21.46 S/ 22.01 +3%
+Unidades del top 10 de SKU 1,824 (26%) 1,492 (23%) −18%
+Continuidad de SKU
+Grupo SKU Unid. 2025 Unid. 2026 Venta 2025 Venta 2026
+Vendieron solo en 2025 128 5,752 0 S/ 122,524 S/ 0
+Vendieron en ambos años 28 1,338 59 S/ 29,602 S/ 731
+Nuevos en 2026 212 0 6,524 S/ 0 S/ 144,188
+Lanzamientos navideños. En los dos años, la venta de diciembre se apoya en lo lanzado 
+entre octubre y diciembre. En 2025 esos lanzamientos (61 SKU) hicieron 6,281 unidades, el 
+89% de la quincena. En 2026, 58 SKU con venta hicieron 5,029 unidades, el 76%. El 
+lanzamiento de diciembre rindió menos: en 2025 fueron 3,801 unidades con 32 SKU, y en 
+2026 2,960 unidades con 28 SKU con venta (de 35 lanzados). Los 10 SKU más vendidos de 
+cada año son todos de lanzamientos de noviembre o diciembre.
+Por rango de precio
+Rango SKU 2025 SKU 2026 Unid. 2025 Unid. 2026 Var. unid.
+14.9–16.9 5 22 183 343 +87%
+16.9–19.9 40 71 2,531 1,813 −28%
+19.9–24.9 81 122 3,505 3,514 0%
+24.9–29.9 29 24 710 782 +10%
+29.9–34.9 1 1 161 131 −19%
+La baja se concentra en el rango S/ 16.9–19.9: pierde 718 unidades aunque tiene 31 SKU más.
+Stock y variedad en tiendas
+Al 31-jul-2026 las tiendas tenían 65% más variedad de anillo Glow que al 01-dic-2025: 122.7 
+SKU por tienda frente a 74.2. También había más unidades en tiendas (+27%) y en 
+almacenes (+58%). No hay señales de falta de stock en Glow.
+3 / 12
+Stock (Stock_Final > 0) 01-dic-2025 31-jul-2026 Var.
+Tiendas con stock 89 93 +4
+SKU distintos con stock en tiendas 235 409 +74%
+Unidades en tiendas 25,921 32,857 +27%
+Promedio de SKU por tienda 74.2 122.7 +65%
+Mínimo / máximo de SKU por tienda 2 / 119 2 / 222
+Unidades en almacén central 17,851 27,404 +54%
+Unidades en todos los almacenes 19,015 30,130 +58%
+Tiendas según variedad (SKU con stock)
+SKU por tienda 01-dic-2025 31-jul-2026
+Menos de 20 4 5
+20 a 59 12 2
+60 o más 73 86
+Con 32,857 unidades en tiendas al 31-jul y ventas de unas 13,000 unidades al mes, la 
+cobertura era de unos 2.5 meses solo con el stock de tienda, más otros 2 meses en 
+almacenes. Después de julio llegaron los lanzamientos de agosto a diciembre, que el 
+kardex ya no registra.
+Colecciones por lanzamiento: stock frente a venta
+Glow lanzó colección todos los meses de 2026, y cada lanzamiento vende fuerte en sus 
+primeros meses y después se apaga. Los lanzamientos de enero a junio tenían 15,690 
+unidades en tiendas al 31-jul. Entre agosto y noviembre vendieron 9,504, y en diciembre 
+solo 331. Ese stock antiguo es el que hay que mover.
+Lanzamiento SKU Stock tiendas 31-
+jul-26
+Venta ago–
+nov (u)
+Venta 1–14 dic 
+2026 (u)
+SKU con venta 
+en dic
+Ene 2026 35 2,736 978 42 21
+Mar 2026 21 2,487 1,236 42 11
+Abr 2026 18 2,036 1,073 44 12
+May 2026 27 4,288 2,351 73 19
+4 / 12
+Lanzamiento SKU Stock tiendas 31-
+jul-26
+Venta ago–
+nov (u)
+Venta 1–14 dic 
+2026 (u)
+SKU con venta 
+en dic
+Jun 2026 17 4,143 3,866 130 16
+Jul 2026 22 4,591 7,739 418 21
+Ago 2026 29 6,579 13,423 277 28
+Sep 2026 25 1,464 10,604 468 25
+Oct 2026 17 sin dato 6,038 905 17
+Nov 2026 13 sin dato 2,770 1,164 13
+Dic 2026 35 sin dato 2,701 2,960 28
+Colecciones 2025 y 
+anteriores
+— 4,533 1,026 60 —
+Febrero 2026 no tuvo lanzamiento de anillo Glow. Los lanzamientos de agosto y 
+septiembre ya tenían stock en tiendas al 31-jul porque se distribuyeron antes de su fecha 
+de traslado. Los de octubre a diciembre llegaron después del último corte del kardex.
+Comparación con 2025. En diciembre 2025, los lanzamientos de octubre a diciembre de 
+2025 hicieron 6,281 unidades, y los de colecciones anteriores 809. En diciembre 2026, los 
+lanzamientos de octubre a diciembre hicieron 5,029, y los anteriores 1,554. Este año el 
+surtido viejo pesa más, y lo nuevo vende 20% menos.
+Detalle por tienda
+En las 85 tiendas que vendieron Glow en ambos años, las unidades bajaron 12% (de 6,827 a 
+5,996). Bajaron 53 tiendas y subieron 32. Las 10 tiendas nuevas sumaron 587 unidades, y 
+las 4 que dejaron de vender habían hecho 260 el año pasado.
+Cluster (tiendas comparables) Tiendas Unid. dic-25 Unid. dic-26 Var.
+Grupo A 13 2,002 1,535 −23%
+Grupo B 19 1,703 1,497 −12%
+Grupo C 15 1,324 1,152 −13%
+Grupo D 17 920 844 −8%
+G. Prospección 19 849 938 +10%
+E-commerce y sin cluster 2 29 30 +3%
+Canibalización en Gamarra: Gamarra cayó de 273 a 149 unidades, pero Gamarra 2 
+(nueva) vendió 183, así que entre las dos suman 332.
+5 / 12
+Huancayo Real no vendió este diciembre (129 unidades en 2025). Huancayo Real 2 
+vendió 69; parece un traslado de tienda.
+Las caídas más fuertes con stock disponible en julio fueron Real Plaza Piura (−64%), 
+Plaza Center Lurín (−65%), Open Plaza Piura (−58%), Piura (−55%) y Plaza del Sol 
+Piura (−70%). Piura concentra la caída.
+La tabla excluye almacenes y está ordenada por unidades del 1 al 14 de diciembre 2025.
+Tienda Canal Cluster SKU 
+stock 
+dic-25
+SKU 
+stock 
+jul-26
+Unid. 
+stock 
+jul-26
+SKU 
+vendidos 
+dic-25
+SKU 
+vendidos 
+dic-26
+Unid. 
+dic-25
+Unid. 
+dic-26
+Var. 
+unid.
+Gamarra Tienda 
+Propia
+Grupo A 59 111 586 54 49 273 149 -45%
+Mall Plaza 
+Trujillo
+Centro 
+Comercial
+Grupo A 89 112 483 55 79 260 162 -38%
+Mall Del Sur Centro 
+Comercial
+Grupo C 79 109 501 58 52 208 185 -11%
+Mall Aventura 
+SJL
+Centro 
+Comercial
+Grupo A 75 111 468 55 63 175 164 -6%
+Jockey Plaza Centro 
+Comercial
+Grupo A 80 120 417 53 62 171 127 -26%
+Chimbote 
+Ladislao 
+Espinar
+Tienda 
+Propia
+Grupo A 89 138 718 60 73 152 120 -21%
+Real Plaza 
+Centro Civico
+Centro 
+Comercial
+Grupo A 70 119 475 53 53 148 93 -37%
+Plaza Norte Centro 
+Comercial
+Grupo A 64 142 618 57 56 146 139 -5%
+Real Plaza 
+Piura
+Centro 
+Comercial
+Grupo B 88 158 609 55 38 140 50 -64%
+Plaza San 
+Miguel
+Centro 
+Comercial
+Grupo A 85 120 554 52 53 138 107 -22%
+Mall Plaza 
+Comas
+Centro 
+Comercial
+Grupo A 66 108 397 52 62 138 154 +12%
+Huancayo Real Tienda 
+Propia
+G. 
+Prospección
+66 157 403 52 0 129 0 -100%
+Jr. De La Union Tienda 
+Propia
+Grupo B 83 127 512 54 46 126 79 -37%
+Real Plaza 
+Primavera
+Centro 
+Comercial
+Grupo A 65 113 303 50 47 126 70 -44%
+Jesus Maria Tienda 
+Propia
+Grupo A 57 179 428 48 46 125 107 -14%
+Plaza Center 
+Lurin
+Centro 
+Comercial
+Grupo C 77 106 260 51 30 124 44 -65%
+Piura Tienda 
+Propia
+Grupo B 79 131 627 48 35 112 50 -55%
+6 / 12
+Tienda Canal Cluster SKU 
+stock 
+dic-25
+SKU 
+stock 
+jul-26
+Unid. 
+stock 
+jul-26
+SKU 
+vendidos 
+dic-25
+SKU 
+vendidos 
+dic-26
+Unid. 
+dic-25
+Unid. 
+dic-26
+Var. 
+unid.
+Open Plaza 
+Piura
+Centro 
+Comercial
+Grupo C 87 164 383 52 29 112 47 -58%
+Open Plaza 
+Huancayo
+Centro 
+Comercial
+Grupo B 74 206 555 48 57 108 110 +2%
+Real Plaza 
+Pucallpa
+Centro 
+Comercial
+Grupo D 68 154 316 56 44 107 66 -38%
+Mall Del Sur 2 Centro 
+Comercial
+Grupo D 80 138 623 49 58 105 131 +25%
+Mall Santa 
+Anita
+Centro 
+Comercial
+Grupo C 60 155 504 52 63 103 95 -8%
+Mall Plaza 
+Bellavista
+Centro 
+Comercial
+Grupo C 83 145 266 50 54 103 93 -10%
+Trujillo 
+Gamarra
+Tienda 
+Propia
+Grupo B 85 150 330 48 47 102 80 -22%
+Real Plaza 
+Juliaca
+Centro 
+Comercial
+G. 
+Prospección
+71 188 564 41 56 100 107 +7%
+Real Plaza 
+Puruchuco
+Centro 
+Comercial
+Grupo C 65 107 182 50 36 98 50 -49%
+Real Plaza 
+Guardia Civil
+Centro 
+Comercial
+Grupo B 83 148 312 50 50 95 88 -7%
+Plaza Norte 2 Centro 
+Comercial
+Grupo B 102 135 458 46 59 94 88 -6%
+Higuereta Tienda 
+Propia
+Grupo B 77 165 381 44 48 93 56 -40%
+Real Plaza 
+Cusco
+Centro 
+Comercial
+Grupo B 47 181 452 41 49 92 118 +28%
+Real Plaza Villa 
+Maria Del 
+Triunfo
+Centro 
+Comercial
+Grupo B 88 149 376 46 54 89 86 -3%
+Mega Plaza 
+Independencia
+Centro 
+Comercial
+G. 
+Prospección
+87 162 372 46 64 89 117 +31%
+Mega Plaza Ica Centro 
+Comercial
+Grupo D 94 129 286 36 56 88 84 -5%
+Real Plaza 
+Huanuco
+Centro 
+Comercial
+Grupo D 77 139 302 42 43 87 65 -25%
+Arequipa Mall 
+Plaza
+Centro 
+Comercial
+Grupo B 79 119 543 36 69 86 141 +64%
+Rambla Brasil Centro 
+Comercial
+Grupo B 75 98 411 47 54 86 97 +13%
+Mall Aventura 
+Chiclayo
+Centro 
+Comercial
+Grupo B 86 147 415 44 42 85 74 -13%
+Arnaldo 
+Marquez
+Tienda 
+Propia
+G. 
+Prospección
+68 113 281 53 44 82 56 -32%
+7 / 12
+Tienda Canal Cluster SKU 
+stock 
+dic-25
+SKU 
+stock 
+jul-26
+Unid. 
+stock 
+jul-26
+SKU 
+vendidos 
+dic-25
+SKU 
+vendidos 
+dic-26
+Unid. 
+dic-25
+Unid. 
+dic-26
+Var. 
+unid.
+Plaza Del Sol 
+Huacho
+Centro 
+Comercial
+Grupo D 67 129 275 42 37 78 60 -23%
+Mega Plaza 
+Chimbote
+Centro 
+Comercial
+G. 
+Prospección
+0 97 478 32 35 77 46 -40%
+Larco Tienda 
+Propia
+Grupo C 78 133 290 37 38 77 53 -31%
+Jockey Plaza 2 Centro 
+Comercial
+Grupo A 91 222 767 37 50 77 77 +0%
+Arequipa 
+Mercaderes
+Tienda 
+Propia
+Grupo C 56 108 408 40 55 76 106 +39%
+Plaza Lima Sur Centro 
+Comercial
+Grupo C 72 144 587 43 68 76 105 +38%
+Chacarilla Tienda 
+Propia
+Grupo A 84 119 258 41 50 73 66 -10%
+Magdalena 2 Tienda 
+Propia
+Grupo B 85 155 399 49 42 73 50 -32%
+Plaza Del Sol 
+Piura
+Centro 
+Comercial
+G. 
+Prospección
+89 110 276 43 19 73 22 -70%
+Minka Centro 
+Comercial
+Grupo C 74 146 345 53 27 72 39 -46%
+Metro San 
+Juan De 
+Lurigancho
+Metro Grupo B 53 106 276 45 41 72 55 -24%
+Magdalena Tienda 
+Propia
+Grupo B 92 121 351 44 50 69 80 +16%
+Real Plaza 
+Huancayo
+Centro 
+Comercial
+Grupo C 66 203 465 36 53 69 90 +30%
+Trujillo Pizarro Tienda 
+Propia
+Grupo D 84 140 363 40 37 67 55 -18%
+Portal F Trujillo Centro 
+Comercial
+Grupo B 80 134 354 41 45 67 67 +0%
+Plaza Vea 
+Salaverry
+Plaza Vea Grupo D 101 122 304 42 45 64 59 -8%
+Real Plaza 
+Arequipa
+Centro 
+Comercial
+Grupo D 87 126 325 33 40 63 46 -27%
+Metro Plaza 
+Norte
+Metro Grupo D 55 109 321 33 44 62 57 -8%
+Open Plaza 
+Angamos
+Centro 
+Comercial
+Grupo C 78 0 0 37 0 60 0 -100%
+Santo Domingo 
+Arequipa
+Tienda 
+Propia
+Grupo C 86 140 400 35 59 59 83 +41%
+Real Plaza Pro Centro 
+Comercial
+Grupo C 89 141 321 34 45 59 65 +10%
+8 / 12
+Tienda Canal Cluster SKU 
+stock 
+dic-25
+SKU 
+stock 
+jul-26
+Unid. 
+stock 
+jul-26
+SKU 
+vendidos 
+dic-25
+SKU 
+vendidos 
+dic-26
+Unid. 
+dic-25
+Unid. 
+dic-26
+Var. 
+unid.
+Mall Plaza 
+Trujillo 2
+Centro 
+Comercial
+G. 
+Prospección
+53 87 193 39 52 58 85 +47%
+El Sol Cusco Tienda 
+Propia
+Grupo B 64 118 351 36 39 57 51 -11%
+Plaza Center 
+Tumbes
+Centro 
+Comercial
+Grupo D 80 109 280 35 29 57 34 -40%
+La Placita Centro 
+Comercial
+Grupo B 81 129 248 43 50 57 77 +35%
+Royal Plaza Centro 
+Comercial
+Grupo C 82 141 496 36 40 53 61 +15%
+Real Plaza 
+Cajamarca
+Centro 
+Comercial
+G. 
+Prospección
+47 152 639 31 60 53 120 +126%
+Mega Plaza 
+Chincha
+Centro 
+Comercial
+G. 
+Prospección
+115 162 373 39 17 49 22 -55%
+Open Plaza 
+Canta Callao
+Centro 
+Comercial
+G. 
+Prospección
+91 147 341 34 28 48 46 -4%
+Plaza Vea Piura Plaza Vea Grupo D 57 74 161 29 19 41 24 -41%
+Metro Breña Metro Grupo D 55 0 0 28 0 37 0 -100%
+Arenales Tienda 
+Propia
+G. 
+Prospección
+92 113 271 30 21 37 27 -27%
+Plaza Vea 
+Higuereta
+Plaza Vea Grupo C 82 161 415 29 32 35 36 +3%
+Metro Garzon Metro Grupo D 57 11 14 28 0 34 0 -100%
+Mall Aventura 
+Iquitos
+Centro 
+Comercial
+Grupo D 85 102 275 21 27 33 40 +21%
+Mega Plaza 
+Barranca
+Centro 
+Comercial
+G. 
+Prospección
+77 146 352 27 30 31 37 +19%
+Tottus Los 
+Olivos
+Tottus G. 
+Prospección
+70 92 235 23 30 30 42 +40%
+Wong Aurora Wong G. 
+Prospección
+66 100 252 23 20 28 24 -14%
+Mega Plaza 
+Pisco
+Centro 
+Comercial
+G. 
+Prospección
+61 140 280 16 18 26 22 -15%
+Boulevard Asia Centro 
+Comercial
+G. 
+Prospección
+0 47 127 18 5 26 5 -81%
+Plaza Vea 
+Chincha
+Plaza Vea G. 
+Prospección
+102 184 392 24 34 26 39 +50%
+Open Plaza La 
+Marina
+Centro 
+Comercial
+Grupo D 119 150 329 19 22 24 27 +12%
+Tottus Jockey 
+Plaza
+Tottus — 90 119 306 23 17 24 21 -12%
+Bajada Balta Centro 
+Comercial
+Grupo D 84 112 226 15 23 18 32 +78%
+9 / 12
+Tienda Canal Cluster SKU 
+stock 
+dic-25
+SKU 
+stock 
+jul-26
+Unid. 
+stock 
+jul-26
+SKU 
+vendidos 
+dic-25
+SKU 
+vendidos 
+dic-26
+Unid. 
+dic-25
+Unid. 
+dic-26
+Var. 
+unid.
+Portal La 
+Molina
+Centro 
+Comercial
+Grupo D 65 121 226 16 23 18 27 +50%
+Parque La 
+Molina
+Centro 
+Comercial
+G. 
+Prospección
+80 101 208 8 9 9 10 +11%
+Arequipa CC Centro 
+Comercial
+Grupo D 15 10 17 4 20 6 27 +350%
+E-Commerce E-
+Commerce
+G. 
+Ecommerce
+18 14 37 3 8 5 9 +80%
+Boulevard 
+Punta Hermosa
+Centro 
+Comercial
+G. 
+Prospección
+100 113 222 4 14 5 16 +220%
+Mall Aventura 
+Arequipa R
+Centro 
+Comercial
+G. 
+Prospección
+0 119 408 2 52 2 95 +4650%
+Plaza Center 
+Moquegua
+Centro 
+Comercial
+Grupo D 13 0 0 2 8 2 10 +400%
+Open Plaza 
+Atocongo
+Centro 
+Comercial
+Grupo D 0 3 5 0 0 0 0 —
+Plaza Vea 
+Trujillo
+Plaza Vea Grupo B 2 2 2 0 0 0 0 —
+Schell 
+Miraflores
+Tienda 
+Propia
+Grupo C 59 59 99 0 0 0 0 —
+Mall Aventura 
+Arequipa
+Centro 
+Comercial
+Grupo C 70 70 101 0 0 0 0 —
+Golf Trujillo Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 27 0 45 nueva
+Mall Plaza 
+Angamos R
+Centro 
+Comercial
+Grupo C 0 87 242 0 38 0 63 nueva
+Mall Plaza 
+Huanuco
+Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 24 0 34 nueva
+Mall Plaza 
+Chiclayo
+Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 14 0 20 nueva
+Gamarra 2 Tienda 
+Propia
+G. 
+Prospección
+0 63 261 0 58 0 183 nueva
+Huancayo Real 
+2
+Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 46 0 69 nueva
+Mega Plaza 
+Jaen
+Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 30 0 61 nueva
+Qhatu Plaza Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 23 0 33 nueva
+Jockey Plaza 
+Outlet
+Centro 
+Comercial
+G. 
+Prospección
+0 0 0 0 26 0 42 nueva
+Mega Plaza 
+VES 1
+Centro 
+Comercial
+G. 
+Prospección
+0 92 239 0 28 0 37 nueva
+10 / 12
+Conclusiones y recomendaciones
+Glow tiene stock y novedad de sobra. Su problema en diciembre es de productividad: se 
+agregaron SKU más rápido de lo que crece la demanda, y la venta se reparte entre más 
+modelos.
+1. Ajustar la amplitud del surtido. Pasar de 74 a 123 SKU por tienda no subió la venta de 
+diciembre. Conviene definir un surtido base por cluster y retirar los SKU de las 
+colecciones de enero a junio que venden menos de 1 unidad por tienda al mes.
+2. Mover el stock antiguo. Los lanzamientos de enero a junio 2026 tenían 15,690 
+unidades en tiendas en julio y en diciembre solo vendieron 331. Son candidatos a 
+promoción o a reubicación.
+3. Reforzar el rango S/ 16.9–19.9. Fue el rango que más cayó (−718 unidades) a pesar de 
+tener más SKU. Revisar precio, exhibición y posibles quiebres en los más vendidos de 
+ese rango.
+4. Revisar el Grupo A y las tiendas de Piura. El Grupo A cayó 23% en tiendas 
+comparables, y cinco tiendas de Piura y Lurín cayeron entre 55% y 70%.
+5. Medir juntas las tiendas hermanas. Gamarra + Gamarra 2 y Huancayo Real + 
+Huancayo Real 2 deben leerse como un solo punto, para no confundir canibalización 
+con caída.
+6. Corregir la carga del kardex. Sin stock posterior al 31-jul-2026 no se puede saber 
+cuánto stock de las colecciones de octubre a diciembre llegó a cada tienda.
+Metodología y auditoría
+Un agente independiente volvió a calcular las cifras clave con sus propias consultas al 
+DWH y todas cuadraron. Revisó ventas, continuidad de SKU, tendencia de enero a 
+noviembre, lanzamientos, stock en ambos cortes, tiendas comparables por cluster y 
+concentración del top 10.
+Fuente: SIFRAH_DWH  (FACT_VENTAS , FACT_KARDEX , DIM_PRODUCTO , DIM_TIENDA , 
+DIM_TIEMPO ). Consultado el 15-dic-2026.
+Unidades netas: las ventas ya descuentan devoluciones (−12 unidades en 2025 y −31 
+en 2026).
+Tiendas con venta: se cuentan solo tiendas. En 2025 hubo además 2 almacenes con 3 
+unidades.
+Stock con desfase: el corte de stock más reciente (31-jul-2026) es de 4.5 meses antes 
+del periodo analizado. Desde entonces hubo reposiciones y llegaron los lanzamientos 
+de octubre a diciembre. El aumento de 74 a 123 SKU por tienda describe julio, no el 
+inicio de diciembre.
+11 / 12
+Rotación de colecciones antiguas: la venta de agosto a noviembre se compara con el 
+stock en tiendas de julio, sin contar reposiciones posteriores ni las 1,847 unidades de 
+esas colecciones que estaban en almacenes. Por eso es una referencia, no un sell-
+through exacto.
+Base estacional: la comparación de 14 días es sensible a la fecha en que llega el 
+lanzamiento de diciembre. En 2025 noviembre ya fue un pico; en 2026 la venta 
+mensual bajó levemente de agosto (14,202) a noviembre (13,071).
+Dato sucio en DIM_TIENDA : una tienda tiene el cluster grabado como “Grupo B” con 
+salto de línea, así que al agrupar por cluster sin limpiar aparece como un grupo aparte.
+12 / 12

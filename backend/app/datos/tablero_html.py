@@ -42,7 +42,7 @@ ESTILO_INFORME = INFORME.with_suffix('.css')
 XLSX = Path(__file__).with_name('vendor') / 'xlsx-0.18.5.full.min.js'
 LICENCIA_XLSX = ('/*! SheetJS xlsx 0.18.5 · Apache License 2.0 · http://www.apache.org/licenses/LICENSE-2.0 · '
                  '(C) 2013-present SheetJS */')
-ARMADO = '7'                      # cambia si cambia la forma de armar el archivo (entra en la firma y en el ETag)
+ARMADO = '11'                      # cambia si cambia la forma de armar el archivo (entra en la firma y en el ETag)
 MARCA_D = 'const D = __DATOS_TABLERO__;'
 MARCA_TITULO = '__TITULO__'
 VIGENCIA_TMP = 3600                # s: temporales huérfanos más viejos que esto se borran al generar
