@@ -9,6 +9,7 @@ import pandas as pd
 from sqlalchemy import bindparam, text
 
 TIPDOC_VENTA = (2, 4, 5)
+TIPDOC_FACTURA_APARTE = (1,)
 TIENDAS_EXCLUIR = (0, 3, 27, 28, 29, 9996, 9997, 9998)
 PROMO_EXCLUIR = ('TITGRATU',)
 PROMO_EXCLUIR_SI_CERO = ('SALE',)
@@ -120,8 +121,8 @@ def duplicados(con, desde, hasta) -> int:
     return int(d.filas_de_mas.iloc[0] or 0)
 
 
-def _params(**extra):
-    return dict(tipdoc=list(TIPDOC_VENTA), excluir=list(TIENDAS_EXCLUIR), promo_fuera=list(PROMO_EXCLUIR),
+def _params(tipdoc=TIPDOC_VENTA, **extra):
+    return dict(tipdoc=list(tipdoc), excluir=list(TIENDAS_EXCLUIR), promo_fuera=list(PROMO_EXCLUIR),
                 promo_cero=list(PROMO_EXCLUIR_SI_CERO), flag='TIENDA', flag_prod='MERCADERIA', tipo_prod='ITEM', **extra)
 
 

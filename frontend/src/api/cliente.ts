@@ -16,12 +16,18 @@ export const fijarCsrf = (t: string) => { csrf = t }
 
 let alPerderSesion: () => void = () => {}
 export const siPierdeSesion = (f: () => void) => { alPerderSesion = f }
+export const notificarSesionPerdida = () => alPerderSesion()
 
 const cache = new Map<string, unknown>()
 const enCurso = new Map<string, { promesa: Promise<unknown>; ctrl: AbortController }>()
 const ultimoDeClave = new Map<string, string>()   // clave → URL del último pedido
 
-export function limpiarCache() { cache.clear() }
+export function limpiarCache() {
+  for (const { ctrl } of enCurso.values()) ctrl.abort()
+  enCurso.clear()
+  ultimoDeClave.clear()
+  cache.clear()
+}
 export const enCache = (url: string) => cache.has(url)
 
 async function leerError(r: Response): Promise<ErrorApi> {
@@ -30,7 +36,7 @@ async function leerError(r: Response): Promise<ErrorApi> {
     const j = await r.json()
     if (j && typeof j.detalle === 'string' && j.detalle) detalle = j.detalle
   } catch { /* sin cuerpo JSON */ }
-  if (r.status === 401) alPerderSesion()
+  if (r.status === 401) notificarSesionPerdida()
   return new ErrorApi(r.status, detalle)
 }
 
@@ -49,13 +55,14 @@ export function obtener<T>(url: string, clave?: string): Promise<T> {
   const ctrl = new AbortController()
   const promesa = (async () => {
     try {
-      const r = await fetch(url, { credentials: 'same-origin', signal: ctrl.signal, headers: { Accept: 'application/json' } })
+      const r = await fetch(url, { cache: 'no-cache', credentials: 'same-origin', signal: ctrl.signal, headers: { Accept: 'application/json' } })
       if (!r.ok) throw await leerError(r)
       const datos = await r.json()
+      ctrl.signal.throwIfAborted()
       cache.set(url, datos)
       return datos
     } finally {
-      enCurso.delete(url)
+      if (enCurso.get(url)?.ctrl === ctrl) enCurso.delete(url)
     }
   })()
   enCurso.set(url, { promesa, ctrl })

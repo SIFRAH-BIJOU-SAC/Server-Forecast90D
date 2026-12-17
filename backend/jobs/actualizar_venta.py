@@ -1,4 +1,4 @@
-"""Tarea diaria (08:30): trae SOLO la venta real diaria (u y S/) y el stock del DWH, recalcula el real de las tiendas
+"""Tarea diaria (08:30): trae la venta real diaria, TK-FACTURA aparte (u y S/) y el stock del DWH, recalcula el real de las tiendas
 proyectadas y publica una versión nueva SIN tocar el pronóstico (p, codes, ppu, niv: idénticos bit a bit).
 
 Definiciones del cuaderno tablero/new/actualizar_tablero_niveles.ipynb: venta = celda 3 (SQL_VENTA) y 4 (D.r, D.rw);
@@ -115,8 +115,20 @@ def actualizar(fuente, hoy=None, raiz=None, ruta_db=None):
             pv_cat &= pv[a].isin(set(cat[a])).to_numpy()
         pend_sin_cat = pv[~pv_cat]
         pv = pv[pv_cat]
+        # La primera carga de facturas incluye los meses visibles ya vendidos. Solo la real fija el corte.
+        dias_q = pd.date_range(desde, corte)
+        dr = dr_viejo.append(dias_q)
+        dias_f = dias_q if 'rf' in arr else dr[dr >= pd.Timestamp(min(m['k'] for m in meta['meses']) + '-01')]
+        vf = pd.DataFrame(columns=columnas_v)
+        if len(dias_f) and hasattr(fuente, 'factura'):
+            vf = fuente.factura(dias_f[0], dias_f[-1])
+            vf = vf.assign(tienda=vf.tienda.astype(int).astype(str).replace(mapa))
+            incluir = vf.fecha.isin(dias_f) & vf.tienda.isin(T_conocidas)
+            for a in NODO:
+                incluir &= vf[a].isin(cat[a])
+            vf = vf[incluir]
         # series nuevas (pronóstico 0)
-        llaves_v = pd.MultiIndex.from_frame(pd.concat([v, pv])[['tienda', *NODO]]).unique()
+        llaves_v = pd.MultiIndex.from_frame(pd.concat([v, pv, vf])[['tienda', *NODO]]).unique()
         nuevas = llaves_v[series.get_indexer(llaves_v) < 0]
         if len(nuevas):
             idx_T = {cod_tienda(e): k for k, e in enumerate(cat['T'])}
@@ -146,8 +158,17 @@ def actualizar(fuente, hoy=None, raiz=None, ruta_db=None):
             np.add.at(arr['rw'], (fila[k], sem[k]), np.rint(g.unidades.to_numpy()[k]).astype(np.int64))
             np.add.at(arr['rws'], (fila[k], sem[k]), np.rint(g.soles.to_numpy()[k]))
         # días reales: los ya cargados quedan tal cual; los nuevos (desde .. corte), de la consulta (celda 4 L26)
-        dias_q = pd.date_range(desde, corte)
-        dr = dr_viejo.append(dias_q)
+        if hasattr(fuente, 'factura'):
+            g = vf.groupby(['tienda', *NODO, 'fecha'])[['unidades', 'soles']].sum()
+            filas_f = series.get_indexer(g.index.droplevel('fecha'))
+            cols_f = dr.get_indexer(g.index.get_level_values('fecha'))
+            for nombre, campo in [('rf', 'unidades'), ('rfs', 'soles')]:
+                matriz = np.zeros((len(series), len(dr)), dtype=formato.FACTURA[nombre][0])
+                if nombre in arr:
+                    anterior = arr[nombre]
+                    matriz[:len(anterior), :len(dr_viejo)] = anterior
+                matriz[filas_f, cols_f] = np.rint(g[campo].to_numpy(dtype=float))
+                arr[nombre] = matriz
         if len(v):
             dia_u = v.pivot_table(index='fecha', columns=['tienda', *NODO], values='unidades', aggfunc='sum')
             dia_s = v.pivot_table(index='fecha', columns=['tienda', *NODO], values='soles', aggfunc='sum')
@@ -302,8 +323,15 @@ class FuenteDWH:
         self.engine = dwh.get_engine()
 
     def venta(self, desde, hasta):
+        return self._venta(desde, hasta, self.dwh.TIPDOC_VENTA)
+
+    def factura(self, desde, hasta):
+        return self._venta(desde, hasta, self.dwh.TIPDOC_FACTURA_APARTE)[1]
+
+    def _venta(self, desde, hasta, tipdoc):
+        params = self.dwh._params(tipdoc=tipdoc, desde=f'{desde:%Y%m%d}', hasta=f'{hasta:%Y%m%d}')
         with self.engine.connect() as con:
-            crudo = self.dwh.leer(con, self.dwh.SQL_VENTA, self.dwh._params(desde=f'{desde:%Y%m%d}', hasta=f'{hasta:%Y%m%d}'))
+            crudo = self.dwh.leer(con, self.dwh.SQL_VENTA, params)
         m = self.dwh.mapear_producto(crudo)
         m['fecha'] = pd.to_datetime(m.fecha.astype(str), format='%Y%m%d')
         crudo['fecha'] = pd.to_datetime(crudo.fecha.astype(str), format='%Y%m%d')

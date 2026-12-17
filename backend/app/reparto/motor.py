@@ -345,21 +345,46 @@ def armar_pronostico(base: Base, res: Resultado, cierres=()) -> dict:
         k = fp > np.datetime64(u)
         quitado[np.ix_(f, k)] = P[np.ix_(f, k)]
         P[np.ix_(f, k)] = 0
+    # Último paso sobre p: la base y los pesos de los espejos quedan intactos.
+    ajustes = meta['reparto'].get('ajustes_manuales', [])
+    q = quitado.copy()  # el informe de cierres solo cuenta cierres
+    ceros = np.zeros((len(meta['cat']['linea']), len(fp)), dtype=bool)
+    for a in ajustes:
+        dias = (base.fp >= a['desde']) & (base.fp <= a['hasta'])
+        lineas = [meta['cat']['linea'].index(l) for l in (a['lineas'] or meta['cat']['linea'])]
+        filas = np.isin(codes[:, 1], lineas)
+        if a['tiendas']:
+            filas &= np.isin(tienda_fila, a['tiendas'])
+        if a.get('familias'):
+            familias = [meta['cat']['familia'].index(f) for f in a['familias']]
+            filas &= np.isin(codes[:, 2], familias)
+        elif not a['tiendas'] and a['factor'] == 0:
+            # Los modelos independientes pueden tener saldo aun restando todo el bottom.
+            ceros[np.ix_(lineas, dias)] = True
+        ix = np.ix_(filas, dias)
+        antes = P[ix]
+        nuevo = np.rint(antes * a['factor'])
+        if not np.isfinite(nuevo).all() or (nuevo >= 2**63).any():
+            raise ValueError('factor fuera de rango')
+        P[ix] = nuevo
+        q[ix] += antes - P[ix]
     # 6d: «Todas las tiendas» hasta niv.hasta, series del universo: restar lo quitado de cada modelo de línea y medium (mín. 0)
     niv = copy.deepcopy(meta['niv'])
     fin = niv.get('hasta', P.shape[1] - 1)
     en_univ = np.isin(codes[:, 0], niv['universo'])
-    q = quitado.copy()
+    ceros[:, fin + 1:] = False
     q[~en_univ] = 0
     q[:, fin + 1:] = 0
-    if q.any():
+    if q.any() or ceros.any():
         for tipo, unidades in (('línea', niv['lineas']), ('nodo', niv['nodos'])):
             for u in unidades:
                 cols, c = ([1], [u['c']]) if tipo == 'línea' else ([1, 2, 3, 4], list(u['c']))
                 resta = q[np.all(codes[:, cols] == c, axis=1)].sum(axis=0)
-                if resta.any():
+                cero = ceros[c[0]]
+                if resta.any() or cero.any():
                     v = np.asarray(u['v'], dtype=np.int64)
                     v = np.maximum(v - resta[:len(v)], 0)
+                    v[cero[:len(v)]] = 0
                     u['v'] = v.tolist()
     # ocultas (celda 6): tiendas sin pronóstico = las ocultas de la base, más proyectadas sin filas; menos las proyectadas con filas
     con_filas = {i['cod'] for i in res.resumen if i.get('visible')}
@@ -370,6 +395,16 @@ def armar_pronostico(base: Base, res: Resultado, cierres=()) -> dict:
     cierres_tienda = [c for c in meta.get('cierres_tienda', [])]
     mes_fp = np.asarray(base.fp.strftime('%Y-%m'))
     vis = ~np.isin(codes[:, 2], meta.get('fam_ocultas', []))
+    proy = res.resumen
+    if ajustes:
+        proy = copy.deepcopy(proy)
+        for info in proy:
+            if info['fuente'] != 'proyectada':
+                continue
+            filas = vis & (tienda_fila == info['cod'])
+            for mes, detalle in info['meses'].items():
+                u = P[np.ix_(filas, mes_fp == mes)].sum(axis=1) / 10
+                detalle.update(proyectado_u=float(u.sum()), proyectado_s=float((u * ppu[filas]).sum()))
     for t, u in ultimo.items():
         if t in previos:
             continue
@@ -384,5 +419,5 @@ def armar_pronostico(base: Base, res: Resultado, cierres=()) -> dict:
                                          for m in base.meses}})
     return {'codes': codes, 'p': P, 'ppu': ppu, 'cat_T': cat_T, 'niv': niv,
             'ocultas': sorted(k for k, e in enumerate(cat_T) if e in ocultas),
-            'cierres_tienda': sorted(cierres_tienda, key=lambda c: c['ultimo']), 'proy': res.resumen,
+            'cierres_tienda': sorted(cierres_tienda, key=lambda c: c['ultimo']), 'proy': proy,
             'n_nuevas': len(filas_nuevas)}

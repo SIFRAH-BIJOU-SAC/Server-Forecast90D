@@ -7,6 +7,7 @@ Una versión es una carpeta inmutable con:
 | `p.npy` | NB × H | int32 | Pronóstico final por serie y día de `fp`, en **unidades × 10 redondeadas** (como `D.p`), con reparto y cierres ya aplicados y **sin** el promedio del 04-11 (PROMEDIAR lo aplica el almacén al cargar, como el JS) |
 | `r.npy` | NB × NR | int32 | Venta real en unidades por serie y día de `dr` (`D.r`) |
 | `rs.npy` | NB × NR | float64 | Venta real en soles, monto registrado (`D.rs`) |
+| `rf.npy` / `rfs.npy` | NB × NR | int32 / float64 | Par opcional de TK-FACTURA en unidades y soles por serie y día de `dr` |
 | `rw.npy` / `rws.npy` | NB × NWR | int32 / float64 | Real semanal u / S/ por serie y semana de `wk[:nwr]` (`D.rw`, `D.rws`) |
 | `codes.npy` | NB × 5 | int32 | Índices en `cat` de tienda, línea, familia, subfamilia, personalidad (`D.codes`) |
 | `ppu.npy` | NB | float64 | Precio promedio por unidad de la serie (`D.ppu`) |
@@ -60,13 +61,21 @@ def _dimensiones(meta: dict, arrays: dict) -> dict:
             'NSD': len(meta['stk']['d'])}
 
 
+FACTURA = {'rf': ARRAYS['r'], 'rfs': ARRAYS['rs']}
+
+
+def _esquema(con_factura):
+    return {**ARRAYS, **FACTURA} if con_factura else ARRAYS
+
+
 def validar(arrays: dict, meta: dict) -> None:
     """ValueError si falta algo o una forma no cuadra con meta."""
-    faltan = [k for k in ARRAYS if k not in arrays] + [k for k in CLAVES_META if k not in meta]
+    esquema = _esquema(FACTURA.keys() & arrays.keys())
+    faltan = [k for k in esquema if k not in arrays] + [k for k in CLAVES_META if k not in meta]
     if faltan:
         raise ValueError(f'faltan: {faltan}')
     dim = _dimensiones(meta, arrays)
-    for nombre, (_, forma) in ARRAYS.items():
+    for nombre, (_, forma) in esquema.items():
         esperada = tuple(dim[s] if isinstance(s, str) else s for s in forma)
         if arrays[nombre].shape != esperada:
             raise ValueError(f'{nombre}: forma {arrays[nombre].shape}, se esperaba {esperada}')
@@ -89,7 +98,8 @@ def escribir_version(carpeta, arrays: dict, meta: dict) -> Path:
     carpeta = Path(carpeta)
     if carpeta.exists():
         raise FileExistsError(str(carpeta))
-    arrays = {k: np.ascontiguousarray(np.asarray(arrays[k]).astype(ARRAYS[k][0], copy=False)) for k in ARRAYS}
+    esquema = _esquema(FACTURA.keys() & arrays.keys())
+    arrays = {k: np.ascontiguousarray(np.asarray(arrays[k], dtype=tipo)) for k, (tipo, _) in esquema.items() if k in arrays}
     meta = dict(meta, formato=FORMATO, version=carpeta.name)
     meta.setdefault('venta_hasta', meta.get('corte'))
     meta.setdefault('ultimo_pronostico', None)
@@ -120,7 +130,10 @@ def leer_version(carpeta, verificar_md5: bool = True):
     meta = json.loads((carpeta / 'meta.json').read_text(encoding='utf-8'))
     if meta.get('formato') != FORMATO:
         raise ValueError(f"formato {meta.get('formato')} no soportado")
-    arrays = {k: np.load(carpeta / f'{k}.npy', allow_pickle=False) for k in ARRAYS}
+    esquema = _esquema(any(f'{k}.npy' in manifiesto for k in FACTURA))
+    if any(f'{k}.npy' not in manifiesto for k in esquema):
+        raise ValueError('MANIFIESTO incompleto')
+    arrays = {k: np.load(carpeta / f'{k}.npy', allow_pickle=False) for k in esquema}
     validar(arrays, meta)
     return arrays, meta
 

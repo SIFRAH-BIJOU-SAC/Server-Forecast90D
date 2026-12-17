@@ -65,6 +65,23 @@ describe('menú según rol', () => {
 })
 
 describe('pronóstico con la forma real de la API', () => {
+  it.each([1234, 0, null])('muestra solo la factura distinta de cero debajo del real (%s)', async factura => {
+    const base = servidor('usuario')
+    vi.stubGlobal('fetch', vi.fn(async (u: RequestInfo | URL, i?: RequestInit) =>
+      String(u).startsWith('/api/pronostico')
+        ? json({ ...PRON, kpis: { ...PRON.kpis, real_factura: factura } }) : base(u, i)))
+    render(<App />)
+    const kpi = (await screen.findByText('Real a la fecha')).parentElement!
+    expect(kpi).toHaveTextContent('10 u')
+    expect(kpi).toHaveTextContent('20 u por venir')
+    if (!factura) {
+      expect(kpi).not.toHaveTextContent('sin considerar factura')
+      return
+    }
+    expect(kpi).toHaveTextContent('(sin considerar factura +1,234 u)')
+    fireEvent.click(screen.getByText('Soles (S/)'))
+    expect(await screen.findByText('(sin considerar factura +S/ 1,234)')).toBeInTheDocument()
+  })
   it('tabla día a día con los días del mes; sin WAPE por día no hay columna ni «null» ni «NaN»', async () => {
     vi.stubGlobal('fetch', servidor('usuario'))
     render(<App />)

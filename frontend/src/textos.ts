@@ -47,6 +47,7 @@ export const TXT = {
 
   pron: {
     kpiReal: 'Real a la fecha',
+    sinFactura: (monto: string) => `(sin considerar factura +${monto})`,
     kpiLy: 'Año anterior',
     kpiAvance: 'Real vs pronóstico a la fecha',
     kpiMax: 'Día más alto del mes',

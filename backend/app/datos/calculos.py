@@ -278,6 +278,11 @@ def pronostico(a: Almacen, F: dict, mes: str, moneda: str, dim: str = 'linea', t
     stock = stock_vista(a, idx)
     S = res[mes]
     dm = a.dias_mes[mes]
+    factura = a.RFS if moneda == 's' else a.RF
+    real_factura = None
+    if factura is not None:
+        dias = [i for i, cerrado in zip(dm['ir'], dm['cerr']) if i >= 0 and not cerrado]
+        real_factura = _f(factura[np.ix_(idx, dias)].sum())
     # tabla día a día (l. 450-470)
     mes_dias = []
     for j, key in enumerate(dm['key']):
@@ -318,7 +323,7 @@ def pronostico(a: Almacen, F: dict, mes: str, moneda: str, dim: str = 'linea', t
                             'stock_dia': posible, 'stock': st, 'eventos': eventos})
     return {
         'una_tienda': bool(una_tienda),
-        'kpis': dict(S, ly=S['aa'], variacion=S['var'], dia_max=None if S['max_fecha'] is None else
+        'kpis': dict(S, real_factura=real_factura, ly=S['aa'], variacion=S['var'], dia_max=None if S['max_fecha'] is None else
                      {'fecha': S['max_fecha'], 'valor': S['max'], 'real': S['max_es_real']}),
         'meses': [dict(res[k], mes=k) for k in a.meses],
         'semanal': grafico_semanal(a, r, rw, p, rwl),

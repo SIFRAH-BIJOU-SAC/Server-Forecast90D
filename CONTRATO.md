@@ -10,7 +10,7 @@ Decisión #98 (`docs/decisiones/tablero.md`). Este contrato lo fija el orquestad
   - `usuario`: toda otra cuenta @sifrah.com, solo lectura.
 - **Pronóstico:** queda fijo, con fecha de control «Último pronóstico» = `APP_ULTIMO_PRONOSTICO` (hoy 2026-12-10).
 - **Tarea diaria** (08:30, después de la carga de las 08:00):
-  - trae **solo la venta real** (unidades y soles) del DWH;
+  - trae la venta real (documentos 2, 4 y 5) y, por separado, TK-FACTURA (1). El KPI de Pronóstico muestra `kpis.real_factura` con los mismos filtros, días y moneda, solo si es distinto de cero y sin sumarlo a la venta real.
   - recalcula las métricas;
   - publica una nueva versión de los datos.
   - **Vía vigente (12-12-2026): tarea interna del servicio** (`backend/app/reparto/tarea_venta.py`), no el Programador de tareas de Windows. Cada worker revisa el horario; una sola corrida a la vez en todo el servidor (transacción en `app.sqlite` con vencimiento: si el worker muere, la corrida queda fallida y se puede lanzar otra). Corre `jobs/actualizar_venta.py` en un subproceso (mismo python, `-I -X utf8`, mismo entorno), con tope de 30 min.
@@ -61,7 +61,7 @@ Decisión #98 (`docs/decisiones/tablero.md`). Este contrato lo fija el orquestad
 | Ruta | Qué | Quién escribe |
 |---|---|---|
 | `base/pronostico_base.npz` + `base/meta.json` | Extraído **una vez** del objeto `D` del HTML vigente: p, codes, cat, ppu, fp, niv, ocultas, fam_ocultas, tiendas, proy, cierres, etc. Script `backend/jobs/extraer_base.py` | REPARTO |
-| `publicado/<version>/` | Pronóstico final (base + reparto + cierres), real diario u y S/, real semanal, stock si aplica, agregados precalculados | REPARTO (publica), DATOS (define el formato que lee, en `app/datos/formato.py`) |
+| `publicado/<version>/` | Pronóstico final (base + reparto + cierres), real diario u y S/, real semanal, stock si aplica, agregados precalculados. TK-FACTURA usa el par opcional `rf.npy` y `rfs.npy` con la forma y tipos de `r` y `rs` y MD5 en el manifiesto (sin el par, `real_factura` es `null`). | REPARTO (publica), DATOS (define el formato que lee, en `app/datos/formato.py`) |
 | `publicado/VERSION` | Nombre de la versión vigente | REPARTO |
 | `base/propia_extra.json` | Venta de los días que la forma «propia» del e-commerce necesita y `D.dr` no trae (01-02-2026, para el 31-01-2027). Script `backend/jobs/extraer_propia_extra.py` | REPARTO |
 | `base/mapa_producto.csv` | Copia sin cambios de `tablero/new/mapa_producto.csv` (12-12-2026, MD5 30B436DA): cruce del producto del DWH con línea × familia × subfamilia × personalidad del modelo. La lee `app/reparto/dwh.py` (`APP_MAPA_PRODUCTO` la reemplaza) | REPARTO |
@@ -79,6 +79,16 @@ Decisión #98 (`docs/decisiones/tablero.md`). Este contrato lo fija el orquestad
 - **Carteras y mochilas (12-12-2026):** archivo `checkpoints/CP-14_lineas_bottom/salidas/carteras_y_mochilas/pronostico_tablero_bottom_carteras_y_mochilas_20261210.parquet`, desde el 11-12-2026 hasta el 31-01-2027 (el archivo cubre todo el horizonte), sin factor.
 
 **Formato de `publicado/<version>/`:** lo fija DATOS en `app/datos/formato.py` en su primera hora de trabajo, y REPARTO lo usa. Mientras tanto, REPARTO entrega su salida como DataFrame en memoria y prueba con su propio adaptador.
+
+### 4.2. Ajustes manuales del pronóstico
+
+Desde `backend`, ejecutar `python jobs/ajustes_manuales.py --agregar --tiendas 007 --factor 0.5 --desde 2026-12-01 --hasta 2026-12-31 --motivo Piura`. Se admiten varios códigos separados por espacios, o `--lineas ROPA --factor 0` con las mismas fechas y un motivo. Los filtros se intersectan y omitir uno incluye todos sus valores. `--listar` muestra los ID y `--quitar ID` elimina una regla. `--datos RUTA` selecciona la carpeta completa, incluido su SQLite.
+
+Con `--lineas BELLEZA --familias BLENDER BROCHAS ESPEJO "PORTA COSMETICOS"`, cada familia debe existir en el catálogo y en al menos una de las líneas elegidas. Con filtro de familias y factor cero, 6d descuenta solo lo quitado sin anular los modelos completos de línea y nodo.
+
+El job guarda las reglas bajo candado en `base/meta.json`, en `reparto.ajustes_manuales`. Repetir filtros, fechas y factor conserva el ID y el motivo original. Al agregar o quitar, informa unidades y soles visibles por mes y publica salvo con `--sin-publicar`, que guarda para la siguiente publicación. Requiere configuración de tiendas.
+
+Cada armado aplica las reglas en orden de alta sobre las décimas enteras después del reparto, #97 y cierres, con ambos extremos incluidos y redondeo al par por regla. Incluye proyectadas y respeta la ventana ya cargada de cada línea. 6d descuenta la diferencia del universo hasta `niv.hasta`, con mínimo cero. Un factor cero para toda una línea anula también sus modelos de línea y nodo. Las recargas conservan las reglas.
 
 ## 5. API HTTP (JSON; fechas ISO; montos sin redondear, el frontend formatea)
 

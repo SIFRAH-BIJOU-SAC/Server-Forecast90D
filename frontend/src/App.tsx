@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
-import { ErrorApi, enviar, fijarCsrf, limpiarCache, obtener, siPierdeSesion } from './api/cliente'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { ErrorApi, enviar, fijarCsrf, limpiarCache, notificarSesionPerdida, obtener, siPierdeSesion } from './api/cliente'
 import type { Catalogo, Estado, Moneda, Yo } from './api/tipos'
 import { Pestanas, Seg } from './componentes/base'
 import { DescargaTablero } from './componentes/DescargaTablero'
@@ -71,37 +71,76 @@ export default function App() {
   }, [])
 
   // estado de los datos: si cambió la versión publicada, se vacía la caché
+  const version = useRef<string | null>(null)
+  const consulta = useRef(0)
+  const ultimaConsulta = useRef(-Infinity)
   const revisarEstado = useCallback(() => {
+    if (document.hidden) return
+    ultimaConsulta.current = Date.now()
+    const id = ++consulta.current
     pedirJson<Estado>('/api/estado').then(e => {
-      setEstado(prev => {
-        if (prev && prev.version !== e.version) { limpiarCache(); setRecarga(r => r + 1) }
-        return e
-      })
-    }).catch(() => {})
+      if (id !== consulta.current) return
+      const anterior = version.current
+      version.current = e.version
+      if (anterior !== null && anterior !== e.version) {
+        limpiarCache()
+        setRecarga(r => r + 1)
+      }
+      setEstado(e)
+    }).catch(error => {
+      if (id === consulta.current && error instanceof ErrorApi && error.estado === 401) notificarSesionPerdida()
+    })
   }, [])
 
   useEffect(() => {
     if (!yo) return
     revisarEstado()
-    obtener<Catalogo>('/api/catalogo').then(c => {
-      setCatalogo(c)
-      const ms = mesesDe(c)
-      setMes(m => m || (c.mes_inicial && ms.includes(c.mes_inicial) ? c.mes_inicial : ms[0]) || '')
-    }).catch(e => setError(e.message))
+    const t = window.setInterval(revisarEstado, 30000)
+    const alVolver = () => {
+      if (Date.now() - ultimaConsulta.current >= 2000) revisarEstado()
+    }
+    document.addEventListener('visibilitychange', alVolver)
+    window.addEventListener('focus', alVolver)
+    return () => {
+      ++consulta.current
+      window.clearInterval(t)
+      document.removeEventListener('visibilitychange', alVolver)
+      window.removeEventListener('focus', alVolver)
+    }
   }, [yo, revisarEstado])
 
-  useEffect(() => {   // abre en el mes de la venta más reciente
-    if (estado && catalogo) {
-      const k = estado.venta_hasta.slice(0, 7)
-      if (mesesDe(catalogo).includes(k)) setMes(k)
-    }
-  }, [estado?.venta_hasta, catalogo]) // eslint-disable-line react-hooks/exhaustive-deps
+  const recargaCatalogo = useRef(-1)
+  useEffect(() => {
+    if (!yo) return
+    let vigente = true
+    obtener<Catalogo>('/api/catalogo').then(c => {
+      if (!vigente) return
+      setError(null)
+      recargaCatalogo.current = recarga
+      setCatalogo(c)
+      const ms = mesesDe(c)
+      const inicial = c.mes_inicial && ms.includes(c.mes_inicial) ? c.mes_inicial : ms[0] ?? ''
+      setMes(m => ms.includes(m) ? m : inicial)
+    }).catch(e => { if (vigente) setError(e.message) })
+    return () => { vigente = false }
+  }, [yo, recarga])
+
+  const ventaAplicada = useRef<string | null>(null)
+  const ventaHasta = estado?.venta_hasta
+  useEffect(() => {
+    if (ventaHasta === undefined || !catalogo || ventaAplicada.current === ventaHasta) return
+    const k = ventaHasta.slice(0, 7)
+    // Si falta el mes, esperar al catálogo de esta recarga antes de dar la fecha por atendida.
+    if (mesesDe(catalogo).includes(k)) setMes(k)
+    else if (recargaCatalogo.current !== recarga) return
+    ventaAplicada.current = ventaHasta
+  }, [ventaHasta, catalogo, recarga])
 
   useEffect(() => {
-    const f = () => { setRuta(rutaDeHash()); setMenuAbierto(false); revisarEstado() }
+    const f = () => { setRuta(rutaDeHash()); setMenuAbierto(false); if (yo) revisarEstado() }
     window.addEventListener('hashchange', f)
     return () => window.removeEventListener('hashchange', f)
-  }, [revisarEstado])
+  }, [yo, revisarEstado])
 
   const alCambiarDatos = useCallback(() => { limpiarCache(); setRecarga(r => r + 1); revisarEstado() }, [revisarEstado])
 

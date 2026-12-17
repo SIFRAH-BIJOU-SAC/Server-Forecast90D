@@ -24,6 +24,7 @@ export interface Catalogo {
 export interface Kpis {
   total: number
   real: number
+  real_factura?: number | null
   pron: number
   ly: number | null
   variacion: number | null

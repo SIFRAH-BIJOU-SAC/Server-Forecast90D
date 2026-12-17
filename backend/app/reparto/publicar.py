@@ -155,6 +155,9 @@ def armar_version(base: Base, config_tiendas, cierres, raiz: Path = None, ultimo
               'niv_lineas_v': np.array([u['v'] for u in niv['lineas']]).reshape(-1, len(base.fp)),
               'niv_nodos_v': np.array([u['v'] for u in niv['nodos']]).reshape(-1, len(base.fp)),
               'stk_v': stk_v.reshape(len(stk_i), len(meta['stk']['d']))}
+    for k in formato.FACTURA:
+        if k in real:
+            arrays[k] = reubicar(destino, origen, real[k])
     return arrays, meta, res
 
 

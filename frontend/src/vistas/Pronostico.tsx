@@ -185,7 +185,10 @@ function Kpis({ d, mes }: { d: PronApi; mes: string }) {
   return (
     <div className="kpis k4">
       <Kpi t={TXT.pron.kpiReal} v={k.real ? <span className="c-real">{f(k.real)}</span> : '–'}
-        d={k.pron ? TXT.pron.porVenir(f(k.pron)) : TXT.pron.sinPorVenir} />
+        d={<>
+          {!!k.real_factura && <div>{TXT.pron.sinFactura(f(k.real_factura))}</div>}
+          {k.pron ? TXT.pron.porVenir(f(k.pron)) : TXT.pron.sinPorVenir}
+        </>} />
       <Kpi t={TXT.pron.kpiLy} v={k.ly ? f(k.ly) : '–'} d={mesTexto(mesAnterior(mes))} />
       <Kpi t={TXT.pron.kpiAvance} v={k.wape === null ? '–' : pct(k.avance)} tono={k.wape === null ? undefined : tonoVar(k.avance)}
         d={k.wape === null ? TXT.pron.sinReal : TXT.pron.diasVenta(k.dias_real)} />

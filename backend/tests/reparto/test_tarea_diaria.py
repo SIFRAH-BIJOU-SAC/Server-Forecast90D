@@ -107,6 +107,68 @@ def test_solo_cambia_el_real(raiz):
     assert nuevas == ['30']
 
 
+def test_factura_separada(raiz, monkeypatch):
+    from contextlib import nullcontext
+    from types import SimpleNamespace
+    from app.datos.almacen import Almacen
+    from app.datos.calculos import pronostico
+    from app.reparto import dwh
+
+    def kpis(arr, meta, moneda='u', mes='2026-12', **filtros):
+        return pronostico(Almacen(arr, meta), filtros, mes, moneda)['kpis']
+
+    vieja = formato.leer_version(raiz / formato.leer_vigente(raiz))
+    assert kpis(*vieja)['real_factura'] is None
+    consultas = []
+    facturas = [('2026-12-01', 10, 'L1', 'F1', 2, 21),
+                ('2026-12-13', 10, 'L1', 'F2', 3, 60),
+                ('2026-12-14', 20, 'L1', 'F1', 7, 77),
+                ('2026-12-15', 20, 'L1', 'F1', 1, 13)]
+
+    def leer(con, sql, params):
+        assert sql is dwh.SQL_VENTA
+        consultas.append((params['tipdoc'], params['desde'], params['hasta']))
+        filas = facturas if params['tipdoc'] == [1] else VENTA + [('2026-12-15', 10, 'L1', 'F1', 1, 10)]
+        crudo, _ = Falso(filas=filas).venta(params['desde'], params['hasta'])
+        return crudo.assign(fecha=crudo.fecha.dt.strftime('%Y%m%d'))
+
+    monkeypatch.setattr(dwh, 'get_engine', lambda: SimpleNamespace(connect=nullcontext))
+    monkeypatch.setattr(dwh, 'leer', leer)
+    monkeypatch.setattr(dwh, 'mapear_producto', lambda df: df.rename(columns=dict(zip(['Lr', 'Fr', 'Sr', 'Pr'], job.NODO))))
+    fuente = Falso()
+    sql = job.FuenteDWH()
+    fuente.venta, fuente.factura = sql.venta, sql.factura
+    version = job.actualizar(fuente, hoy='2026-12-15', raiz=raiz)
+    arr, meta = formato.leer_version(raiz / version)
+    assert consultas == [([2, 4, 5], '20261213', '20261214'), ([1], '20261201', '20261214')]
+    assert arr['r'][:, -2:].sum() == 9 and arr['rs'][:, -2:].sum() == 90
+    assert np.array_equal(arr['r'][:, :-2], vieja[0]['r'])
+    assert kpis(arr, meta)['real_factura'] == 12
+    assert kpis(arr, meta, 's')['real_factura'] == 158
+    assert kpis(arr, meta, linea=0, T=0)['real_factura'] == 5
+    assert kpis(arr, meta, 's', T=0, familia=1)['real_factura'] == 60
+    assert kpis(arr, meta, mes='2027-01')['real_factura'] == 0
+    sin_factura = {k: v for k, v in arr.items() if k not in ('rf', 'rfs')}
+    assert kpis(arr, meta) == dict(kpis(sin_factura, meta), real_factura=12)
+    # Mover la familia F2 de la tienda 10 a otra línea permite comprobar el filtro por separado.
+    codes = arr['codes'].copy()
+    codes[1, 1] = 1
+    dos_lineas = dict(meta, cat=dict(meta['cat'], linea=['L1', 'L2']))
+    assert kpis(dict(arr, codes=codes), dos_lineas, linea=0)['real_factura'] == 9
+    a = Almacen(arr, meta)
+    a.dias_mes['2026-12']['cerr'][0] = True
+    assert pronostico(a, {}, '2026-12', 's')['kpis']['real_factura'] == 137
+    version, _ = recalcular_y_publicar(servicio.base(), [mundo.tienda()], [], raiz)
+    assert kpis(*formato.leer_version(raiz / version))['real_factura'] == 12
+    version = job.actualizar(fuente, hoy='2026-12-16', raiz=raiz)
+    assert consultas[-1] == ([1], '20261215', '20261215')
+    assert kpis(*formato.leer_version(raiz / version), 's')['real_factura'] == 171
+    with (raiz / version / 'rf.npy').open('ab') as f:
+        f.write(b'x')
+    with pytest.raises(ValueError, match='MD5'):
+        formato.leer_version(raiz / version)
+
+
 def test_venta_duplicada_se_detiene(raiz):
     vig = formato.leer_vigente(raiz)
     with pytest.raises(job.VentaDuplicada):

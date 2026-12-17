@@ -99,6 +99,8 @@ class Almacen:
         # real: unidades y soles (monto registrado, app.js l. 126-129)
         self.R = arrays['r'].astype(np.int64)
         self.RS = arrays['rs'].astype(np.float64)
+        self.RF = arrays.get('rf')
+        self.RFS = arrays.get('rfs')
         self.RW = arrays['rw'].astype(np.int64)
         self.RWS = arrays['rws'].astype(np.float64)
         # pronóstico ×10 con PROMEDIAR (app.js l. 29-34) y modelos de línea / nodo (l. 134-138)
